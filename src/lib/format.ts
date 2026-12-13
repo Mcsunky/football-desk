@@ -118,3 +118,25 @@ export function compareSlips(a: Slip, b: Slip): number {
 export function dayCountLabel(days: number): string {
   return days === 1 ? '1 audited day' : `${days} audited days`;
 }
+
+export function pillDate(iso: string): string {
+  const { month, day, weekday } = parts(iso);
+  return `${WEEKDAYS_SHORT[weekday]} ${day} ${MONTHS_SHORT[month - 1]}`;
+}
+
+export function deskRole(id: DeskId): string {
+  return id === 'D' ? '6-Seat' : 'Baseline';
+}
+
+export function deskStrip(row: { won: number; lost: number; void: number }, days: number): string {
+  const span = days === 1 ? '1 day' : `${days} days`;
+  return `${row.won}W · ${row.lost}L · ${row.void}V · ${span}`;
+}
+
+export function slipBits(row: { won: number; lost: number; void: number; pending: number; unverified: number }): string {
+  const bits = [`${row.won}W`, `${row.lost}L`];
+  if (row.void) bits.push(`${row.void}V`);
+  if (row.pending) bits.push(`${row.pending} pending`);
+  if (row.unverified) bits.push(`${row.unverified} unverified`);
+  return bits.join(' · ');
+}

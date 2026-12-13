@@ -16,7 +16,7 @@ const fontHref = font ? `${base}assets/${font[0].replace(/^\.\//, '')}` : null;
 
 const pages = [
   ['index.html', 'ledger', '67.9%', '68.1%', 'LVBY5R'],
-  ['history.html', 'history', 'Hertha Berlin', 'Flashscore', 'Safest 4'],
+  ['history.html', 'history', 'Hertha Berlin', 'ESPN', 'Safest 4'],
   ['lessons.html', 'lessons', 'Home wins were the strong part', 'Goals markets carried Day 1', 'Correct scores'],
   ['method.html', 'method', '30%', 'Seat 6', 'No Arsenal'],
   ['404.html', 'missing', 'not on the ledger', 'performance ledger', 'Football Desk'],
