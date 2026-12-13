@@ -9,6 +9,8 @@
  * Strike rate is won / (won + lost). Voids and unverified legs stay out.
  * Slate, Medium, Mega and First 7 (including First 7 Under 2.5) count.
  * Safest 4, correct-score slips, and superseded or replaced slips do not.
+ * Safest 4 was retired after Day 1 (12 Dec 2026). Later Football Desk days
+ * publish three slips: Slate, Medium and Mega. A day file may omit safest4.
  *
  * Baseline totals are taken from the final leg results in the snapshot.
  * Those results settle the 6 Dec pending legs, and they are what produce
@@ -374,6 +376,7 @@ function safestSlips(date, desk, data, index) {
 function slipsFromDesk(date, data) {
   const index = fixtureIndex(data);
   const slips = [];
+  // safest4 is optional. Day 1 keeps it; later days are slate, mid and mega.
   for (const key of ['slate', 'safest4', 'mid', 'mega']) {
     const slip = data[key];
     if (!slip || Array.isArray(slip)) continue;

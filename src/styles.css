@@ -276,6 +276,11 @@ button {
   color: var(--bg);
 }
 
+.days.fade-right {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 52px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 52px), transparent 100%);
+}
+
 .sheet {
   display: flex;
   flex-direction: column;
@@ -289,8 +294,19 @@ button {
   gap: 14px;
 }
 
+.codes.codes-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 680px) {
+  .codes.codes-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
 .code-card {
   --c: var(--slate);
+  container-type: inline-size;
   background: var(--panel);
   border: 1px solid var(--line);
   border-top: 3px solid var(--c);
@@ -314,13 +330,15 @@ button {
 .code-head {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 10px;
+  min-height: 22px;
 }
 
 .code-label {
   font: 700 12px var(--font-data);
   letter-spacing: 0.12em;
+  line-height: 1.2;
   text-transform: uppercase;
   color: var(--c);
   min-width: 0;
@@ -361,6 +379,17 @@ button {
 
 .copy:hover {
   border-color: var(--muted);
+}
+
+@container (max-width: 250px) {
+  .code {
+    font-size: 26px;
+    letter-spacing: 0.04em;
+  }
+
+  .copy {
+    padding: 7px 10px;
+  }
 }
 
 .code-meta {

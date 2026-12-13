@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { CopyButton } from '../components/CopyButton';
 import { Legs } from '../components/Legs';
 import { compareSlips, deskStrip, formatOdds, formatPct, headingDate, pillDate, slipBits } from '../lib/format';
@@ -23,6 +23,7 @@ function typeName(slip: Slip): string {
 
 function cardLabel(slip: Slip): string {
   const name = typeName(slip);
+  if (slip.type === 'safest4') return `${name} · Excluded`;
   if (!slip.countsInTotal) return `${name} · Outside counted rate`;
   return name;
 }
@@ -66,14 +67,33 @@ export function MatchdayIntro({
   selected: Day | null;
   onSelectDay: (iso: string) => void;
 }) {
-  useEffect(() => {
-    const current = document.querySelector<HTMLButtonElement>('.days button[aria-pressed="true"]');
-    const scroller = current?.parentElement;
-    if (!current || !scroller) return;
-    const left = current.offsetLeft - (scroller.firstElementChild instanceof HTMLElement ? scroller.firstElementChild.offsetLeft : 0);
-    const target = left - (scroller.clientWidth - current.offsetWidth) / 2;
-    scroller.scrollTo({ left: Math.max(0, target), behavior: 'auto' });
-  }, [selected?.date, selected?.desk]);
+  const daysRef = useRef<HTMLElement>(null);
+  const [fadeRight, setFadeRight] = useState(false);
+
+  useLayoutEffect(() => {
+    const el = daysRef.current;
+    if (!el) return;
+    const current = el.querySelector<HTMLButtonElement>('button[aria-pressed="true"]');
+    if (current) {
+      const first = el.firstElementChild instanceof HTMLElement ? el.firstElementChild.offsetLeft : 0;
+      const left = current.offsetLeft - first;
+      const target = left - (el.clientWidth - current.offsetWidth) / 2;
+      el.scrollTo({ left: Math.max(0, target), behavior: 'auto' });
+    }
+    const sync = () => {
+      const overflow = el.scrollWidth - el.clientWidth > 1;
+      const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
+      setFadeRight(overflow && !atEnd);
+    };
+    sync();
+    el.addEventListener('scroll', sync, { passive: true });
+    const observer = new ResizeObserver(sync);
+    observer.observe(el);
+    return () => {
+      el.removeEventListener('scroll', sync);
+      observer.disconnect();
+    };
+  }, [selected?.date, selected?.desk, days]);
 
   if (!selected) {
     return (
@@ -100,7 +120,7 @@ export function MatchdayIntro({
           </>
         )}
       </p>
-      <nav className="days" aria-label="Choose a day">
+      <nav ref={daysRef} className={fadeRight ? 'days fade-right' : 'days'} aria-label="Choose a day">
         {days.map((day) => (
           <button
             key={`${day.date}-${day.desk}`}
@@ -127,7 +147,7 @@ export function MatchdayBody({ selected, slips }: { selected: Day | null; slips:
       {slips.length === 0 ? (
         <p className="kick">No slips recorded for this day.</p>
       ) : (
-        <div className="codes" aria-label="Booking codes">
+        <div className={slips.length === 3 ? 'codes codes-3' : 'codes'} aria-label="Booking codes">
           {slips.map((slip) => {
             const retired = slip.status === 'Superseded' || slip.status === 'Replaced';
             const status = statusView(slip.status);

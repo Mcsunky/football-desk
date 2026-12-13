@@ -97,8 +97,8 @@ export function MethodPage() {
           <li>Under 2.5 at most once on a slate.</li>
           <li>League caps from the rulebook are applied when the shortlist is cut, and again at the final check.</li>
           <li>No fixture is shared across the Slate, the Medium and the Mega.</li>
-          <li>A published day can hold a Slate, a Medium, a weekend Mega and a Safest 4 side ticket. Booking codes come from the logged-out share on football.com/ng.</li>
-          <li>The counted rate is won divided by won plus lost. A void or an unverified leg is neither. Safest 4, correct-score slips, and superseded or replaced slips stay in the history and out of the rate.</li>
+          <li>Football Desk publishes three slips: a Slate, a Medium and a Mega. Safest 4 was retired after Day 1 (12 Dec) and is not built again. The Day 1 ticket stays in that archive. Booking codes come from the logged-out share on football.com/ng.</li>
+          <li>The counted rate is won divided by won plus lost. A void or an unverified leg is neither. The Day 1 Safest 4, correct-score slips, and superseded or replaced slips stay in the history and out of the rate.</li>
           <li>Scores and prices come from named sources on the day file: Flashscore, BBC Sport, SofaScore, UEFA, ESPN, official league sites, and the football.com/ng price. A leg with no source stays unverified.</li>
         </ul>
       </section>
