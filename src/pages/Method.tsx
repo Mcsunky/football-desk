@@ -20,9 +20,9 @@ const SEATS = [
 
 export function MethodPage() {
   return (
-    <div className="wrap prose">
+    <div className="stack">
       <header className="page-head">
-        <h1>Six-seat <span className="hl">method</span></h1>
+        <h1>6-Seat method</h1>
         <p className="lede">
           A slate passes six seats and ten steps before a booking code is published. Seat 6 reads the code from football.com/ng while logged out. No seat places a stake. The{' '}
           <a href={pageHref('index.html')}>performance ledger</a> counts the slips this method publishes.
