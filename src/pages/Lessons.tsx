@@ -1,4 +1,4 @@
-import { deskName, longDate } from '../lib/format';
+import { longDate } from '../lib/format';
 import { ledger } from '../lib/ledger';
 import type { DeskId, Lesson } from '../lib/types';
 
@@ -16,30 +16,34 @@ function groupsFor() {
   });
 }
 
+export function LessonsIntro() {
+  const count = ledger.lessons.length;
+  return (
+    <>
+      <h1>Lessons</h1>
+      <p className="kick">{count === 1 ? '1 note' : `${count} notes`} written at the audit and copied from the day files.</p>
+    </>
+  );
+}
+
 export function LessonsPage() {
   const groups = groupsFor();
-  const count = ledger.lessons.length;
 
   return (
-    <div className="stack">
-      <header className="page-head">
-        <h1>Lessons</h1>
-        <p className="lede">
-          {count === 1 ? '1 note' : `${count} notes`} written at the audit and copied from the day files.
-        </p>
-      </header>
+    <>
       {groups.map((group) => (
-        <section key={`${group.date}-${group.desk}`} className="lesson-group" aria-labelledby={`lessons-${group.date}-${group.desk}`}>
-          <h2 id={`lessons-${group.date}-${group.desk}`}>
-            {longDate(group.date)}, {deskName(group.desk)}
-          </h2>
-          {group.lessons.map((lesson) => (
-            <blockquote key={lesson.id} className="lesson">
-              <p>{lesson.text}</p>
-            </blockquote>
-          ))}
+        <section key={`${group.date}-${group.desk}`} className="block" aria-labelledby={`lessons-${group.date}-${group.desk}`}>
+          <div className="sec-head">
+            <h2 id={`lessons-${group.date}-${group.desk}`}>{longDate(group.date)}</h2>
+            <span className="note">{group.desk === 'D' ? '6-Seat' : 'Baseline'}</span>
+          </div>
+          <ul className="lesson-list">
+            {group.lessons.map((lesson) => (
+              <li key={lesson.id}>{lesson.text}</li>
+            ))}
+          </ul>
         </section>
       ))}
-    </div>
+    </>
   );
 }

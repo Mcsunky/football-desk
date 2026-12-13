@@ -1,22 +1,22 @@
 import { useCallback, useEffect, useState } from 'react';
-import { pageHref } from '../lib/format';
+import { pageHref, updatedLine } from '../lib/format';
 import { ledger } from '../lib/ledger';
-import { initialTab, readRoute, type DeskFilter, type Tab } from '../lib/route';
-import { LessonsPage } from '../pages/Lessons';
-import { Matchdays } from '../pages/Matchdays';
-import { MethodPage } from '../pages/Method';
-import { NotFoundPage } from '../pages/NotFound';
+import { initialTab, readRoute, type Tab } from '../lib/route';
+import { LessonsIntro, LessonsPage } from '../pages/Lessons';
+import { MatchdayBody, MatchdayIntro, useMatchday } from '../pages/Matchdays';
+import { MethodIntro, MethodPage } from '../pages/Method';
+import { NotFoundIntro, NotFoundPage } from '../pages/NotFound';
 
 const TABS: { id: Tab; label: string; href: string }[] = [
   { id: 'matchdays', label: 'Matchdays', href: 'index.html' },
-  { id: 'lessons', label: `Lessons (${ledger.lessons.length})`, href: 'lessons.html' },
-  { id: 'method', label: '6-Seat Method', href: 'method.html' },
+  { id: 'lessons', label: 'Lessons', href: 'lessons.html' },
+  { id: 'method', label: 'Method', href: 'method.html' },
 ];
 
 function latestStamp(): string {
   const ordered = [...ledger.days].sort((a, b) => b.date.localeCompare(a.date));
-  const stamp = ordered.find((day) => day.auditedAt)?.auditedAt;
-  return stamp ? `Updated ${stamp}` : 'Audit time not recorded';
+  const stamp = ordered.find((day) => day.auditedAt)?.auditedAt ?? null;
+  return updatedLine(stamp);
 }
 
 export function App({ page }: { page: string }) {
@@ -26,13 +26,29 @@ export function App({ page }: { page: string }) {
     date: null,
     slip: null,
   });
-  const [filter, setFilter] = useState<DeskFilter>('all');
+
+  const go = useCallback((tab: Tab, day?: string | null) => {
+    const url = new URL(window.location.href);
+    for (const key of ['date', 'desk', 'type', 'market', 'q']) url.searchParams.delete(key);
+    const nextDay = day === undefined ? null : day;
+    url.hash = tab === 'matchdays' ? (nextDay ? `d${nextDay}` : 'matchdays') : tab;
+    const nextUrl = `${url.pathname}${url.search}${url.hash}`;
+    const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (nextUrl !== currentUrl) window.history.pushState(null, '', nextUrl);
+    setRoute((prev) => ({
+      tab,
+      date: tab === 'matchdays' ? nextDay : prev.date,
+      slip: null,
+    }));
+  }, []);
+
+  const selectDay = useCallback((iso: string) => go('matchdays', iso), [go]);
+  const matchday = useMatchday(route.date, route.tab === 'matchdays', selectDay);
 
   useEffect(() => {
     const apply = () => {
       const next = readRoute(page, window.location.href);
       setRoute({ tab: next.tab, date: next.date, slip: next.slip });
-      if (next.desk) setFilter(next.desk);
     };
     apply();
     window.addEventListener('hashchange', apply);
@@ -59,85 +75,61 @@ export function App({ page }: { page: string }) {
       return;
     }
     window.scrollTo(0, 0);
-  }, [route.tab, route.slip]);
-
-  const go = useCallback((tab: Tab, day?: string | null) => {
-    const url = new URL(window.location.href);
-    for (const key of ['date', 'desk', 'type', 'market', 'q']) url.searchParams.delete(key);
-    const nextDay = day === undefined ? null : day;
-    url.hash = tab === 'matchdays' ? (nextDay ? `d${nextDay}` : 'matchdays') : tab;
-    const nextUrl = `${url.pathname}${url.search}${url.hash}`;
-    const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
-    if (nextUrl !== currentUrl) window.history.pushState(null, '', nextUrl);
-    setRoute((prev) => ({
-      tab,
-      date: tab === 'matchdays' ? nextDay : prev.date,
-      slip: null,
-    }));
-  }, []);
-
-  const selectDay = useCallback((iso: string) => go('matchdays', iso), [go]);
-
-  function onFilter(next: DeskFilter) {
-    setFilter(next);
-    const url = new URL(window.location.href);
-    if (url.searchParams.has('desk')) {
-      url.searchParams.delete('desk');
-      window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
-    }
-  }
+  }, [route.tab, route.slip, route.date]);
 
   return (
-    <>
+    <div className="wrap">
       <a className="skip" href="#content">
         Skip to content
       </a>
       <header className="mast">
-        <div className="mast-inner">
-          <div className="mast-top">
-            <a
-              className="brand"
-              href={pageHref('index.html')}
-              onClick={(event) => {
-                if (!instant) return;
-                event.preventDefault();
-                go('matchdays', route.date);
-              }}
-            >
-              Football Desk
-            </a>
-            <p className="updated">{latestStamp()}</p>
-          </div>
-          <nav className="tabs" aria-label="Sections">
-            {TABS.map((item) =>
-              instant ? (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-current={route.tab === item.id ? 'page' : undefined}
-                  onClick={() => go(item.id, item.id === 'matchdays' ? route.date : undefined)}
-                >
-                  {item.label}
-                </button>
-              ) : (
-                <a key={item.id} href={pageHref(item.href)} aria-current={route.tab === item.id ? 'page' : undefined}>
-                  {item.label}
-                </a>
-              ),
-            )}
-          </nav>
+        <div className="mast-top">
+          <a
+            className="brand"
+            href={pageHref('index.html')}
+            onClick={(event) => {
+              if (!instant) return;
+              event.preventDefault();
+              go('matchdays', route.date);
+            }}
+          >
+            Football Desk
+          </a>
+          <p className="updated">{latestStamp()}</p>
         </div>
+        <nav className="tabs" aria-label="Sections">
+          {TABS.map((item) =>
+            instant ? (
+              <button
+                key={item.id}
+                type="button"
+                aria-current={route.tab === item.id ? 'page' : undefined}
+                onClick={() => go(item.id, item.id === 'matchdays' ? route.date : undefined)}
+              >
+                {item.label}
+              </button>
+            ) : (
+              <a key={item.id} href={pageHref(item.href)} aria-current={route.tab === item.id ? 'page' : undefined}>
+                {item.label}
+              </a>
+            ),
+          )}
+        </nav>
+        {route.tab === 'matchdays' ? <MatchdayIntro days={matchday.days} selected={matchday.selected} onSelectDay={selectDay} /> : null}
+        {route.tab === 'lessons' ? <LessonsIntro /> : null}
+        {route.tab === 'method' ? <MethodIntro /> : null}
+        {route.tab === 'missing' ? <NotFoundIntro /> : null}
       </header>
-      <main id="content" tabIndex={-1} className="column">
-        {route.tab === 'matchdays' ? <Matchdays date={route.date} filter={filter} onFilter={onFilter} onSelectDay={selectDay} /> : null}
+      <main id="content" tabIndex={-1} className="sheet">
+        {route.tab === 'matchdays' ? <MatchdayBody selected={matchday.selected} slips={matchday.slips} /> : null}
         {route.tab === 'lessons' ? <LessonsPage /> : null}
         {route.tab === 'method' ? <MethodPage /> : null}
         {route.tab === 'missing' ? <NotFoundPage /> : null}
       </main>
-      <footer className="footer">
-        <p>Statistical tracking of published slips. Not betting advice. Nothing on this site places a stake.</p>
-        <p>The counted strike rate is won divided by won plus lost. Voids and unverified legs are left out.</p>
+      <footer>
+        <span>Statistical tracking of published slips. Not betting advice. Nothing on this site places a stake.</span>
+        <span>The counted strike rate is won divided by won plus lost. Voids and unverified legs are left out.</span>
       </footer>
-    </>
+    </div>
   );
 }

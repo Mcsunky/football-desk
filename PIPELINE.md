@@ -43,7 +43,7 @@
    - Read `/home/box/agent-data/football/RULEBOOK.md` before building the final slips.
    - On daily runs, audit the previous day's slips first on verified scores with source links (Flashscore, BBC, UEFA, or ESPN; otherwise `unverified`), reporting strike rate and lessons.
    - Review Seat 5's top-ranked candidates, double-check late team news and trap risks, and compare predictions against live actual betting odds for genuine value.
-   - Enforce every `RULEBOOK.md` ban, league cap, fixture-sharing rule (no fixture in more than one slip), slip structure (Slate, Medium acca, Mega on weekends, Safest 4-leg ticket), and logged-out `football.com/ng` booking codes (never stake or place a bet).
+   - Enforce every `RULEBOOK.md` ban, league cap, fixture-sharing rule (no fixture in more than one slip), slip structure (three slips: Slate, Medium, and Mega on weekends), and logged-out `football.com/ng` booking codes (never stake or place a bet). Safest 4 was retired after Day 1 (12 Dec 2026) and is not built again. The Day 1 ticket stays in that day's archive.
    - Deliver in headings + one-line numbered picks grouped by competition (never tables), with UK kickoff times, a short list of high-scoring matches rejected at Step 10 (and why), and a reminder to check kickoff times.
 
 ## Daily History & Performance Page Update
@@ -57,7 +57,7 @@
 
 1. **Save the day's record** to `/home/box/agent-data/football-desk/days/YYYY-MM-DD.json` (never overwrite the Football Tips files in `/home/box/agent-data/football/days/`). It must hold: the full slate (every slip with booking code, legs, UK kickoffs, odds), the audit of the previous day's slips (each leg won / lost / void / unverified with the score and a verified source link such as Flashscore, BBC, UEFA or ESPN), per-slip and overall strike rate (won ÷ (won + lost), void and unverified excluded), and the lessons learned.
 2. **Update the existing Page in place.** Call `ReadCanvas` with the canvas_id above, then `EditCanvas` with that canvas_id (or `WriteCanvas` with `canvas_id` set to it if the change is spread through the file). Never create a new Page.
-   - Add one row per audited slip to the `SLIPS` array in the source: `[date, "D", slipType, bookingCode, won, lost, void, countsInTotals(1 or 0), status]`, where status is `Landed`, `Missed`, `Superseded` or `Replaced`. Slate, Medium, Mega and First 7 slips count (1); Correct Score 5 and Safest 4 side tickets, and superseded or replaced slips, are 0.
+   - Add one row per audited slip to the `SLIPS` array in the source: `[date, "D", slipType, bookingCode, won, lost, void, countsInTotals(1 or 0), status]`, where status is `Landed`, `Missed`, `Superseded` or `Replaced`. Slate, Medium, Mega and First 7 slips count (1). Correct Score 5, the Day 1 Safest 4 ticket, and superseded or replaced slips are 0. Do not add a Safest 4 row for any day after 12 Dec 2026.
    - Add each new lesson to the `LESSONS` array as `[auditDate, lessonText]`, copied from the saved day file. The Metrics, the daily strike-rate chart, the won/lost chart, the filterable table and the Desk vs baseline comparison are all computed from those arrays, so no other edit is needed.
    - Refresh the `SCOUT` array only if the scout ledgers in `/home/box/agent-data/football/scouts/` have changed.
 3. **Numbers must be exact.** Take every figure from the saved day JSON. Never estimate or invent a score, odds, count or lesson; a leg with no verified source is `unverified` and stays out of the strike rate.
