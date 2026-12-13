@@ -1,12 +1,12 @@
 import { pageHref } from '../lib/format';
 
-const WEIGHTS: [string, string, string, 'desk' | 'base' | 'neutral' | 'mark'][] = [
+const WEIGHTS: [string, string, string, 'mark' | 'main'][] = [
   ['Current form', '30%', 'Form out of 10, times 30', 'mark'],
-  ['Home and away', '20%', 'Home and away out of 10, times 20', 'desk'],
-  ['Head-to-head', '15%', 'Head-to-head out of 10, times 15', 'base'],
-  ['League standings', '15%', 'Standings out of 10, times 15', 'base'],
-  ['Goals consistency', '15%', 'Goals out of 10, times 15', 'base'],
-  ['Team availability', '5%', 'Availability out of 10, times 5', 'neutral'],
+  ['Home and away', '20%', 'Home and away out of 10, times 20', 'main'],
+  ['Head-to-head', '15%', 'Head-to-head out of 10, times 15', 'main'],
+  ['League standings', '15%', 'Standings out of 10, times 15', 'main'],
+  ['Goals consistency', '15%', 'Goals out of 10, times 15', 'main'],
+  ['Team availability', '5%', 'Availability out of 10, times 5', 'main'],
 ];
 
 const SEATS = [
@@ -18,19 +18,25 @@ const SEATS = [
   ['Seat 6, final verifier', 'Step 10. This seat audits yesterday, checks the shortlist against the live price, and is the only seat that publishes a booking code.'],
 ];
 
+export function MethodIntro() {
+  return (
+    <>
+      <h1>6-Seat method</h1>
+      <p className="lede">
+        A slate passes six seats and ten steps before a booking code is published. Seat 6 reads the code from football.com/ng while logged out. No seat places a stake. The{' '}
+        <a href={pageHref('index.html')}>performance ledger</a> counts the slips this method publishes.
+      </p>
+    </>
+  );
+}
+
 export function MethodPage() {
   return (
-    <div className="stack">
-      <header className="page-head">
-        <h1>6-Seat method</h1>
-        <p className="lede">
-          A slate passes six seats and ten steps before a booking code is published. Seat 6 reads the code from football.com/ng while logged out. No seat places a stake. The{' '}
-          <a href={pageHref('index.html')}>performance ledger</a> counts the slips this method publishes.
-        </p>
-      </header>
-
-      <section className="panel" aria-labelledby="weights-title">
-        <h2 id="weights-title">The weighted score</h2>
+    <>
+      <section className="block" aria-labelledby="weights-title">
+        <div className="sec-head">
+          <h2 id="weights-title">The weighted score</h2>
+        </div>
         <p>Seat 5 scores each remaining fixture out of 100. A form score of 8 out of 10 contributes 24 points. The six parts sum to 100.</p>
         <ul className="weight-list">
           {WEIGHTS.map(([part, weight, how, tone]) => (
@@ -40,7 +46,7 @@ export function MethodPage() {
                 <span className="num weight">{weight}</span>
               </div>
               <div className="meter" aria-hidden="true">
-                <span className={tone === 'mark' ? 'meter-fill meter-fill-mark' : tone === 'desk' ? 'meter-fill' : tone === 'base' ? 'meter-fill meter-fill-base' : 'meter-fill meter-fill-neutral'} style={{ width: weight }} />
+                <span className={tone === 'mark' ? 'meter-fill meter-fill-mark' : 'meter-fill'} style={{ width: weight }} />
               </div>
               <p>{how}</p>
             </li>
@@ -48,8 +54,10 @@ export function MethodPage() {
         </ul>
       </section>
 
-      <section className="panel" aria-labelledby="steps-title">
-        <h2 id="steps-title">The ten steps</h2>
+      <section className="block" aria-labelledby="steps-title">
+        <div className="sec-head">
+          <h2 id="steps-title">The ten steps</h2>
+        </div>
         <ol className="steps">
           <li>Collect fixtures for the London date. Exclude Arsenal before anything is scored. Post the competition, the fixture and the UK kickoff.</li>
           <li>Head-to-head, weight 15%. Previous meetings, goals and repeating patterns. Score out of 10.</li>
@@ -65,8 +73,10 @@ export function MethodPage() {
       </section>
 
       <section className="block" aria-labelledby="seats-title">
-        <h2 id="seats-title">The six seats</h2>
-        <div className="seat-grid">
+        <div className="sec-head">
+          <h2 id="seats-title">The six seats</h2>
+        </div>
+        <div className="seats">
           {SEATS.map(([title, copy], index) => (
             <article key={title} className={index === SEATS.length - 1 ? 'seat seat-final' : 'seat'}>
               <h3>{title}</h3>
@@ -77,7 +87,9 @@ export function MethodPage() {
       </section>
 
       <section className="block" aria-labelledby="guards-title">
-        <h2 id="guards-title">Guardrails</h2>
+        <div className="sec-head">
+          <h2 id="guards-title">Guardrails</h2>
+        </div>
         <ul className="guards">
           <li className="ban">No Arsenal fixture.</li>
           <li className="ban">No away win, and no away double chance (X2).</li>
@@ -90,6 +102,6 @@ export function MethodPage() {
           <li>Scores and prices come from named sources on the day file: Flashscore, BBC Sport, SofaScore, UEFA, ESPN, official league sites, and the football.com/ng price. A leg with no source stays unverified.</li>
         </ul>
       </section>
-    </div>
+    </>
   );
 }

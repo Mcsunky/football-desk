@@ -15,15 +15,15 @@ export function Legs({ legs }: { legs: Leg[] }) {
             {leg.kickoff ? ` · ${leg.kickoff}` : ''}
           </p>
           <p className="leg-line">
-            <span>{leg.market ?? 'Pick not recorded'}</span>
-            <span className="num score">{leg.score ? `FT ${leg.score}` : 'FT not recorded'}</span>
+            <span className="mk">{leg.market ?? 'Pick not recorded'}</span>
+            <span className="score">{leg.score ? `FT ${leg.score}` : 'FT not recorded'}</span>
             {leg.source ? (
               <a href={leg.source} target="_blank" rel="noreferrer">
                 {sourceLabel(leg.source)}
                 <span className="visually-hidden"> (opens the source)</span>
               </a>
             ) : (
-              <span>No source</span>
+              <span className="mk">No source</span>
             )}
           </p>
           {leg.scoreNote ? <p className="leg-note">{leg.scoreNote}</p> : null}

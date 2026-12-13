@@ -16,6 +16,22 @@ export function longDate(iso: string): string {
   return `${WEEKDAYS[weekday]} ${day} ${MONTHS[month - 1]} ${year}`;
 }
 
+export function headingDate(iso: string): string {
+  const { month, day, weekday } = parts(iso);
+  return `${WEEKDAYS[weekday]} ${day} ${MONTHS[month - 1]}`;
+}
+
+export function updatedLine(stamp: string | null): string {
+  if (!stamp) return 'Audit time not recorded';
+  const match = /^(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{1,2}:\d{2}))?(?:\s+(.+))?$/.exec(stamp.trim());
+  if (!match) return `Updated ${stamp}`;
+  const day = Number(match[3]);
+  const month = MONTHS_SHORT[Number(match[2]) - 1];
+  const time = match[4] ? ` · ${match[4]}` : '';
+  const zone = match[5] ? ` ${match[5]}` : '';
+  return `Updated ${day} ${month}${time}${zone}`;
+}
+
 export function shortDate(iso: string): string {
   const { year, month, day, weekday } = parts(iso);
   return `${WEEKDAYS_SHORT[weekday]} ${day} ${MONTHS_SHORT[month - 1]} ${year}`;
@@ -72,7 +88,7 @@ export function sourceLabel(url: string): string {
     const host = new URL(url).hostname.replace(/^www\./, '');
     if (host.includes('espn.')) return 'ESPN';
     if (host.includes('flashscore.')) return 'Flashscore';
-    if (host.includes('bbc.')) return 'BBC Sport';
+    if (host.includes('bbc.')) return 'BBC';
     if (host.endsWith('uefa.com')) return 'UEFA';
     if (host.includes('sofascore.')) return 'SofaScore';
     return host;
