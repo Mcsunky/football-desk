@@ -24,6 +24,8 @@ function typeName(slip: Slip): string {
 function cardLabel(slip: Slip): string {
   const name = typeName(slip);
   if (slip.type === 'safest4') return `${name} · Excluded`;
+  if (slip.status === 'Superseded') return `${name} · Superseded`;
+  if (slip.status === 'Replaced') return `${name} · Replaced`;
   if (!slip.countsInTotal) return `${name} · Outside counted rate`;
   return name;
 }

@@ -6,6 +6,11 @@
  *   node scripts/ingest-day.mjs
  *   node scripts/ingest-day.mjs path/to/YYYY-MM-DD.json
  *
+ * Day files in data/days/ are the Seat 6 records, committed unchanged.
+ * A later audit is the same file with `audit` filled in. Null slips
+ * (Safest 4 after 12 Dec, a Mega that was not built) are not shown.
+ * superseded_slips stay on the day and out of the strike rate.
+ *
  * Strike rate is won / (won + lost). Voids and unverified legs stay out.
  * Slate, Medium, Mega and First 7 (including First 7 Under 2.5) count.
  * Safest 4, correct-score slips, and superseded or replaced slips do not.
@@ -143,7 +148,9 @@ function legsFromSlip(slip, index) {
       .map((leg, i) => toLeg({ ...leg, result: results[i] }, index.get(leg.fx || leg.fixture) || null))
       .filter(Boolean);
   }
-  if (legs.some((leg) => leg && (leg.result || leg.outcome || leg.score))) {
+  // A prediction leg carries a seat score, not a full-time score. Only an
+  // explicit result settles the leg. Otherwise the slip stays pending.
+  if (legs.some((leg) => leg && (leg.result || leg.outcome))) {
     return legs.map((leg) => toLeg(leg, null)).filter(Boolean);
   }
   return [];
@@ -182,30 +189,36 @@ function tally(legs) {
   return counts;
 }
 
+function baseKey(key) {
+  return key.endsWith('_superseded') ? key.slice(0, -'_superseded'.length) : key;
+}
+
 function slipType(key) {
-  if (key === 'slate' || key === 'slate_superseded') return 'slate';
-  if (key === 'mid') return 'medium';
-  if (key === 'mega') return 'mega';
-  if (key === 'safest4') return 'safest4';
-  if (key.startsWith('first7')) return 'first7';
-  if (key.startsWith('correct_score')) return 'correct-score';
+  const base = baseKey(key);
+  if (base === 'slate') return 'slate';
+  if (base === 'mid') return 'medium';
+  if (base === 'mega') return 'mega';
+  if (base === 'safest4') return 'safest4';
+  if (base.startsWith('first7')) return 'first7';
+  if (base.startsWith('correct_score')) return 'correct-score';
   throw new Error(`Unknown slip key ${key}`);
 }
 
 function slipLabel(key) {
-  if (key === 'slate' || key === 'slate_superseded') return 'Slate';
-  if (key === 'mid') return 'Medium';
-  if (key === 'mega') return 'Mega';
-  if (key === 'safest4') return 'Safest 4';
-  if (key === 'first7_u25') return 'First 7 Under 2.5';
-  if (key === 'first7' || key === 'first7_combined') return 'First 7';
-  if (key.startsWith('correct_score')) return 'Correct score';
+  const base = baseKey(key);
+  if (base === 'slate') return 'Slate';
+  if (base === 'mid') return 'Medium';
+  if (base === 'mega') return 'Mega';
+  if (base === 'safest4') return 'Safest 4';
+  if (base === 'first7_u25') return 'First 7 Under 2.5';
+  if (base === 'first7' || base === 'first7_combined') return 'First 7';
+  if (base.startsWith('correct_score')) return 'Correct score';
   throw new Error(`Unknown slip key ${key}`);
 }
 
 function statusFor(key, landed, counts) {
-  if (key === 'slate_superseded') return 'Superseded';
   if (key === 'correct_score_5_v1') return 'Replaced';
+  if (key.endsWith('_superseded')) return 'Superseded';
   if (counts.pending > 0 && counts.won + counts.lost + counts.void === 0) return 'Unsettled';
   if (landed === true) return 'Landed';
   return 'Missed';
@@ -239,10 +252,15 @@ function textNote(value) {
 
 function deskNotes(data) {
   const notes = [];
-  const prior = textNote(data.prior_audit);
-  const notBuilt = textNote(data.not_built);
-  if (prior) notes.push(prior);
-  if (notBuilt) notes.push(notBuilt);
+  const push = (value) => {
+    const text = textNote(value);
+    if (text && !notes.includes(text)) notes.push(text);
+  };
+  if (Array.isArray(data.notes)) {
+    for (const item of data.notes) push(item);
+  }
+  push(data.prior_audit);
+  push(data.not_built);
   if (data.mega && data.mega.built === false) {
     const reason = textNote(data.mega.reason);
     if (reason) notes.push(reason);
@@ -373,13 +391,67 @@ function safestSlips(date, desk, data, index) {
     );
 }
 
+function deskSlip(data, key) {
+  // An explicit null (mega not built, Safest 4 retired) stays off the page.
+  // A missing key may still live under slips.medium / slips.slate.
+  if (Object.prototype.hasOwnProperty.call(data, key)) {
+    const slip = data[key];
+    if (slip && typeof slip === 'object' && !Array.isArray(slip)) return slip;
+    return null;
+  }
+  const bag = data.slips;
+  if (!bag || typeof bag !== 'object') return null;
+  const names = key === 'mid' ? ['mid', 'medium'] : [key];
+  for (const name of names) {
+    const slip = bag[name];
+    if (slip && typeof slip === 'object' && !Array.isArray(slip)) return slip;
+  }
+  return null;
+}
+
+function slipNote(slip) {
+  // A rebooked slip keeps the earlier shortfall sentence on the day notes.
+  // The card shows the replacement reason, or the shortfall when this is still the ticket.
+  return textNote(slip.note) || textNote(slip.superseded_reason) || (slip.replaces ? null : textNote(slip.shortfall));
+}
+
+function slipsFromSuperseded(date, data) {
+  if (!Array.isArray(data.superseded_slips)) return [];
+  const slips = [];
+  for (const slip of data.superseded_slips) {
+    if (!slip || typeof slip !== 'object') continue;
+    const raw = String(slip.slip || '').trim().toLowerCase();
+    const base = raw === 'medium' ? 'mid' : raw === 'slate' || raw === 'mega' || raw === 'mid' ? raw : null;
+    if (!base) throw new Error(`${date} unknown superseded slip "${slip.slip}"`);
+    let legs = legsFromSlip(slip, new Map());
+    if (legs.length === 0) legs = pendingLegs(slip);
+    if (legs.length === 0) continue;
+    slips.push(
+      makeSlip({
+        date,
+        desk: 'D',
+        key: `${base}_superseded`,
+        code: slip.code || null,
+        legs,
+        total: totalOdds(slip),
+        target: typeof slip.target === 'string' ? slip.target : null,
+        note: slipNote(slip),
+        landed: null,
+        idSuffix: slip.code || `${base}_superseded`,
+      }),
+    );
+  }
+  return slips;
+}
+
 function slipsFromDesk(date, data) {
   const index = fixtureIndex(data);
   const slips = [];
   // safest4 is optional. Day 1 keeps it; later days are slate, mid and mega.
+  // A null slip is retired or not built and is left off the board.
   for (const key of ['slate', 'safest4', 'mid', 'mega']) {
-    const slip = data[key];
-    if (!slip || Array.isArray(slip)) continue;
+    const slip = deskSlip(data, key);
+    if (!slip || slip.built === false) continue;
     const audited = data.audit && data.audit.legs ? data.audit.legs[key] : null;
     let legs = [];
     if (Array.isArray(audited) && audited.length > 0) {
@@ -413,12 +485,13 @@ function slipsFromDesk(date, data) {
         legs,
         total: totalOdds(slip),
         target: typeof slip.target === 'string' ? slip.target : null,
-        note: textNote(slip.note),
+        note: slipNote(slip),
         landed: typeof slip.landed === 'boolean' ? slip.landed : null,
         idSuffix: key,
       }),
     );
   }
+  slips.push(...slipsFromSuperseded(date, data));
   if (data.audit && data.audit.overall_counted) {
     const expected = data.audit.overall_counted;
     const counted = slips.filter((slip) => slip.countsInTotal);
@@ -433,7 +506,9 @@ function slipsFromDesk(date, data) {
     }
     if (data.audit.slips) {
       for (const [key, summary] of Object.entries(data.audit.slips)) {
+        if (!summary || typeof summary !== 'object') continue;
         const match = slips.find((item) => {
+          if (!item.countsInTotal && key !== 'safest4') return false;
           if (key === 'mid') return item.type === 'medium';
           if (key === 'safest4') return item.type === 'safest4';
           return item.type === key;
@@ -571,6 +646,11 @@ function assertLedger(ledger) {
   if (deskDay && (deskDay.won !== 19 || deskDay.lost !== 9 || deskDay.void !== 1 || deskDay.strikeRate !== 67.9)) {
     throw new Error(`12 Dec Desk day drifted: ${JSON.stringify(deskDay)}`);
   }
+  for (const slip of ledger.slips) {
+    if (slip.desk === 'D' && slip.type === 'safest4' && slip.date > '2026-12-12') {
+      throw new Error(`Safest 4 was retired after 12 Dec and must not be published on ${slip.date}`);
+    }
+  }
 }
 
 function build() {
@@ -604,7 +684,7 @@ function build() {
   }
   console.log(
     `Ledger ${outPath}\n` +
-      `Football Desk ${ledger.desks.D.won}W ${ledger.desks.D.lost}L ${ledger.desks.D.void}V ${ledger.desks.D.strikeRate}% (${ledger.desks.D.days} day)\n` +
+      `Football Desk ${ledger.desks.D.won}W ${ledger.desks.D.lost}L ${ledger.desks.D.void}V ${ledger.desks.D.strikeRate}% (${ledger.desks.D.days} ${ledger.desks.D.days === 1 ? 'day' : 'days'})\n` +
       `Football Tips ${ledger.desks.B.won}W ${ledger.desks.B.lost}L ${ledger.desks.B.void}V ${ledger.desks.B.strikeRate}% (${ledger.desks.B.settled} settled)\n` +
       `${slips.length} slips, ${lessons.length} lessons, ${missing.legs} legs\n` +
       `Legs missing competition ${missing.competition}, source ${missing.source}, odds ${missing.odds}`,
