@@ -16,8 +16,12 @@ export function Legs({ legs }: { legs: Leg[] }) {
           </p>
           <p className="leg-line">
             <span className="mk">{leg.market ?? 'Pick not recorded'}</span>
-            <span className="score">{leg.score ? `FT ${leg.score}` : 'FT not recorded'}</span>
-            {leg.source ? (
+            {leg.outcome === 'pending' ? (
+              <span className="score">Result pending</span>
+            ) : (
+              <span className="score">{leg.score ? `FT ${leg.score}` : 'FT not recorded'}</span>
+            )}
+            {leg.outcome === 'pending' ? null : leg.source ? (
               <a href={leg.source} target="_blank" rel="noreferrer">
                 {sourceLabel(leg.source)}
                 <span className="visually-hidden"> (opens the source)</span>

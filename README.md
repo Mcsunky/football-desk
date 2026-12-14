@@ -13,15 +13,9 @@ npm run dev
 
 ## Add a day
 
-Drop a Football Desk day file named `YYYY-MM-DD.json` (desk code D) and rebuild the ledger:
+Add or replace `data/days/YYYY-MM-DD.json` and push to `main`. The Pages build reads that folder and rebuilds the site. Do not edit the HTML. The exact steps are in [UPDATING.md](UPDATING.md).
 
-```bash
-node scripts/ingest-day.mjs path/to/YYYY-MM-DD.json
-```
-
-The script copies that file into `data/days/`, then rebuilds `src/data/ledger.json` from `data/source/football-desk-data.json` plus every file in `data/days/`. A day file replaces the snapshot row for the same date. The baseline totals stay checked at 246 won, 115 lost, 361 settled legs, 68.1%.
-
-`npm run build` runs the ingest before the type check and the static build.
+The baseline totals stay checked at 246 won, 115 lost, 361 settled legs, 68.1%.
 
 ## Build
 
