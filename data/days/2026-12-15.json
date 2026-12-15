@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-15",
+ "desk": "D",
+ "seat": "Seat 6 - Final Verifier (Step 10)",
+ "generated_at_uk": "2026-12-15 ~02:55 GMT",
+ "odds_source": "football.com/ng public API, logged out: /api/ng/factsCenter/pcUpcomingEvents + /api/ng/factsCenter/event, pulled ~02:50 GMT 15 Dec",
+ "booking": {
+  "method": "Logged-out public share endpoint POST https://www.football.com/api/ng/orders/share (no login, no stake, no bet placed); code read back via GET /api/ng/orders/share/<code> and compared leg by leg",
+  "codes": {
+   "slate": "T0NBBC",
+   "medium": null,
+   "mega": null
+  },
+  "verification": {
+   "slate": {
+    "code": "T0NBBC",
+    "legs_built": 4,
+    "legs_readback": 4,
+    "all_match": true,
+    "diffs": [],
+    "readback_total": 2.4
+   }
+  }
+ },
+ "slips": {
+  "slate": {
+   "code": "T0NBBC",
+   "odds": 2.4,
+   "booked": true,
+   "target": "8.00-10.00",
+   "short": true,
+   "legs": [
+    {
+     "competition": "Saudi Pro League",
+     "fixture": "Al Hazem v Al Qadsiah",
+     "fdc_name": "Al-Hazm v Al Qadsiah",
+     "kickoff_uk": "14:50 GMT",
+     "market": "Over 1.5",
+     "odds": 1.12,
+     "eventId": "sr:match:76638960",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 85.7,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #1 (85.70). Away pivot, no 2/X2. Qadsiah 6-0-1 away, 2.71 scored/g away; O1.5 75% blended; H2H 0-2, 1-5, 1-3 (2025-26). Qadsiah without Nandez, Diabate, Bonsu Baah (Elhasel). Value thin: 1.12 = 89% implied vs ~75-85% estimate."
+    },
+    {
+     "competition": "Saudi Pro League",
+     "fixture": "Al Ahli v Al Ettifaq",
+     "fdc_name": "Al Ahli Saudi FC v Al-Ettifaq FC",
+     "kickoff_uk": "17:00 GMT",
+     "market": "Over 2.5",
+     "odds": 1.4,
+     "eventId": "sr:match:76638954",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 2.5",
+     "seat": "S5",
+     "score": 74.7,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #3 (74.70). Ahli 7-0-0 at home, 3.43 scored/g there; O2.5 67%, 4 of last 5 H2H. 1.40 clears the 1.30 O2.5 floor. Ibanez return. Straight 1 avoided (Ettifaq draw 40%)."
+    },
+    {
+     "competition": "English League One",
+     "fixture": "Barnsley v MK Dons",
+     "fdc_name": "Barnsley FC v Milton Keynes Dons",
+     "kickoff_uk": "19:45 GMT",
+     "market": "Over 1.5",
+     "odds": 1.15,
+     "eventId": "sr:match:76166926",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 78.65,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #2 (78.65). Away pivot. O1.5 85%, 2.95g, BTTS 72%; last 5 H2H all 2+ goals (latest 4-4, stale H2H, low weight). Barnsley winless in 14, Kay banned, Shepherd/Larkeche doubts; MK Dons 4 out (Sports Mole)."
+    },
+    {
+     "competition": "English League Two",
+     "fixture": "Colchester United v Port Vale",
+     "fdc_name": "Colchester United v Port Vale",
+     "kickoff_uk": "19:45 GMT",
+     "market": "Over 1.5",
+     "odds": 1.33,
+     "eventId": "sr:match:75465106",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 67.1,
+     "seat5_scored": true,
+     "rationale": "Seat 5 reserve #7 (67.10), promoted. O1.5 80% vs 1.33 (75% implied), the only clear edge on the board. Draw risk so goals only. Colchester without Jack Payne (Squadmind)."
+    }
+   ],
+   "results": null,
+   "landed": null
+  },
+  "mid": null,
+  "mega": null
+ },
+ "slate": {
+  "code": "T0NBBC",
+  "odds": 2.4,
+  "booked": true,
+  "legs": [
+   {
+    "fx": "Al Hazem v Al Qadsiah",
+    "comp": "Saudi Pro League",
+    "ko": "14:50 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.12
+   },
+   {
+    "fx": "Al Ahli v Al Ettifaq",
+    "comp": "Saudi Pro League",
+    "ko": "17:00 GMT",
+    "mk": "Over 2.5",
+    "odds": 1.4
+   },
+   {
+    "fx": "Barnsley v MK Dons",
+    "comp": "English League One",
+    "ko": "19:45 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.15
+   },
+   {
+    "fx": "Colchester United v Port Vale",
+    "comp": "English League Two",
+    "ko": "19:45 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.33
+   }
+  ],
+  "results": null,
+  "landed": null
+ },
+ "mid": null,
+ "mega": null,
+ "safest4": null,
+ "not_built": "Medium skipped: only Doncaster v Oxford GG (1.57) was left for it, and a 20-50 Medium is impossible without sharing fixtures or padding. Mega optional on weekdays, skipped (12-15 legs not available). Safest 4 retired 13 Dec 2026.",
+ "rejected_at_step10": [
+  {
+   "fixture": "Dunfermline v Morton",
+   "competition": "Scottish Championship",
+   "kickoff_uk": "19:45 GMT",
+   "seat5_score": 72.8,
+   "reason": "1X priced 1.07, under the ~1.10 fallback leg floor (no value). Straight 1 (1.28) ruled out by draw risk (5 draws in last 10). Dropped, market not swapped."
+  },
+  {
+   "fixture": "Doncaster v Oxford",
+   "competition": "English League One",
+   "kickoff_uk": "19:45 GMT",
+   "seat5_score": 69.35,
+   "reason": "GG 1.57 is Medium-only (no GG on the fallback Slate) and the Medium was skipped: a single leg cannot make a 20-50 acca. Not swapped to O1.5."
+  },
+  {
+   "fixture": "Chippa United v AmaZulu",
+   "competition": "South African Premiership",
+   "kickoff_uk": "17:30 GMT",
+   "seat5_score": 68.1,
+   "reason": "Under 3.5 1.17 dropped: Seat 2 H2H last 5 = 1-5, 0-3, 2-1, 0-2, 1-2 (avg 3.4 goals, latest 1-5 in Apr 2026) undermines the low-scoring read; no verified injury news. Bets.co.za says Chippa had U2.5 in 13 of their last 14 PSL games, but the leg added only 1.17 to a slip that can't reach target."
+  },
+  {
+   "fixture": "Barrow v Forest Green",
+   "competition": "English National League",
+   "kickoff_uk": "19:45 GMT",
+   "seat5_score": 66.15,
+   "reason": "Pitch inspection 14:00 GMT after heavy rain (barrowafc.com); not confirmed on. Unusable."
+  },
+  {
+   "fixture": "Kaizer Chiefs v TS Galaxy",
+   "competition": "South African Premiership",
+   "kickoff_uk": "17:30 GMT",
+   "seat5_score": 63.75,
+   "reason": "Below cutoff. Neutral venue; U3.5 (1.21) would be on the favourite (trap); straight 1 (1.55) is a coin-flip home win. No compliant angle."
+  },
+  {
+   "fixture": "Durban City v Marumo",
+   "competition": "South African Premiership",
+   "kickoff_uk": "17:30 GMT",
+   "seat5_score": 54.3,
+   "reason": "Below cutoff, no market assigned by Seat 5; O1.5 1.51 on a 2.30 g/g league is not a strong angle. Not used."
+  },
+  {
+   "fixture": "Peterborough v Notts County",
+   "competition": "English League One",
+   "kickoff_uk": "19:45 GMT",
+   "seat5_score": 52.75,
+   "reason": "Below cutoff. Notts joint-worst attack (15 in 16); O1.5 1.27 would be a short O1.5 on a low-scoring tie (13 Dec lesson)."
+  }
+ ],
+ "rulebook_checks": {
+  "arsenal": 0,
+  "away_win_or_x2": 0,
+  "over_3_5_plus": 0,
+  "h2_over_1_5": 0,
+  "away_over_0_5": 0,
+  "home_team_corners": 0,
+  "o25_below_1_30": 0,
+  "under_2_5_count": 0,
+  "one_market_per_fixture": true,
+  "fixtures_shared_slate_medium_mega": 0,
+  "max_per_league_day": 2,
+  "league_counts": {
+   "Saudi Pro League": 2,
+   "English League One": 1,
+   "English League Two": 1
+  },
+  "team_goals_gg_on_slate": 0,
+  "under_3_5_on_blowout_risk": 0,
+  "legs_below_1_10": 0,
+  "all_kickoffs_from": "14:50 GMT",
+  "slate_in_8_10": false,
+  "medium_in_20_50": false,
+  "slate_target_lowered": false
+ },
+ "late_news": {
+  "al_hazem_al_qadsiah": "Qadsiah travelled without Nandez, Diabate, Bonsu Baah (not fully fit). Qadsiah 3rd (34 pts), Hazem 14th (13). https://elhasel.com/en/sports/11520",
+  "al_ahli_al_ettifaq": "Ibanez return decision with the Ahli coach (Elhasel); Ettifaq's Dembele and Larsson late calls (Seat 4). https://almaidan.com/news/9e36d8fb-744d-4c47-88e5-3dc387a4f047",
+  "barnsley_mk_dons": "Barnsley: Kay suspended; Richards, Jalo, Adeyemo injured; Shepherd, Larkeche doubts. MK Dons: MacGillivray, Wilson, Hepburn-Murphy, Nombe out. https://www.sportsmole.co.uk/football/barnsley/preview/barnsley-vs-mk-dons-prediction-team-news-lineups_611157.html",
+  "colchester_port_vale": "Colchester without Jack Payne (achilles). https://squadmind.ai/news/jack-payne-out-colchester-united-v-port-vale/",
+  "chippa_amazulu": "No verified injury/suspension list found (unverified). Bets.co.za preview: AmaZulu won 6 of last 7 PSL, all by one goal; Chippa U2.5 in 13 of last 14 PSL. https://www.bets.co.za/soccer/south-african-premier-division/chippa-united-vs-amazulu-predictions-20261214-0002/",
+  "barrow_forest_green": "Club statement: pitch inspection 2pm Tue 15 Dec after sustained heavy rain; early postponement explored. https://www.barrowafc.com/post/pitch-update-forest-green-rovers-h"
+ },
+ "odds_board": "Live football.com/ng prices pulled for 18 fixtures, saved at /workspace/fd-step10-1215/odds_live.json",
+ "notes": [
+  "Slate SHORT at 2.40 (4 legs), well below the 8.00-10.00 target. The target is not lowered: the pool held only 4 Slate-eligible legs once Dunfermline (1.07), Chippa (H2H), Barrow (pitch) and Doncaster (GG, Medium-only) were out. All 4 together come to 2.40, so 8.00 could not be reached without padding.",
+  "Value: Colchester O1.5 is the one clear edge (80% vs 75% implied). Hazem O1.5 1.12 and Ahli O2.5 1.40 are priced at or above the desk's estimates (thin value). Kept for conviction, flagged.",
+  "Seat 2 late notes applied: Chippa H2H avg 3.4 goals, so dropped; Barnsley/Doncaster H2H stale (low weight); Hazem and Dunfermline H2H supportive.",
+  "Barrow pitch inspection 14:00 GMT: if it's on, it still isn't added (slip already booked; no rebook without Sunny's say)."
+ ],
+ "prior_audit": "Mon 14 Dec audited in 2026-12-14.json (11W-1L, 91.7%); Page updated 15 Dec 02:35 GMT.",
+ "audit": null,
+ "status": "pending_audit",
+ "desk_code": "D",
+ "working_folder": "/workspace/fd-step10-1215",
+ "superseded_slips": []
+}
