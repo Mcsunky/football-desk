@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-16",
+ "desk": "D",
+ "seat": "Seat 6 - Final Verifier (Step 10)",
+ "generated_at_uk": "2026-12-16 ~00:55 GMT",
+ "odds_source": "football.com/ng public API, logged out: /api/ng/factsCenter/pcUpcomingEvents + /api/ng/factsCenter/event, pulled ~00:45 GMT 16 Dec",
+ "booking": {
+  "method": "Logged-out public share endpoint POST https://www.football.com/api/ng/orders/share (no login, no stake, no bet placed); code read back via GET /api/ng/orders/share/<code> and compared leg by leg",
+  "codes": {
+   "slate": "MG6U0M",
+   "medium": null,
+   "mega": null
+  },
+  "verification": {
+   "slate": {
+    "code": "MG6U0M",
+    "legs_built": 5,
+    "legs_readback": 5,
+    "all_match": true,
+    "diffs": [],
+    "readback_total": 3.93
+   }
+  }
+ },
+ "slips": {
+  "slate": {
+   "code": "MG6U0M",
+   "odds": 3.93,
+   "booked": true,
+   "target": "8.00-10.00",
+   "short": true,
+   "legs": [
+    {
+     "competition": "South African Premiership",
+     "fixture": "Richards Bay v Orlando Pirates",
+     "fdc_name": "Richards Bay FC v Orlando Pirates FC",
+     "kickoff_uk": "13:30 GMT",
+     "market": "Over 1.5",
+     "odds": 1.32,
+     "eventId": "sr:match:73258928",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 87.75,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #1 (87.75), supporting leg only, not the anchor. Away pivot (no 2/X2). 1.32 = 76% implied vs 95% blended; H2H only 2/5 O1.5 (1.8 g/g), last visit 2-2. Richards Bay 1 pt from 15 at home, conceding 2+ per home game; Pirates 9 goals in 3 away league wins; Pirates without CBs Zulu (suspended) and Sibisi (out for the year)."
+    },
+    {
+     "competition": "Saudi Pro League",
+     "fixture": "Al Fateh v Al Kholood",
+     "fdc_name": "Al-Fateh SC v Al-Kholood",
+     "kickoff_uk": "14:30 GMT",
+     "market": "Over 1.5",
+     "odds": 1.17,
+     "eventId": "sr:match:76638956",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 65.4,
+     "seat5_scored": true,
+     "rationale": "Seat 5 reserve #4 (65.40). 1.17 = 85% implied vs 95% blended, 3.52 g/g. Fateh conceding 2.17/g over the last 6; Kholood 25 goals in 15. Kholood without Ramiro Enrique (Forebet); Utkus doubt (Seat 4)."
+    },
+    {
+     "competition": "Saudi Pro League",
+     "fixture": "Al Fayha v Al Nassr",
+     "fdc_name": "Al-Fayha FC v Al Nassr Club",
+     "kickoff_uk": "16:00 GMT",
+     "market": "Over 2.5",
+     "odds": 1.45,
+     "eventId": "sr:match:76638958",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 2.5",
+     "seat": "S5",
+     "score": 83.8,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #2 (83.80). 1.45 clears the 1.30 O2.5 floor; 69% implied vs 67% blended and 5/5 H2H O2.5 (3.8 g/g). Thin value, kept on H2H. Nassr: Martinez back training but unlikely to start (Goal), Simakan (muscle) and Awad Aman (joint) awaiting tests (Elhasel); Al-Amri out (Seat 4)."
+    },
+    {
+     "competition": "South African Premiership",
+     "fixture": "Polokwane City v Golden Arrows",
+     "fdc_name": "Polokwane City v Lamontville Golden Arrows",
+     "kickoff_uk": "16:00 GMT",
+     "market": "Under 2.5",
+     "odds": 1.44,
+     "eventId": "sr:match:73258930",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "outcomeDesc": "Under 2.5",
+     "seat": "S5",
+     "score": 65.75,
+     "seat5_scored": true,
+     "rationale": "Seat 5 reserve #5 (65.75), the day's only Under 2.5. 1.44 = 69% implied. Polokwane drew 5 of last 6 at home and failed to score in last 3 home games; last meeting 0-0 (May 2026); H2H avg 1.0 g/g vs PSL 2.25 (Seat 2). Arrows without GK Maova (bets.co.za). No blowout flag."
+    },
+    {
+     "competition": "Greek Super League",
+     "fixture": "Atromitos v AEK Athens",
+     "fdc_name": "Atromitos Athinon v AEK Athens",
+     "kickoff_uk": "17:00 GMT",
+     "market": "Over 1.5",
+     "odds": 1.22,
+     "eventId": "sr:match:76407802",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "outcomeDesc": "Over 1.5",
+     "seat": "S5",
+     "score": 82.65,
+     "seat5_scored": true,
+     "rationale": "Seat 5 #3 (82.65). Away pivot (no 2/X2), no GG (Atromitos weak attack). 1.22 = 82% implied vs 90% blended; 4/5 H2H O2.5 (3.6 g/g). AEK near full strength: Koita expected to start, Varga and Kairinen available; only Zubkov and Arriaga out (Onsports, 15 Dec)."
+    }
+   ]
+  }
+ },
+ "slate": {
+  "code": "MG6U0M",
+  "odds": 3.93,
+  "booked": true,
+  "legs": [
+   {
+    "fx": "Richards Bay v Orlando Pirates",
+    "comp": "South African Premiership",
+    "ko": "13:30 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.32
+   },
+   {
+    "fx": "Al Fateh v Al Kholood",
+    "comp": "Saudi Pro League",
+    "ko": "14:30 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.17
+   },
+   {
+    "fx": "Al Fayha v Al Nassr",
+    "comp": "Saudi Pro League",
+    "ko": "16:00 GMT",
+    "mk": "Over 2.5",
+    "odds": 1.45
+   },
+   {
+    "fx": "Polokwane City v Golden Arrows",
+    "comp": "South African Premiership",
+    "ko": "16:00 GMT",
+    "mk": "Under 2.5",
+    "odds": 1.44
+   },
+   {
+    "fx": "Atromitos v AEK Athens",
+    "comp": "Greek Super League",
+    "ko": "17:00 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.22
+   }
+  ],
+  "results": null,
+  "landed": null
+ },
+ "mid": null,
+ "mega": null,
+ "safest4": null,
+ "not_built": "Medium skipped: after the Slate, no compliant fixtures were left to make a 20-50 acca without sharing fixtures or padding (only Fayha GG 1.81 was a Medium-only option, and Fayha is on the Slate). Mega optional on weekdays, skipped (12-15 legs not available). Safest 4 retired 13 Dec 2026. First 7 / Correct Score 5 not part of the desk brief for this run.",
+ "rejected_at_step10": [
+  {
+   "fixture": "Kashima Antlers v Machida Zelvia",
+   "competition": "J1 League",
+   "kickoff_uk": "10:00 GMT",
+   "seat5_score": 65.55,
+   "reason": "Over 1.5 1.35 = 74% implied vs 75% estimate (no value). Machida have conceded 13 in 18 (club preview) and 0.3 a game with 7 clean sheets in their last 10 (Sportsgambler); Kashima 1.7 scored a game. Low-scoring side, so no short O1.5. Dropped, market not swapped. Also 10:00 GMT, 3.5 hours before the rest of the slip.",
+   "sources": [
+    "https://www.antlers.co.jp/en-world/blogs/mdp/2026-27-j116-mp",
+    "https://www.sportsgambler.com/betting-tips/football/kashima-antlers-vs-machida-zelvia-prediction-lineups-odds-2026-12-16/"
+   ]
+  }
+ ],
+ "seat5_dropped": [
+  {
+   "fixture": "Gamba Osaka v Kashiwa Reysol",
+   "reason": "Seat 5 drop upheld: O1.5 lands only 60%, no short anchor (live O1.5 1.21)."
+  },
+  {
+   "fixture": "Al Shabab v Neom SC",
+   "reason": "Seat 5 drop upheld: 48.9, below the ~50 floor (live O1.5 1.21)."
+  }
+ ],
+ "rulebook_checks": {
+  "arsenal": 0,
+  "away_win_or_x2": 0,
+  "over_3_5_plus": 0,
+  "h2_over_1_5": 0,
+  "away_over_0_5": 0,
+  "home_team_corners": 0,
+  "o25_below_1_30": 0,
+  "under_2_5_count": 1,
+  "one_market_per_fixture": true,
+  "fixtures_shared_slate_medium_mega": 0,
+  "max_per_league_day": 2,
+  "league_counts": {
+   "South African Premiership": 2,
+   "Saudi Pro League": 2,
+   "Greek Super League": 1
+  },
+  "team_goals_gg_on_slate": 0,
+  "under_3_5_on_blowout_risk": 0,
+  "legs_below_1_10": 0,
+  "all_kickoffs_from": "13:30 GMT",
+  "slate_in_8_10": false,
+  "medium_in_20_50": false,
+  "slate_target_lowered": false
+ },
+ "late_news": {
+  "richards_bay_pirates": "Zulu suspended (4th booking), Sibisi out for the year; Chabatsane or Xoki to partner Seema. Richards Bay 1 pt from 15 at home, conceding 2+ per home game; Pirates 9 goals, 3 clean sheets in 3 away league games. https://www.orlandopiratesfc.com/news/betway-premiership-preview-richards-bay-5/ ; https://africasoccer.com/pirates-weigh-rare-chabatsane-start-after-zulu-suspension/",
+  "al_fayha_al_nassr": "Simakan (muscle strain) and Awad Aman (joint) treated, tests to decide (Elhasel). Inigo Martinez cleared to train but a start unlikely (Goal). https://elhasel.com/en/sports/11970 ; https://www.goal.com/en/news/al-nassr-receive-fresh-boost-ahead-of-al-fayha-clash-after-derby-revival/blt94700902ae404dee",
+  "atromitos_aek": "AEK: Koita expected to start, Varga and Kairinen available, only Zubkov and Arriaga out; Jovic and Zini up front (Onsports, 15 Dec 12:46). https://www.onsports.gr/podosfairo/superleague/story/881439/atromitos-aek-epistrefei-o-vasikos-koita-diathesimoi-vargka-kai-kairinen-gia-peristeri",
+  "al_fateh_al_kholood": "Fateh 1W-5L in last 6, conceding 2.17/g; Kholood unbeaten in 4, without Ramiro Enrique; otherwise full squads (Forebet). Utkus doubt per Seat 4 (unverified). https://www.forebet.com/en/football-match-previews/33218-al-fateh-face-al-kholood-club-struggling-hosts-welcome-in-form-opponents-",
+  "polokwane_golden_arrows": "Polokwane failed to score in last 3 home games, drew 5 of last 6 at home; last H2H 0-0 (May 2026); Arrows without GK Maova, Sede Dion went off injured last time (bets.co.za). Weather or pitch: nothing found. https://www.bets.co.za/soccer/south-african-premier-division/polokwane-city-vs-golden-arrows-predictions-20261215-0008/",
+  "kashima_machida": "Kashima on 2 days' rest, Machida conceded 13 in 18 (club preview). https://www.antlers.co.jp/en-world/blogs/mdp/2026-27-j116-mp"
+ },
+ "odds_board": "Live football.com/ng prices pulled for 8 fixtures, saved at /workspace/fd-step10-1216/odds_live.json",
+ "notes": [
+  "Slate SHORT at 3.93 (5 legs), well below the 8.00-10.00 target. The target is not lowered: the pool held only 5 Step 10-compliant legs after Kashima was rejected and Seat 5 dropped Gamba and Al Shabab. All 6 Seat 5 candidates together would only have reached 5.31.",
+  "Value: Richards Bay O1.5 (76% implied vs 95% blended) and Fateh O1.5 (85% vs 95%) and Atromitos O1.5 (82% vs 90%) show edges on the blended data; Fayha O2.5 1.45 is roughly fair (69% vs 67% blended), kept on the 5/5 H2H; Polokwane U2.5 1.44 backed by H2H and Polokwane's home scoring drought.",
+  "Richards Bay is a supporting leg, not the anchor (H2H 2/5 O1.5).",
+  "Nassr line-up tests (Simakan, Awad Aman) were unresolved at pull time."
+ ],
+ "prior_audit": "Tue 15 Dec audited in 2026-12-15.json (Slate T0NBBC 4/4, landed); Page updated 16 Dec 00:30 GMT.",
+ "audit": null,
+ "status": "pending_audit",
+ "desk_code": "D",
+ "page": null,
+ "working_folder": "/workspace/fd-step10-1216",
+ "superseded_slips": []
+}

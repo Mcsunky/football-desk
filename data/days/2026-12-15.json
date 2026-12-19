@@ -99,8 +99,13 @@
      "rationale": "Seat 5 reserve #7 (67.10), promoted. O1.5 80% vs 1.33 (75% implied), the only clear edge on the board. Draw risk so goals only. Colchester without Jack Payne (Squadmind)."
     }
    ],
-   "results": null,
-   "landed": null
+   "results": [
+    "won",
+    "won",
+    "won",
+    "won"
+   ],
+   "landed": true
   },
   "mid": null,
   "mega": null
@@ -139,8 +144,13 @@
     "odds": 1.33
    }
   ],
-  "results": null,
-  "landed": null
+  "results": [
+   "won",
+   "won",
+   "won",
+   "won"
+  ],
+  "landed": true
  },
  "mid": null,
  "mega": null,
@@ -238,9 +248,98 @@
   "Barrow pitch inspection 14:00 GMT: if it's on, it still isn't added (slip already booked; no rebook without Sunny's say)."
  ],
  "prior_audit": "Mon 14 Dec audited in 2026-12-14.json (11W-1L, 91.7%); Page updated 15 Dec 02:35 GMT.",
- "audit": null,
- "status": "pending_audit",
+ "audit": {
+  "audited_at_uk": "2026-12-16 00:30 GMT",
+  "overall_counted": {
+   "won": 4,
+   "lost": 0,
+   "void": 0,
+   "unverified": 0,
+   "strike_rate": 100.0
+  },
+  "slips": {
+   "slate": {
+    "won": 4,
+    "lost": 0,
+    "void": 0,
+    "strike_rate": 100.0,
+    "landed": true
+   }
+  },
+  "legs": {
+   "slate": [
+    {
+     "fx": "Al Hazem v Al Qadsiah",
+     "comp": "Saudi Pro League",
+     "mk": "Over 1.5",
+     "odds": 1.12,
+     "score": "1-6",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401900851",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-15"
+    },
+    {
+     "fx": "Al Ahli v Al Ettifaq",
+     "comp": "Saudi Pro League",
+     "mk": "Over 2.5",
+     "odds": 1.4,
+     "score": "3-1",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401900854",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-15"
+    },
+    {
+     "fx": "Barnsley v MK Dons",
+     "comp": "English League One",
+     "mk": "Over 1.5",
+     "odds": 1.15,
+     "score": "1-1",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401880825",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-15"
+    },
+    {
+     "fx": "Colchester United v Port Vale",
+     "comp": "English League Two",
+     "mk": "Over 1.5",
+     "odds": 1.33,
+     "score": "2-1",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401881345",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-15"
+    }
+   ]
+  },
+  "running_desk_total": {
+   "day1": "19W-9L-1V",
+   "day2": "28W-6L-0V",
+   "day3": "11W-1L-0V",
+   "day4": "4W-0L-0V",
+   "won": 62,
+   "lost": 16,
+   "void": 1,
+   "unverified": 0,
+   "counted_legs": 78,
+   "strike_rate": 79.5
+  },
+  "safest4": null,
+  "safest4_note": "Not built: Safest 4-leg ticket retired 13 Dec 2026 (RULEBOOK section 5). No Medium or Mega built on 15 Dec (Medium skipped for lack of eligible legs; Mega optional on weekdays).",
+  "superseded_note": "No superseded slips on 15 Dec.",
+  "sources": "ESPN match page linked per leg (all 4 show Full Time / final score in the page title). All 4 legs also appear on the BBC Sport scores page for 15 Dec (Full time) and match ESPN exactly: Al Hazem 1-6 Al Qadsiah, Al Ahli 3-1 Al Ettifaq, Barnsley 1-1 MK Dons, Colchester United 2-1 Port Vale. None postponed, abandoned or unverified.",
+  "lessons": [
+   "The short Slate went 4/4 and landed, with every leg a goals line on a tie whose scoring record backed it: Over 1.5 3/3 (Al Hazem 1-6 Al Qadsiah, Barnsley 1-1 MK Dons, Colchester 2-1 Port Vale) and Over 2.5 1/1 (Al Ahli 3-1 Al Ettifaq). Keeping only the four legs that passed every screen, instead of padding to reach 8.00, cost nothing on results. A landed short Slate still does not lower the 8.00-10.00 target, and at 2.40 it returned little.",
+   "Barnsley 1-1 MK Dons Over 1.5 at 1.15 landed with no goals to spare, even though Barnsley came in winless in 14. Poor results do not mean few goals, so judge a short Over 1.5 on both sides' scoring and conceding record, not on league form. One game is thin evidence, so keep watching short Over 1.5 legs on struggling sides."
+  ]
+ },
+ "status": "audited",
  "desk_code": "D",
+ "page": {
+  "canvas_id": "d1c03651-16de-4a58-af06-635da9b3d794",
+  "url": "https://cursor.com/canvas/store-67ba6812-d3cf-4a70-9bf8-a87061fc1361/d1c03651-16de-4a58-af06-635da9b3d794",
+  "updated": true,
+  "updated_at_uk": "2026-12-16 00:30 GMT",
+  "note": "Edited in place (EditCanvas, no new Page) on 16 Dec 2026: added 1 SLIPS row for 2026-12-15 (D Slate T0NBBC 4-0 Landed, counted) and 2 LESSONS dated 2026-12-15. Metrics, charts and Desk vs baseline recompute from the arrays. Desk totals now 62W-16L-1V (79.5%) across 78 counted legs."
+ },
  "working_folder": "/workspace/fd-step10-1215",
  "superseded_slips": []
 }
