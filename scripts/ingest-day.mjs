@@ -13,9 +13,11 @@
  *
  * Strike rate is won / (won + lost). Voids and unverified legs stay out.
  * Slate, Medium, Mega and First 7 (including First 7 Under 2.5) count.
- * Safest 4, correct-score slips, and superseded or replaced slips do not.
+ * Safest 4, the optional 7-game HT Draw (ht_x_7), correct-score slips, and
+ * superseded or replaced slips do not.
  * Safest 4 was retired after Day 1 (12 Dec 2026). Later Football Desk days
- * publish three slips: Slate, Medium and Mega. A day file may omit safest4.
+ * publish Slate, Medium and Mega, and may also carry an optional ht_x_7
+ * Half-Time Draw acca. A day file may omit safest4 and ht_x_7.
  *
  * Baseline totals are taken from the final leg results in the snapshot.
  * Those results settle the 6 Dec pending legs, and they are what produce
@@ -103,6 +105,7 @@ function toLeg(record, backup) {
   if (!source) source = httpUrl(backup?.source);
   const score = record.score == null || record.score === '' ? null : String(record.score);
   const scoreNote = typeof record.score_note === 'string' && record.score_note.trim() ? record.score_note.trim() : null;
+  const scoreKind = record.scoreKind === 'ht' || backup?.scoreKind === 'ht' ? 'ht' : 'ft';
   return {
     fixture,
     competition: competition ? String(competition) : null,
@@ -110,15 +113,32 @@ function toLeg(record, backup) {
     odds,
     score,
     scoreNote,
+    scoreKind,
     outcome,
     source,
     kickoff: kickoff ? String(kickoff) : null,
   };
 }
 
+function halfTimeScore(record) {
+  if (!record || typeof record !== 'object') return null;
+  const value = record.ht_score ?? record.half_time_score ?? record.ht ?? record.score_ht ?? record.score;
+  return value == null || value === '' ? null : String(value);
+}
+
+function isObject(value) {
+  return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
 function fixtureIndex(data) {
   const map = new Map();
-  const keys = ['slate', 'mid', 'mega', 'first7', 'first7_combined', 'first7_u25', 'slate_superseded', 'correct_score_5', 'correct_score_5_v1'];
+  const keys = ['slate', 'mid', 'mega', 'ht_x_7', 'first7', 'first7_combined', 'first7_u25', 'slate_superseded', 'correct_score_5', 'correct_score_5_v1'];
+  if (data.slips && isObject(data.slips.ht_x_7) && Array.isArray(data.slips.ht_x_7.legs)) {
+    for (const leg of data.slips.ht_x_7.legs) {
+      const fixture = String(leg.fx || leg.fixture || '').trim();
+      if (fixture && !map.has(fixture)) map.set(fixture, leg);
+    }
+  }
   for (const key of keys) {
     const slip = data[key];
     if (!slip || !Array.isArray(slip.legs)) continue;
@@ -130,7 +150,7 @@ function fixtureIndex(data) {
   return map;
 }
 
-function legsFromSlip(slip, index) {
+function legsFromSlip(slip, index, scoreKind = 'ft') {
   if (!slip || Array.isArray(slip)) return [];
   const legs = Array.isArray(slip.legs) ? slip.legs : [];
   const results = Array.isArray(slip.results) ? slip.results : [];
@@ -139,24 +159,45 @@ function legsFromSlip(slip, index) {
       .map((result) => {
         const named = legs.find((leg) => leg && (leg.fx || leg.fixture) === result.fx);
         const backup = named || index.get(result.fx) || null;
-        return toLeg(result, backup);
+        return toLeg({ ...result, score: scoreKind === 'ht' ? halfTimeScore(result) : result.score, scoreKind }, backup);
       })
       .filter(Boolean);
   }
   if (results.length > 0 && results.every((item) => typeof item === 'string') && legs.length === results.length) {
     return legs
-      .map((leg, i) => toLeg({ ...leg, result: results[i] }, index.get(leg.fx || leg.fixture) || null))
+      .map((leg, i) =>
+        toLeg(
+          {
+            ...leg,
+            result: results[i],
+            score: scoreKind === 'ht' ? halfTimeScore(leg) : leg.score,
+            scoreKind,
+          },
+          index.get(leg.fx || leg.fixture) || null,
+        ),
+      )
       .filter(Boolean);
   }
   // A prediction leg carries a seat score, not a full-time score. Only an
   // explicit result settles the leg. Otherwise the slip stays pending.
   if (legs.some((leg) => leg && (leg.result || leg.outcome))) {
-    return legs.map((leg) => toLeg(leg, null)).filter(Boolean);
+    return legs
+      .map((leg) =>
+        toLeg(
+          {
+            ...leg,
+            score: scoreKind === 'ht' ? halfTimeScore(leg) : leg.score,
+            scoreKind,
+          },
+          null,
+        ),
+      )
+      .filter(Boolean);
   }
   return [];
 }
 
-function pendingLegs(slip) {
+function pendingLegs(slip, scoreKind = 'ft') {
   if (!slip || !Array.isArray(slip.legs)) return [];
   return slip.legs
     .map((leg) =>
@@ -168,6 +209,7 @@ function pendingLegs(slip) {
           odds: leg.odds,
           ko: leg.kickoff_uk || leg.ko,
           outcome: 'pending',
+          scoreKind,
         },
         null,
       ),
@@ -198,6 +240,7 @@ function slipType(key) {
   if (base === 'slate') return 'slate';
   if (base === 'mid') return 'medium';
   if (base === 'mega') return 'mega';
+  if (base === 'ht_x_7') return 'ht_x_7';
   if (base === 'safest4') return 'safest4';
   if (base.startsWith('first7')) return 'first7';
   if (base.startsWith('correct_score')) return 'correct-score';
@@ -209,6 +252,7 @@ function slipLabel(key) {
   if (base === 'slate') return 'Slate';
   if (base === 'mid') return 'Medium';
   if (base === 'mega') return 'Mega';
+  if (base === 'ht_x_7') return 'HT X · 7-Game Draw';
   if (base === 'safest4') return 'Safest 4';
   if (base === 'first7_u25') return 'First 7 Under 2.5';
   if (base === 'first7' || base === 'first7_combined') return 'First 7';
@@ -221,7 +265,7 @@ function statusFor(key, landed, counts) {
   if (key.endsWith('_superseded')) return 'Superseded';
   if (counts.pending > 0 && counts.won + counts.lost + counts.void === 0) return 'Unsettled';
   if (landed === true) return 'Landed';
-  return 'Missed';
+  return 'Lost';
 }
 
 function makeSlip({ date, desk, key, code, legs, total, target, note, landed, idSuffix }) {
@@ -290,7 +334,7 @@ function rejectionsFrom(data) {
 function auditedAt(data) {
   if (data.audit && typeof data.audit.audited_at_uk === 'string') return data.audit.audited_at_uk;
   if (data.audit && typeof data.audit.audited_at === 'string') return data.audit.audited_at;
-  for (const key of ['slate', 'mid', 'mega', 'first7']) {
+  for (const key of ['slate', 'mid', 'mega', 'ht_x_7', 'first7']) {
     const summary = data[key] && data[key].summary;
     if (summary && typeof summary.audited === 'string') return summary.audited;
   }
@@ -394,6 +438,12 @@ function safestSlips(date, desk, data, index) {
 function deskSlip(data, key) {
   // An explicit null (mega not built, Safest 4 retired) stays off the page.
   // A missing key may still live under slips.medium / slips.slate.
+  // ht_x_7 is optional: read a real slip from the top level or from slips.ht_x_7.
+  if (key === 'ht_x_7') {
+    if (isObject(data.ht_x_7)) return data.ht_x_7;
+    if (isObject(data.slips) && isObject(data.slips.ht_x_7)) return data.slips.ht_x_7;
+    return null;
+  }
   if (Object.prototype.hasOwnProperty.call(data, key)) {
     const slip = data[key];
     if (slip && typeof slip === 'object' && !Array.isArray(slip)) return slip;
@@ -407,6 +457,51 @@ function deskSlip(data, key) {
     if (slip && typeof slip === 'object' && !Array.isArray(slip)) return slip;
   }
   return null;
+}
+
+function slipAuditSummary(data, key) {
+  const audit = data.audit;
+  if (!isObject(audit)) return null;
+  if (isObject(audit.slips) && isObject(audit.slips[key])) return audit.slips[key];
+  if (key === 'ht_x_7' && isObject(audit.ht_x_7)) return audit.ht_x_7;
+  return null;
+}
+
+function auditedLegsFor(data, key) {
+  const fromLegs = data.audit && data.audit.legs ? data.audit.legs[key] : null;
+  if (Array.isArray(fromLegs) && fromLegs.length > 0) return fromLegs;
+  const summary = slipAuditSummary(data, key);
+  if (summary && Array.isArray(summary.legs) && summary.legs.length > 0) return summary.legs;
+  return null;
+}
+
+function slipCode(data, key, slip) {
+  if (slip && typeof slip.code === 'string' && slip.code.trim()) return slip.code.trim();
+  const codes = data.booking && data.booking.codes;
+  if (codes && typeof codes[key] === 'string' && codes[key].trim()) return codes[key].trim();
+  return null;
+}
+
+function slipLanded(slip, summary) {
+  if (slip && typeof slip.landed === 'boolean') return slip.landed;
+  if (summary && typeof summary.landed === 'boolean') return summary.landed;
+  return null;
+}
+
+function verifySlipSummary(date, slips, key, summary) {
+  if (!isObject(summary)) return;
+  const match = slips.find((item) => {
+    if (key === 'ht_x_7') return item.type === 'ht_x_7';
+    if (!item.countsInTotal && key !== 'safest4') return false;
+    if (key === 'mid') return item.type === 'medium';
+    if (key === 'safest4') return item.type === 'safest4';
+    return item.type === key;
+  });
+  if (!match) throw new Error(`${date} missing audited slip ${key}`);
+  if (typeof summary.won !== 'number' || typeof summary.lost !== 'number') return;
+  if (match.won !== summary.won || match.lost !== summary.lost || match.void !== (summary.void || 0) || (typeof summary.strike_rate === 'number' && match.strikeRate !== summary.strike_rate)) {
+    throw new Error(`${date} ${key} normalised ${match.won}/${match.lost}/${match.void} ${match.strikeRate} against audit ${summary.won}/${summary.lost}/${summary.void} ${summary.strike_rate}`);
+  }
 }
 
 function slipNote(slip) {
@@ -447,12 +542,15 @@ function slipsFromSuperseded(date, data) {
 function slipsFromDesk(date, data) {
   const index = fixtureIndex(data);
   const slips = [];
-  // safest4 is optional. Day 1 keeps it; later days are slate, mid and mega.
+  // safest4 and ht_x_7 are optional. Day 1 keeps Safest 4; later days are
+  // slate, mid and mega, plus ht_x_7 when that Half-Time Draw acca is built.
   // A null slip is retired or not built and is left off the board.
-  for (const key of ['slate', 'safest4', 'mid', 'mega']) {
+  for (const key of ['slate', 'safest4', 'mid', 'mega', 'ht_x_7']) {
     const slip = deskSlip(data, key);
     if (!slip || slip.built === false) continue;
-    const audited = data.audit && data.audit.legs ? data.audit.legs[key] : null;
+    const scoreKind = key === 'ht_x_7' ? 'ht' : 'ft';
+    const summary = slipAuditSummary(data, key);
+    const audited = auditedLegsFor(data, key);
     let legs = [];
     if (Array.isArray(audited) && audited.length > 0) {
       legs = audited
@@ -461,9 +559,13 @@ function slipsFromDesk(date, data) {
           return toLeg(
             {
               fx: item.fx,
+              comp: item.comp || item.competition,
+              ko: item.ko || item.kickoff_uk || item.kickoff,
               mk: item.mk,
               odds: item.odds,
-              score: item.score,
+              score: scoreKind === 'ht' ? halfTimeScore(item) : item.score,
+              score_note: item.score_note,
+              scoreKind,
               outcome: item.outcome,
               source: item.source,
             },
@@ -472,8 +574,8 @@ function slipsFromDesk(date, data) {
         })
         .filter(Boolean);
     } else {
-      legs = legsFromSlip(slip, index);
-      if (legs.length === 0) legs = pendingLegs(slip);
+      legs = legsFromSlip(slip, index, scoreKind);
+      if (legs.length === 0) legs = pendingLegs(slip, scoreKind);
     }
     if (legs.length === 0) continue;
     slips.push(
@@ -481,12 +583,12 @@ function slipsFromDesk(date, data) {
         date,
         desk: 'D',
         key,
-        code: slip.code || null,
+        code: slipCode(data, key, slip),
         legs,
         total: totalOdds(slip),
         target: typeof slip.target === 'string' ? slip.target : null,
         note: slipNote(slip),
-        landed: typeof slip.landed === 'boolean' ? slip.landed : null,
+        landed: slipLanded(slip, summary),
         idSuffix: key,
       }),
     );
@@ -507,17 +609,11 @@ function slipsFromDesk(date, data) {
     if (data.audit.slips) {
       for (const [key, summary] of Object.entries(data.audit.slips)) {
         if (!summary || typeof summary !== 'object') continue;
-        const match = slips.find((item) => {
-          if (!item.countsInTotal && key !== 'safest4') return false;
-          if (key === 'mid') return item.type === 'medium';
-          if (key === 'safest4') return item.type === 'safest4';
-          return item.type === key;
-        });
-        if (!match) throw new Error(`${date} missing audited slip ${key}`);
-        if (match.won !== summary.won || match.lost !== summary.lost || match.void !== (summary.void || 0) || match.strikeRate !== summary.strike_rate) {
-          throw new Error(`${date} ${key} normalised ${match.won}/${match.lost}/${match.void} ${match.strikeRate} against audit ${summary.won}/${summary.lost}/${summary.void} ${summary.strike_rate}`);
-        }
+        verifySlipSummary(date, slips, key, summary);
       }
+    }
+    if (data.audit.ht_x_7 && !(data.audit.slips && data.audit.slips.ht_x_7)) {
+      verifySlipSummary(date, slips, 'ht_x_7', data.audit.ht_x_7);
     }
   }
   return slips;
@@ -649,6 +745,9 @@ function assertLedger(ledger) {
   for (const slip of ledger.slips) {
     if (slip.desk === 'D' && slip.type === 'safest4' && slip.date > '2026-12-12') {
       throw new Error(`Safest 4 was retired after 12 Dec and must not be published on ${slip.date}`);
+    }
+    if (slip.type === 'ht_x_7' && slip.countsInTotal) {
+      throw new Error(`${slip.id} ht_x_7 must stay outside the counted strike rate`);
     }
   }
 }

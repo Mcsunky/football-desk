@@ -1,8 +1,8 @@
 export type DeskId = 'D' | 'B';
 
-export type SlipType = 'slate' | 'safest4' | 'medium' | 'mega' | 'first7' | 'correct-score';
+export type SlipType = 'slate' | 'safest4' | 'medium' | 'mega' | 'ht_x_7' | 'first7' | 'correct-score';
 
-export type SlipStatus = 'Landed' | 'Missed' | 'Superseded' | 'Replaced' | 'Unsettled';
+export type SlipStatus = 'Landed' | 'Lost' | 'Superseded' | 'Replaced' | 'Unsettled';
 
 export type Outcome = 'won' | 'lost' | 'void' | 'pending' | 'unverified';
 
@@ -13,6 +13,7 @@ export type Leg = {
   odds: number | null;
   score: string | null;
   scoreNote: string | null;
+  scoreKind?: 'ft' | 'ht';
   outcome: Outcome;
   source: string | null;
   kickoff: string | null;

@@ -22,6 +22,7 @@ Until `audit` is an object, the day stays pending. When it is filled in, the nex
 ## What the page does with the file
 
 - Active slips are the top-level `slate`, `mid`, and `mega` objects. A `null` slip is not shown.
+- An optional 7-game Half-Time Draw may sit at top-level `ht_x_7` or under `slips.ht_x_7`. The page shows its booking code, legs, odds, and audited half-time outcomes. It stays out of the counted strike rate.
 - Safest 4 stays in `data/days/2026-12-12.json` only, and the page marks it excluded. After 12 Dec 2026 leave `safest4` as `null` or omit it. Do not publish it as an active slip.
 - A replaced ticket belongs in `superseded_slips`. It stays on that day, marked superseded, and out of the strike rate.
 - Counted slips are Slate, Medium, and Mega. The strike rate is won divided by won plus lost. Voids and unverified legs stay out.

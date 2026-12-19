@@ -4,15 +4,15 @@
       "id": "D",
       "name": "Football Desk",
       "role": "Six-seat",
-      "won": 47,
-      "lost": 15,
+      "won": 66,
+      "lost": 17,
       "void": 1,
-      "settled": 62,
-      "strikeRate": 75.8,
-      "days": 3,
+      "settled": 83,
+      "strikeRate": 79.5,
+      "days": 5,
       "from": "2026-12-12",
-      "to": "2026-12-14",
-      "slips": 10
+      "to": "2026-12-16",
+      "slips": 12
     },
     "B": {
       "id": "B",
@@ -344,12 +344,12 @@
     {
       "date": "2026-12-14",
       "desk": "D",
-      "won": 0,
-      "lost": 0,
+      "won": 11,
+      "lost": 1,
       "void": 0,
-      "settled": 0,
-      "strikeRate": null,
-      "auditedAt": null,
+      "settled": 12,
+      "strikeRate": 91.7,
+      "auditedAt": "2026-12-15 02:30 GMT",
       "notes": [
         "Slate fallback mode: no team goals, GG, corners or 2H Multigoals on the Slate.",
         "Medium fell short of 20-50 (6.28): combined product of all 12 defensible legs was ~28, so 8.00+ Slate and 20+ Medium together were impossible without data-thin padding. Slate target prioritised (Sunny: never reduce).",
@@ -417,6 +417,114 @@
           "reason": "Low-scoring tie (1.99g); no short O1.5 anchor (lesson). Incomplete data."
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "desk": "D",
+      "won": 4,
+      "lost": 0,
+      "void": 0,
+      "settled": 4,
+      "strikeRate": 100,
+      "auditedAt": "2026-12-16 00:30 GMT",
+      "notes": [
+        "Slate SHORT at 2.40 (4 legs), well below the 8.00-10.00 target. The target is not lowered: the pool held only 4 Slate-eligible legs once Dunfermline (1.07), Chippa (H2H), Barrow (pitch) and Doncaster (GG, Medium-only) were out. All 4 together come to 2.40, so 8.00 could not be reached without padding.",
+        "Value: Colchester O1.5 is the one clear edge (80% vs 75% implied). Hazem O1.5 1.12 and Ahli O2.5 1.40 are priced at or above the desk's estimates (thin value). Kept for conviction, flagged.",
+        "Seat 2 late notes applied: Chippa H2H avg 3.4 goals, so dropped; Barnsley/Doncaster H2H stale (low weight); Hazem and Dunfermline H2H supportive.",
+        "Barrow pitch inspection 14:00 GMT: if it's on, it still isn't added (slip already booked; no rebook without Sunny's say).",
+        "Mon 14 Dec audited in 2026-12-14.json (11W-1L, 91.7%); Page updated 15 Dec 02:35 GMT.",
+        "Medium skipped: only Doncaster v Oxford GG (1.57) was left for it, and a 20-50 Medium is impossible without sharing fixtures or padding. Mega optional on weekdays, skipped (12-15 legs not available). Safest 4 retired 13 Dec 2026.",
+        "Arsenal fixtures: 0",
+        "Away win or X2: 0",
+        "Over 3.5 or higher: 0",
+        "Under 2.5 legs: 0",
+        "Fixtures shared across Slate, Medium and Mega: 0",
+        "All kickoffs from 14:50 GMT"
+      ],
+      "rejections": [
+        {
+          "fixture": "Dunfermline v Morton",
+          "competition": "Scottish Championship",
+          "kickoff": "19:45 GMT",
+          "seatScore": 72.8,
+          "reason": "1X priced 1.07, under the ~1.10 fallback leg floor (no value). Straight 1 (1.28) ruled out by draw risk (5 draws in last 10). Dropped, market not swapped."
+        },
+        {
+          "fixture": "Doncaster v Oxford",
+          "competition": "English League One",
+          "kickoff": "19:45 GMT",
+          "seatScore": 69.35,
+          "reason": "GG 1.57 is Medium-only (no GG on the fallback Slate) and the Medium was skipped: a single leg cannot make a 20-50 acca. Not swapped to O1.5."
+        },
+        {
+          "fixture": "Chippa United v AmaZulu",
+          "competition": "South African Premiership",
+          "kickoff": "17:30 GMT",
+          "seatScore": 68.1,
+          "reason": "Under 3.5 1.17 dropped: Seat 2 H2H last 5 = 1-5, 0-3, 2-1, 0-2, 1-2 (avg 3.4 goals, latest 1-5 in Apr 2026) undermines the low-scoring read; no verified injury news. Bets.co.za says Chippa had U2.5 in 13 of their last 14 PSL games, but the leg added only 1.17 to a slip that can't reach target."
+        },
+        {
+          "fixture": "Barrow v Forest Green",
+          "competition": "English National League",
+          "kickoff": "19:45 GMT",
+          "seatScore": 66.15,
+          "reason": "Pitch inspection 14:00 GMT after heavy rain (barrowafc.com); not confirmed on. Unusable."
+        },
+        {
+          "fixture": "Kaizer Chiefs v TS Galaxy",
+          "competition": "South African Premiership",
+          "kickoff": "17:30 GMT",
+          "seatScore": 63.75,
+          "reason": "Below cutoff. Neutral venue; U3.5 (1.21) would be on the favourite (trap); straight 1 (1.55) is a coin-flip home win. No compliant angle."
+        },
+        {
+          "fixture": "Durban City v Marumo",
+          "competition": "South African Premiership",
+          "kickoff": "17:30 GMT",
+          "seatScore": 54.3,
+          "reason": "Below cutoff, no market assigned by Seat 5; O1.5 1.51 on a 2.30 g/g league is not a strong angle. Not used."
+        },
+        {
+          "fixture": "Peterborough v Notts County",
+          "competition": "English League One",
+          "kickoff": "19:45 GMT",
+          "seatScore": 52.75,
+          "reason": "Below cutoff. Notts joint-worst attack (15 in 16); O1.5 1.27 would be a short O1.5 on a low-scoring tie (13 Dec lesson)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "desk": "D",
+      "won": 4,
+      "lost": 1,
+      "void": 0,
+      "settled": 5,
+      "strikeRate": 80,
+      "auditedAt": "2026-12-19 ~03:05 GMT",
+      "notes": [
+        "Slate SHORT at 3.93 (5 legs), well below the 8.00-10.00 target. The target is not lowered: the pool held only 5 Step 10-compliant legs after Kashima was rejected and Seat 5 dropped Gamba and Al Shabab. All 6 Seat 5 candidates together would only have reached 5.31.",
+        "Value: Richards Bay O1.5 (76% implied vs 95% blended) and Fateh O1.5 (85% vs 95%) and Atromitos O1.5 (82% vs 90%) show edges on the blended data; Fayha O2.5 1.45 is roughly fair (69% vs 67% blended), kept on the 5/5 H2H; Polokwane U2.5 1.44 backed by H2H and Polokwane's home scoring drought.",
+        "Richards Bay is a supporting leg, not the anchor (H2H 2/5 O1.5).",
+        "Nassr line-up tests (Simakan, Awad Aman) were unresolved at pull time.",
+        "Tue 15 Dec audited in 2026-12-15.json (Slate T0NBBC 4/4, landed); Page updated 16 Dec 00:30 GMT.",
+        "Medium skipped: after the Slate, no compliant fixtures were left to make a 20-50 acca without sharing fixtures or padding (only Fayha GG 1.81 was a Medium-only option, and Fayha is on the Slate). Mega optional on weekdays, skipped (12-15 legs not available). Safest 4 retired 13 Dec 2026. First 7 / Correct Score 5 not part of the desk brief for this run.",
+        "Arsenal fixtures: 0",
+        "Away win or X2: 0",
+        "Over 3.5 or higher: 0",
+        "Under 2.5 legs: 1",
+        "Fixtures shared across Slate, Medium and Mega: 0",
+        "All kickoffs from 13:30 GMT"
+      ],
+      "rejections": [
+        {
+          "fixture": "Kashima Antlers v Machida Zelvia",
+          "competition": "J1 League",
+          "kickoff": "10:00 GMT",
+          "seatScore": 65.55,
+          "reason": "Over 1.5 1.35 = 74% implied vs 75% estimate (no value). Machida have conceded 13 in 18 (club preview) and 0.3 a game with 7 clean sheets in their last 10 (Sportsgambler); Kashima 1.7 scored a game. Low-scoring side, so no short O1.5. Dropped, market not swapped. Also 10:00 GMT, 3.5 hours before the rest of the slip."
+        }
+      ]
     }
   ],
   "slips": [
@@ -437,7 +545,7 @@
       "unverified": 0,
       "strikeRate": 60,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Ahli SC v Al Faisaly",
@@ -446,6 +554,7 @@
           "odds": 1.26,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Cr1QHQJP/#/match-summary",
           "kickoff": "15:15"
@@ -457,6 +566,7 @@
           "odds": 1.25,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/jTOSJbmf/#/match-summary",
           "kickoff": "16:00"
@@ -468,6 +578,7 @@
           "odds": 1.47,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GleHQ9YP/#/match-summary",
           "kickoff": "17:00"
@@ -479,6 +590,7 @@
           "odds": 1.22,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/8CDmvyIG/#/match-summary",
           "kickoff": "17:30"
@@ -490,6 +602,7 @@
           "odds": 1.17,
           "score": "1-6",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2eAXYTbL/#/match-summary",
           "kickoff": "18:30"
@@ -501,6 +614,7 @@
           "odds": 1.58,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/nV0g660B/#/match-summary",
           "kickoff": "19:00"
@@ -512,6 +626,7 @@
           "odds": 1.27,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/6JLye6uf/#/match-summary",
           "kickoff": "19:45"
@@ -523,6 +638,7 @@
           "odds": 1.21,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/OAf8l0cB/#/match-summary",
           "kickoff": "19:45"
@@ -534,6 +650,7 @@
           "odds": 1.17,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/v9iZHQq9/#/match-summary",
           "kickoff": "20:15"
@@ -545,6 +662,7 @@
           "odds": 1.18,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Y3ULfwVG/#/match-summary",
           "kickoff": "20:30"
@@ -577,6 +695,7 @@
           "odds": 1.48,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GleHQ9YP/#/match-summary",
           "kickoff": "17:00"
@@ -588,6 +707,7 @@
           "odds": 1.27,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/6JLye6uf/#/match-summary",
           "kickoff": "19:45"
@@ -599,6 +719,7 @@
           "odds": 1.41,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/YoDu3Xa5/#/match-summary",
           "kickoff": "19:45"
@@ -610,6 +731,7 @@
           "odds": 1.42,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/KU7VDHIi/#/match-summary",
           "kickoff": "17:30"
@@ -621,6 +743,7 @@
           "odds": 1.22,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/8CDmvyIG/#/match-summary",
           "kickoff": "17:30"
@@ -632,6 +755,7 @@
           "odds": 1.49,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/v9iZHQq9/#/match-summary",
           "kickoff": "20:15"
@@ -643,6 +767,7 @@
           "odds": 1.58,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/nV0g660B/#/match-summary",
           "kickoff": "19:00"
@@ -654,6 +779,7 @@
           "odds": 1.25,
           "score": "3-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GprB3LZi/#/match-summary",
           "kickoff": "18:00"
@@ -665,6 +791,7 @@
           "odds": 1.26,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Cr1QHQJP/#/match-summary",
           "kickoff": "15:15"
@@ -688,7 +815,7 @@
       "unverified": 0,
       "strikeRate": 37.5,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "FC Tokyo v Kawasaki Frontale",
@@ -697,6 +824,7 @@
           "odds": 1.7,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hrEM9yCL/#/match-summary",
           "kickoff": "09:30"
@@ -708,6 +836,7 @@
           "odds": 1.63,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/bLAWeqc6/#/match-summary",
           "kickoff": "12:40"
@@ -719,6 +848,7 @@
           "odds": 1.54,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/j31hEIef/#/match-summary",
           "kickoff": "19:30"
@@ -730,6 +860,7 @@
           "odds": 1.82,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Wxo2X5BC/#/match-summary",
           "kickoff": "19:30"
@@ -741,6 +872,7 @@
           "odds": 1.55,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/O68YNR2s/#/match-summary",
           "kickoff": "18:00"
@@ -752,6 +884,7 @@
           "odds": 1.3,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/UXKJEyE5/#/match-summary",
           "kickoff": "20:00"
@@ -763,6 +896,7 @@
           "odds": 1.43,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/IVxOEJDs/#/match-summary",
           "kickoff": "19:00"
@@ -774,6 +908,7 @@
           "odds": 1.36,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0OqIaZhf/#/match-summary",
           "kickoff": "19:30"
@@ -797,7 +932,7 @@
       "unverified": 0,
       "strikeRate": 80,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Middlesbrough v Derby",
@@ -806,6 +941,7 @@
           "odds": 1.22,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/fR4p6gKt/#/match-summary",
           "kickoff": "12:30"
@@ -817,6 +953,7 @@
           "odds": 1.35,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jaqnylCm/#/match-summary",
           "kickoff": "14:00"
@@ -828,6 +965,7 @@
           "odds": 1.3,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Wt38AzeJ/#/match-summary",
           "kickoff": "14:30"
@@ -839,6 +977,7 @@
           "odds": 1.18,
           "score": "5-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0xTZUJgt/#/match-summary",
           "kickoff": "15:00"
@@ -850,6 +989,7 @@
           "odds": 1.16,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8tVu2x0e/#/match-summary",
           "kickoff": "15:00"
@@ -861,6 +1001,7 @@
           "odds": 1.42,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Qg1JI3Hd/#/match-summary",
           "kickoff": "15:00"
@@ -872,6 +1013,7 @@
           "odds": 1.41,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/MLhk9EB6/#/match-summary",
           "kickoff": "16:00"
@@ -883,6 +1025,7 @@
           "odds": 1.32,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nTuqpW4t/#/match-summary",
           "kickoff": "16:30"
@@ -894,6 +1037,7 @@
           "odds": 1.13,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dnT7lYpC/#/match-summary",
           "kickoff": "19:45"
@@ -905,6 +1049,7 @@
           "odds": 1.18,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YNxoIAKc/#/match-summary",
           "kickoff": "20:00"
@@ -928,7 +1073,7 @@
       "unverified": 0,
       "strikeRate": 44.4,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Paris FC v Le Mans",
@@ -937,6 +1082,7 @@
           "odds": 1.48,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4CWFnCFO/#/match-summary",
           "kickoff": "19:45"
@@ -948,6 +1094,7 @@
           "odds": 1.49,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dzZmeEFj/#/match-summary",
           "kickoff": "15:00"
@@ -959,6 +1106,7 @@
           "odds": 1.48,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/UsCPzjU8/#/match-summary",
           "kickoff": "18:30"
@@ -970,6 +1118,7 @@
           "odds": 1.53,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ppVW86sp/#/match-summary",
           "kickoff": "13:00"
@@ -981,6 +1130,7 @@
           "odds": 1.48,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Sz5wPd53/#/match-summary",
           "kickoff": "14:30"
@@ -992,6 +1142,7 @@
           "odds": 1.44,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/YwsJMXZR/#/match-summary",
           "kickoff": "12:30"
@@ -1003,6 +1154,7 @@
           "odds": 1.27,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/rV9gYwmQ/#/match-summary",
           "kickoff": "14:30"
@@ -1014,6 +1166,7 @@
           "odds": 1.56,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/841F6lsf/#/match-summary",
           "kickoff": "13:00"
@@ -1025,6 +1178,7 @@
           "odds": 1.11,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/v1ePSHAm/#/match-summary",
           "kickoff": "17:30"
@@ -1048,7 +1202,7 @@
       "unverified": 0,
       "strikeRate": 53.8,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Aarhus v Randers FC",
@@ -1057,6 +1211,7 @@
           "odds": 1.49,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/GjSENGQ8/#/match-summary",
           "kickoff": "16:00"
@@ -1068,6 +1223,7 @@
           "odds": 1.45,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/UDf1LBOb/#/match-summary",
           "kickoff": "14:00"
@@ -1079,6 +1235,7 @@
           "odds": 1.57,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/pO1UrhQp/#/match-summary",
           "kickoff": "15:00"
@@ -1090,6 +1247,7 @@
           "odds": 1.66,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4Cz9mwo2/#/match-summary",
           "kickoff": "15:00"
@@ -1101,6 +1259,7 @@
           "odds": 1.5,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8E6vbk2U/#/match-summary",
           "kickoff": "15:00"
@@ -1112,6 +1271,7 @@
           "odds": 1.58,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/82WsTcOh/#/match-summary",
           "kickoff": "15:00"
@@ -1123,6 +1283,7 @@
           "odds": 1.46,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/d4A5d8Nt/#/match-summary",
           "kickoff": "15:00"
@@ -1134,6 +1295,7 @@
           "odds": 1.58,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KAeckUJk/#/match-summary",
           "kickoff": "15:00"
@@ -1145,6 +1307,7 @@
           "odds": 1.47,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zi378ACs/#/match-summary",
           "kickoff": "16:00"
@@ -1156,6 +1319,7 @@
           "odds": 1.55,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/z18WaBXH/#/match-summary",
           "kickoff": "15:00"
@@ -1167,6 +1331,7 @@
           "odds": 1.53,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/hEfUbwuI/#/match-summary",
           "kickoff": "17:00"
@@ -1178,6 +1343,7 @@
           "odds": 1.48,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/rZap3Frp/#/match-summary",
           "kickoff": "14:30"
@@ -1189,6 +1355,7 @@
           "odds": 1.47,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/EJ5UI6dJ/#/match-summary",
           "kickoff": "14:00"
@@ -1212,7 +1379,7 @@
       "unverified": 0,
       "strikeRate": 66.7,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Vendsyssel v Aalborg",
@@ -1221,6 +1388,7 @@
           "odds": 1.4,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/CYcWqZS8/#/match-summary",
           "kickoff": null
@@ -1232,6 +1400,7 @@
           "odds": 1.4,
           "score": "2-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/x4DNJoo3/#/match-summary",
           "kickoff": null
@@ -1243,6 +1412,7 @@
           "odds": 1.4,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zwSFbTIU/#/match-summary",
           "kickoff": null
@@ -1254,6 +1424,7 @@
           "odds": 1.28,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2i8h4Xlg/#/match-summary",
           "kickoff": null
@@ -1265,6 +1436,7 @@
           "odds": 1.38,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/QouVzbWA/#/match-summary",
           "kickoff": null
@@ -1276,6 +1448,7 @@
           "odds": 1.35,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/r3LKLKIs/#/match-summary",
           "kickoff": null
@@ -1287,6 +1460,7 @@
           "odds": 1.28,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KGhGtAlQ/#/match-summary",
           "kickoff": null
@@ -1298,6 +1472,7 @@
           "odds": 1.31,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YkcPcDN6/#/match-summary",
           "kickoff": null
@@ -1309,6 +1484,7 @@
           "odds": 1.33,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/S8vTnuy2/#/match-summary",
           "kickoff": null
@@ -1320,6 +1496,7 @@
           "odds": 1.33,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QL9X4gVh/#/match-summary",
           "kickoff": null
@@ -1331,6 +1508,7 @@
           "odds": 1.37,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8E4LYrHa/#/match-summary",
           "kickoff": null
@@ -1342,6 +1520,7 @@
           "odds": 1.38,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dKxfBtw9/#/match-summary",
           "kickoff": null
@@ -1353,6 +1532,7 @@
           "odds": 1.3,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Gdsr7Svo/#/match-summary",
           "kickoff": null
@@ -1364,6 +1544,7 @@
           "odds": 1.28,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QF06OASs/#/match-summary",
           "kickoff": null
@@ -1375,6 +1556,7 @@
           "odds": 1.3,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/pSJ01vje/#/match-summary",
           "kickoff": null
@@ -1398,7 +1580,7 @@
       "unverified": 0,
       "strikeRate": 60,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Club Africain (Tun) v Young Africans (Tan)",
@@ -1407,6 +1589,7 @@
           "odds": 1.4,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/fNtJB2PM/#/match-summary",
           "kickoff": "16:00"
@@ -1418,6 +1601,7 @@
           "odds": 1.5,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ADFZ06S1/#/match-summary",
           "kickoff": "13:00"
@@ -1429,6 +1613,7 @@
           "odds": 1.5,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/8b6Ulucc/#/match-summary",
           "kickoff": "13:00"
@@ -1440,6 +1625,7 @@
           "odds": 1.5,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KEXEl82b/#/match-summary",
           "kickoff": "19:00"
@@ -1451,6 +1637,7 @@
           "odds": 1.53,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/QBtOlL44/#/match-summary",
           "kickoff": "16:00"
@@ -1462,6 +1649,7 @@
           "odds": 1.53,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/hWHYIvlm/#/match-summary",
           "kickoff": "19:00"
@@ -1473,6 +1661,7 @@
           "odds": 1.57,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/xpkNBDJ7/#/match-summary",
           "kickoff": "17:45"
@@ -1484,6 +1673,7 @@
           "odds": 1.57,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zcQ5C7Wa/#/match-summary",
           "kickoff": "20:00"
@@ -1495,6 +1685,7 @@
           "odds": 1.6,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Wj8VH705/#/match-summary",
           "kickoff": "05:00"
@@ -1506,6 +1697,7 @@
           "odds": 1.62,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YTySJkvQ/#/match-summary",
           "kickoff": "15:15"
@@ -1517,6 +1709,7 @@
           "odds": 1.65,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GhDgOzRE/#/match-summary",
           "kickoff": "05:00"
@@ -1528,6 +1721,7 @@
           "odds": 1.65,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tG0XeihJ/#/match-summary",
           "kickoff": "15:00"
@@ -1539,6 +1733,7 @@
           "odds": 1.67,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jPvGlpIj/#/match-summary",
           "kickoff": "12:00"
@@ -1550,6 +1745,7 @@
           "odds": 1.67,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/KvuJQTEl/#/match-summary",
           "kickoff": "18:00"
@@ -1561,6 +1757,7 @@
           "odds": 1.7,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4ILxGoVH/#/match-summary",
           "kickoff": "05:00"
@@ -1584,7 +1781,7 @@
       "unverified": 0,
       "strikeRate": 90,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Borac Banja Luka v Siroki Brijeg",
@@ -1593,6 +1790,7 @@
           "odds": 1.2,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0ExjCbAd/#/match-summary",
           "kickoff": "14:00 UK"
@@ -1604,6 +1802,7 @@
           "odds": 1.24,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vccPFhSk/#/match-summary",
           "kickoff": "14:30 UK"
@@ -1615,6 +1814,7 @@
           "odds": 1.16,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/MNwng5fK/#/match-summary",
           "kickoff": "15:00 UK"
@@ -1626,6 +1826,7 @@
           "odds": 1.35,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Aq6KyTfl/#/match-summary",
           "kickoff": "15:30 UK"
@@ -1637,6 +1838,7 @@
           "odds": 1.36,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/jHdo9FsJ/#/match-summary",
           "kickoff": "15:45 UK"
@@ -1648,6 +1850,7 @@
           "odds": 1.2,
           "score": "postponed",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "void",
           "source": "https://www.flashscore.com/match/AT1bcBHt/#/match-summary",
           "kickoff": "15:45 UK"
@@ -1659,6 +1862,7 @@
           "odds": 1.15,
           "score": "7-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ppoFazFq/#/match-summary",
           "kickoff": "17:00 UK"
@@ -1670,6 +1874,7 @@
           "odds": 1.17,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/AHRZXpfD/#/match-summary",
           "kickoff": "17:30 UK"
@@ -1681,6 +1886,7 @@
           "odds": 1.3,
           "score": "5-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/WWBtM5Xg/#/match-summary",
           "kickoff": "18:30 UK"
@@ -1692,6 +1898,7 @@
           "odds": 1.28,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2m2P5NgC/#/match-summary",
           "kickoff": "19:45 UK"
@@ -1703,6 +1910,7 @@
           "odds": 1.21,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/CzLraoM7/#/match-summary",
           "kickoff": "20:00 UK"
@@ -1726,7 +1934,7 @@
       "unverified": 0,
       "strikeRate": 70,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Lazio v Atalanta",
@@ -1735,6 +1943,7 @@
           "odds": 1.4,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/djaH7qPa/#/match-summary",
           "kickoff": "14:00 UK"
@@ -1746,6 +1955,7 @@
           "odds": 1.32,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/S847BqvQ/#/match-summary",
           "kickoff": "14:00 UK"
@@ -1757,6 +1967,7 @@
           "odds": 1.56,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hhZlprNi/#/match-summary",
           "kickoff": "14:00 UK"
@@ -1768,6 +1979,7 @@
           "odds": 1.61,
           "score": "2-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/O0eFSnAb/#/match-summary",
           "kickoff": "15:30 UK"
@@ -1779,6 +1991,7 @@
           "odds": 1.3,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vVKkjTdD/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1790,6 +2003,7 @@
           "odds": 1.49,
           "score": "2-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/zTUmEb9b/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1801,6 +2015,7 @@
           "odds": 1.31,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vFlCVBhm/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1812,6 +2027,7 @@
           "odds": 1.32,
           "score": "4-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/h8BP6F0t/#/match-summary",
           "kickoff": "16:15 UK"
@@ -1823,6 +2039,7 @@
           "odds": 1.25,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/lQe995fm/#/match-summary",
           "kickoff": "17:00 UK"
@@ -1834,6 +2051,7 @@
           "odds": 1.44,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/pbAgGFiD/#/match-summary",
           "kickoff": "18:30 UK"
@@ -1857,7 +2075,7 @@
       "unverified": 0,
       "strikeRate": 61.5,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Kaerjeng v Wiltz",
@@ -1866,6 +2084,7 @@
           "odds": 1.46,
           "score": "7-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/zLnHTLwB/#/match-summary",
           "kickoff": "15:00 UK"
@@ -1877,6 +2096,7 @@
           "odds": 1.62,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2DL1l25m/#/match-summary",
           "kickoff": "15:00 UK"
@@ -1888,6 +2108,7 @@
           "odds": 1.47,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/xbORCFrI/#/match-summary",
           "kickoff": "15:15 UK"
@@ -1899,6 +2120,7 @@
           "odds": 1.53,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/fmbOlB14/#/match-summary",
           "kickoff": "15:30 UK"
@@ -1910,6 +2132,7 @@
           "odds": 1.49,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tWi0ovKN/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1921,6 +2144,7 @@
           "odds": 1.56,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/pQZRawZG/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1932,6 +2156,7 @@
           "odds": 1.64,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Ig5vDnx2/#/match-summary",
           "kickoff": "16:00 UK"
@@ -1943,6 +2168,7 @@
           "odds": 1.45,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/r5K2kco4/#/match-summary",
           "kickoff": "16:30 UK"
@@ -1954,6 +2180,7 @@
           "odds": 1.52,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/M3XcrIe3/#/match-summary",
           "kickoff": "18:00 UK"
@@ -1965,6 +2192,7 @@
           "odds": 1.5,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/OYUajfGa/#/match-summary",
           "kickoff": "19:45 UK"
@@ -1976,6 +2204,7 @@
           "odds": 1.71,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Y9oYc8H6/#/match-summary",
           "kickoff": "20:00 UK"
@@ -1987,6 +2216,7 @@
           "odds": 1.95,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4KL1obd4/#/match-summary",
           "kickoff": "21:00 UK"
@@ -1998,6 +2228,7 @@
           "odds": 1.49,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ERXlNYiI/#/match-summary",
           "kickoff": "23:30 UK"
@@ -2021,7 +2252,7 @@
       "unverified": 0,
       "strikeRate": 80,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Pogon Szczecin v Gornik Zabrze",
@@ -2030,6 +2261,7 @@
           "odds": 1.3,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/roU8TFOp/#/match-summary",
           "kickoff": "13:45 UK"
@@ -2041,6 +2273,7 @@
           "odds": 1.3,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4MXlHBck/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2052,6 +2285,7 @@
           "odds": 1.29,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zs0FKp4s/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2063,6 +2297,7 @@
           "odds": 1.33,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tCGm1BUH/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2074,6 +2309,7 @@
           "odds": 1.25,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jaB6E73s/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2085,6 +2321,7 @@
           "odds": 1.2,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QLPayD23/#/match-summary",
           "kickoff": "14:30 UK"
@@ -2096,6 +2333,7 @@
           "odds": 1.2,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Uui1q92D/#/match-summary",
           "kickoff": "15:15 UK"
@@ -2107,6 +2345,7 @@
           "odds": 1.29,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EDKlskXQ/#/match-summary",
           "kickoff": "16:00 UK"
@@ -2118,6 +2357,7 @@
           "odds": 1.33,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4WjFDZle/#/match-summary",
           "kickoff": "17:15 UK"
@@ -2129,6 +2369,7 @@
           "odds": 1.33,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/vsXkSIB7/#/match-summary",
           "kickoff": "18:00 UK"
@@ -2140,6 +2381,7 @@
           "odds": 1.2,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/SUknsnPi/#/match-summary",
           "kickoff": "18:00 UK"
@@ -2151,6 +2393,7 @@
           "odds": 1.2,
           "score": "5-6",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tUkaf7Sj/#/match-summary",
           "kickoff": "20:00 UK"
@@ -2162,6 +2405,7 @@
           "odds": 1.22,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4tcxbytA/#/match-summary",
           "kickoff": "21:00 UK"
@@ -2173,6 +2417,7 @@
           "odds": 1.3,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Qo9OwLFU/#/match-summary",
           "kickoff": "23:30 UK"
@@ -2184,6 +2429,7 @@
           "odds": 1.3,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YwiHusoI/#/match-summary",
           "kickoff": "23:30 UK"
@@ -2207,7 +2453,7 @@
       "unverified": 0,
       "strikeRate": 58.8,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Vizela v SC Farense",
@@ -2216,6 +2462,7 @@
           "odds": 1.7,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/S6PlpiXh/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2227,6 +2474,7 @@
           "odds": 1.73,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/CxlEV7At/#/match-summary",
           "kickoff": "15:00 UK"
@@ -2238,6 +2486,7 @@
           "odds": 1.73,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/f7ntdqNk/#/match-summary",
           "kickoff": "15:30 UK"
@@ -2249,6 +2498,7 @@
           "odds": 1.36,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xK7LO9K8/#/match-summary",
           "kickoff": "16:00 UK"
@@ -2260,6 +2510,7 @@
           "odds": 1.4,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4j3waPuH/#/match-summary",
           "kickoff": "16:00 UK"
@@ -2271,6 +2522,7 @@
           "odds": 1.6,
           "score": "1-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/UqHdVv3T/#/match-summary",
           "kickoff": "16:00 UK"
@@ -2282,6 +2534,7 @@
           "odds": 1.44,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/YypWnaZG/#/match-summary",
           "kickoff": "16:00 UK"
@@ -2293,6 +2546,7 @@
           "odds": 1.65,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/jq9ymFTG/#/match-summary",
           "kickoff": "17:15 UK"
@@ -2304,6 +2558,7 @@
           "odds": 1.44,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tltgGlkA/#/match-summary",
           "kickoff": "17:30 UK"
@@ -2315,6 +2570,7 @@
           "odds": 1.7,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2qScET1m/#/match-summary",
           "kickoff": "17:30 UK"
@@ -2326,6 +2582,7 @@
           "odds": 1.36,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vZnvow4T/#/match-summary",
           "kickoff": "18:00 UK"
@@ -2337,6 +2594,7 @@
           "odds": 1.75,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/46Nl6TCD/#/match-summary",
           "kickoff": "18:30 UK"
@@ -2348,6 +2606,7 @@
           "odds": 1.6,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/E5vFQZnJ/#/match-summary",
           "kickoff": "19:00 UK"
@@ -2359,6 +2618,7 @@
           "odds": 1.67,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dQD4B4PO/#/match-summary",
           "kickoff": "19:30 UK"
@@ -2370,6 +2630,7 @@
           "odds": 1.48,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/z5Y9uHRj/#/match-summary",
           "kickoff": "20:00 UK"
@@ -2381,6 +2642,7 @@
           "odds": 1.44,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tWjQhW3d/#/match-summary",
           "kickoff": "22:00 UK"
@@ -2392,6 +2654,7 @@
           "odds": 1.5,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/z16fIAG8/#/match-summary",
           "kickoff": "22:00 UK"
@@ -2424,6 +2687,7 @@
           "odds": 1.2,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0ExjCbAd/#/match-summary",
           "kickoff": "14:00 UK"
@@ -2435,6 +2699,7 @@
           "odds": 1.24,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vccPFhSk/#/match-summary",
           "kickoff": "14:30 UK"
@@ -2446,6 +2711,7 @@
           "odds": 1.15,
           "score": "7-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ppoFazFq/#/match-summary",
           "kickoff": "17:00 UK"
@@ -2457,6 +2723,7 @@
           "odds": 1.17,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/AHRZXpfD/#/match-summary",
           "kickoff": "17:30 UK"
@@ -2480,7 +2747,7 @@
       "unverified": 0,
       "strikeRate": 83.3,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Cordoba v Las Palmas",
@@ -2489,6 +2756,7 @@
           "odds": 1.13,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QqrQaUnf/",
           "kickoff": "17:30 UK"
@@ -2500,6 +2768,7 @@
           "odds": 1.24,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xjOndALs/",
           "kickoff": "17:30 UK"
@@ -2511,6 +2780,7 @@
           "odds": 1.19,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/MXOaRu0E/",
           "kickoff": "17:45 UK"
@@ -2522,6 +2792,7 @@
           "odds": 1.33,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EkUdZy25/",
           "kickoff": "18:15 UK"
@@ -2533,6 +2804,7 @@
           "odds": 1.12,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/lddEkUpT/",
           "kickoff": "19:00 UK"
@@ -2544,6 +2816,7 @@
           "odds": 1.15,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/IibzU71c/",
           "kickoff": "19:45 UK"
@@ -2567,7 +2840,7 @@
       "unverified": 0,
       "strikeRate": 77.8,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Hilal v Al Ain",
@@ -2576,6 +2849,7 @@
           "odds": 1.39,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4M7xnFoB/",
           "kickoff": "18:15 UK"
@@ -2587,6 +2861,7 @@
           "odds": 1.36,
           "score": "6-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dd4UmyHb/",
           "kickoff": "18:15 UK"
@@ -2598,6 +2873,7 @@
           "odds": 1.81,
           "score": "2-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/l8fsBzsf/",
           "kickoff": "18:00 UK"
@@ -2609,6 +2885,7 @@
           "odds": 1.29,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ptcqp88j/",
           "kickoff": "19:00 UK"
@@ -2620,6 +2897,7 @@
           "odds": 1.29,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/INlXWIZP/",
           "kickoff": "19:00 UK"
@@ -2631,6 +2909,7 @@
           "odds": 1.63,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vwJ5uAID/",
           "kickoff": "19:45 UK"
@@ -2642,6 +2921,7 @@
           "odds": 1.23,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EBDpEYRi/",
           "kickoff": "19:45 UK"
@@ -2653,6 +2933,7 @@
           "odds": 1.5,
           "score": "2-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/x8g4JdU7/",
           "kickoff": null
@@ -2664,6 +2945,7 @@
           "odds": 1.47,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/ARAxLSrR/",
           "kickoff": "23:00 UK"
@@ -2687,7 +2969,7 @@
       "unverified": 0,
       "strikeRate": 80,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Atl. Madrid B v Rayo Majadahonda",
@@ -2696,6 +2978,7 @@
           "odds": 1.44,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/raFZSgxo/",
           "kickoff": "11:00 UK"
@@ -2707,6 +2990,7 @@
           "odds": 1.25,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/v3GU83XI/",
           "kickoff": "12:00 UK"
@@ -2718,6 +3002,7 @@
           "odds": 1.11,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QDaBV7XP/",
           "kickoff": "13:40 UK"
@@ -2729,6 +3014,7 @@
           "odds": 1.25,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/OrQTaDY1/",
           "kickoff": null
@@ -2740,6 +3026,7 @@
           "odds": 1.18,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0bfx4tgJ/",
           "kickoff": "14:00 UK"
@@ -2751,6 +3038,7 @@
           "odds": 1.3,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/fFWEArT8/",
           "kickoff": "15:00 UK"
@@ -2762,6 +3050,7 @@
           "odds": 1.75,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8M8tH8em/",
           "kickoff": "15:00 UK"
@@ -2773,6 +3062,7 @@
           "odds": 1.08,
           "score": "4-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/MFmgoVX0/",
           "kickoff": "15:15 UK"
@@ -2784,6 +3074,7 @@
           "odds": 1.17,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tA18F66l/",
           "kickoff": null
@@ -2795,6 +3086,7 @@
           "odds": 1.4,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tQPzKTuK/",
           "kickoff": "16:00 UK"
@@ -2806,6 +3098,7 @@
           "odds": 1.2,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/SxraYjw2/",
           "kickoff": "16:30 UK"
@@ -2817,6 +3110,7 @@
           "odds": 1.18,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/IcqNcEqd/",
           "kickoff": "17:00 UK"
@@ -2828,6 +3122,7 @@
           "odds": 1.25,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/I99SZ6P0/",
           "kickoff": "17:00 UK"
@@ -2839,6 +3134,7 @@
           "odds": 1.3,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/hhsORqoQ/",
           "kickoff": "17:00 UK"
@@ -2850,6 +3146,7 @@
           "odds": 1.14,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/6yDyEWlK/",
           "kickoff": "17:00 UK"
@@ -2861,6 +3158,7 @@
           "odds": 1.13,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YkqkMrvg/",
           "kickoff": "17:30 UK"
@@ -2872,6 +3170,7 @@
           "odds": 1.11,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/CpCoIyN0/",
           "kickoff": "18:00 UK"
@@ -2883,6 +3182,7 @@
           "odds": 1.22,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tGUkRyg5/",
           "kickoff": null
@@ -2894,6 +3194,7 @@
           "odds": 1.14,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/OCkkfNrS/",
           "kickoff": "18:00 UK"
@@ -2905,6 +3206,7 @@
           "odds": 1.17,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8IfbgCo4/",
           "kickoff": "19:00 UK"
@@ -2916,6 +3218,7 @@
           "odds": 1.18,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/MFLIoFpT/",
           "kickoff": null
@@ -2927,6 +3230,7 @@
           "odds": 1.2,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vyl5azAC/",
           "kickoff": "19:45 UK"
@@ -2938,6 +3242,7 @@
           "odds": 1.17,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vXJqgpA6/",
           "kickoff": "19:45 UK"
@@ -2949,6 +3254,7 @@
           "odds": 1.14,
           "score": "6-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/pIzQUm43/",
           "kickoff": "20:00 UK"
@@ -2960,6 +3266,7 @@
           "odds": 1.7,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/bysT1EgB/",
           "kickoff": "20:15 UK"
@@ -2983,7 +3290,7 @@
       "unverified": 0,
       "strikeRate": 75,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Cordoba v Las Palmas",
@@ -2992,6 +3299,7 @@
           "odds": 1.13,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": null,
           "kickoff": "17:30 UK"
@@ -3003,6 +3311,7 @@
           "odds": 1.12,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": null,
           "kickoff": "19:00 UK"
@@ -3014,6 +3323,7 @@
           "odds": 1.19,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": null,
           "kickoff": "17:45 UK"
@@ -3025,6 +3335,7 @@
           "odds": 1.24,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": null,
           "kickoff": "17:30 UK"
@@ -3048,7 +3359,7 @@
       "unverified": 0,
       "strikeRate": 50,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Radnicki Nis v IMT Novi Beograd",
@@ -3057,6 +3368,7 @@
           "odds": 1.25,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": null,
           "kickoff": "12:00 UK"
@@ -3068,6 +3380,7 @@
           "odds": 1.3,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": null,
           "kickoff": "15:00 UK"
@@ -3079,6 +3392,7 @@
           "odds": 1.25,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": null,
           "kickoff": "17:00 UK"
@@ -3090,6 +3404,7 @@
           "odds": 1.3,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": null,
           "kickoff": "17:00 UK"
@@ -3113,7 +3428,7 @@
       "unverified": 0,
       "strikeRate": 50,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Potenza v Savoia",
@@ -3122,6 +3437,7 @@
           "odds": 1.55,
           "score": "2-2",
           "scoreNote": "2-2 after 90 minutes (level at full time, decided on penalties); 1X2 settles on 90 minutes",
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/WIhtyIr1/",
           "kickoff": "14:00 UK"
@@ -3133,6 +3449,7 @@
           "odds": 1.29,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/IsF8KUr2/",
           "kickoff": "19:00 UK"
@@ -3144,6 +3461,7 @@
           "odds": 1.15,
           "score": "3-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/zFs4TzdJ/",
           "kickoff": "20:00 UK"
@@ -3155,6 +3473,7 @@
           "odds": 1.18,
           "score": "3-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/bF5XGAYb/",
           "kickoff": "20:00 UK"
@@ -3166,6 +3485,7 @@
           "odds": 1.16,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nuEG8Lx2/",
           "kickoff": "19:45 UK"
@@ -3177,6 +3497,7 @@
           "odds": 1.18,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ERF8As8k/",
           "kickoff": "19:45 UK"
@@ -3188,6 +3509,7 @@
           "odds": 1.22,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EJiCBq6j/",
           "kickoff": "11:30 UK"
@@ -3199,6 +3521,7 @@
           "odds": 1.11,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/0Irves6b/",
           "kickoff": "20:00 UK"
@@ -3222,7 +3545,7 @@
       "unverified": 0,
       "strikeRate": 55.6,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Ahli SC (Sau) v Shabab Al Ahli Dubai (Uae)",
@@ -3231,6 +3554,7 @@
           "odds": 1.54,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/h0BFvXwo/",
           "kickoff": "18:15 UK"
@@ -3242,6 +3566,7 @@
           "odds": 1.66,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/UXAskMAc/",
           "kickoff": "19:00 UK"
@@ -3253,6 +3578,7 @@
           "odds": 1.55,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2gR83k7N/",
           "kickoff": "15:30 UK"
@@ -3264,6 +3590,7 @@
           "odds": 1.39,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jaFAmsFr/",
           "kickoff": "17:45 UK"
@@ -3275,6 +3602,7 @@
           "odds": 1.23,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Qmhi7GKs/",
           "kickoff": "20:00 UK"
@@ -3286,6 +3614,7 @@
           "odds": 1.32,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tQRcsIxh/",
           "kickoff": "20:00 UK"
@@ -3297,6 +3626,7 @@
           "odds": 1.56,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0xcJEsON/",
           "kickoff": "19:00 UK"
@@ -3308,6 +3638,7 @@
           "odds": 1.72,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/IexiTtwH/",
           "kickoff": "19:00 UK"
@@ -3319,6 +3650,7 @@
           "odds": 1.48,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/I1X2FIEi/",
           "kickoff": "20:00 UK"
@@ -3342,7 +3674,7 @@
       "unverified": 0,
       "strikeRate": 76,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Linense v Xerez D.F.C.",
@@ -3351,6 +3683,7 @@
           "odds": 1.2,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/6qwux1A6/",
           "kickoff": "11:00 UK"
@@ -3362,6 +3695,7 @@
           "odds": 1.22,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/rkbqBWSP/",
           "kickoff": "11:30 UK"
@@ -3373,6 +3707,7 @@
           "odds": 1.4,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/r7DyT31C/",
           "kickoff": "13:00 UK"
@@ -3384,6 +3719,7 @@
           "odds": 1.53,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zsATUPWa/",
           "kickoff": "13:00 UK"
@@ -3395,6 +3731,7 @@
           "odds": 1.15,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/QDm9s3G5/",
           "kickoff": "13:00 UK"
@@ -3406,6 +3743,7 @@
           "odds": 1.22,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Qgw1RYYb/",
           "kickoff": "14:00 UK"
@@ -3417,6 +3755,7 @@
           "odds": 1.3,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tQPGZeht/",
           "kickoff": "14:00 UK"
@@ -3428,6 +3767,7 @@
           "odds": 1.36,
           "score": "1-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dGWWVDi5/",
           "kickoff": "14:00 UK"
@@ -3439,6 +3779,7 @@
           "odds": 1.3,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YqUsUvse/",
           "kickoff": "14:00 UK"
@@ -3450,6 +3791,7 @@
           "odds": 1.44,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8WRALzAb/",
           "kickoff": "15:00 UK"
@@ -3461,6 +3803,7 @@
           "odds": 1.22,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/06O2Ndun/",
           "kickoff": "15:00 UK"
@@ -3472,6 +3815,7 @@
           "odds": 1.28,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8GBA7vrQ/",
           "kickoff": "15:00 UK"
@@ -3483,6 +3827,7 @@
           "odds": 1.22,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dCSPQX77/",
           "kickoff": "15:30 UK"
@@ -3494,6 +3839,7 @@
           "odds": 1.3,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/CA1jKcb7/",
           "kickoff": "15:30 UK"
@@ -3505,6 +3851,7 @@
           "odds": 1.3,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0toxYEAd/",
           "kickoff": "16:00 UK"
@@ -3516,6 +3863,7 @@
           "odds": 1.2,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nomN3lLa/",
           "kickoff": "17:00 UK"
@@ -3527,6 +3875,7 @@
           "odds": 1.5,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/61pT1V0l/",
           "kickoff": "17:30 UK"
@@ -3538,6 +3887,7 @@
           "odds": 1.5,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tpQIJEvB/",
           "kickoff": "18:00 UK"
@@ -3549,6 +3899,7 @@
           "odds": 1.3,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/M3oEV4cM/",
           "kickoff": "18:30 UK"
@@ -3560,6 +3911,7 @@
           "odds": 1.4,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dMHo0r9U/",
           "kickoff": "19:00 UK"
@@ -3571,6 +3923,7 @@
           "odds": 1.3,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/feMOsthA/",
           "kickoff": "19:00 UK"
@@ -3582,6 +3935,7 @@
           "odds": 1.44,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Kbe3IPOb/",
           "kickoff": "19:00 UK"
@@ -3593,6 +3947,7 @@
           "odds": 1.33,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/vg7mDSXN/",
           "kickoff": "19:45 UK"
@@ -3604,6 +3959,7 @@
           "odds": 1.36,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/lShJ76eo/",
           "kickoff": "19:45 UK"
@@ -3615,6 +3971,7 @@
           "odds": 1.3,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Eo62WOU8/",
           "kickoff": "19:45 UK"
@@ -3638,7 +3995,7 @@
       "unverified": 0,
       "strikeRate": 50,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Swansea v Bolton",
@@ -3647,6 +4004,7 @@
           "odds": 1.18,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ERF8As8k/",
           "kickoff": "19:45 UK"
@@ -3658,6 +4016,7 @@
           "odds": 1.29,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/IsF8KUr2/",
           "kickoff": "19:00 UK"
@@ -3669,6 +4028,7 @@
           "odds": 1.11,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/0Irves6b/",
           "kickoff": "20:00 UK"
@@ -3680,6 +4040,7 @@
           "odds": 1.3,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Eo62WOU8/",
           "kickoff": "19:45 UK"
@@ -3703,7 +4064,7 @@
       "unverified": 0,
       "strikeRate": 88.9,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Esperance Tunis v Hamam-Sousse",
@@ -3712,6 +4073,7 @@
           "odds": 1.14,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hU2TRTa5/",
           "kickoff": "13:00 UK"
@@ -3723,6 +4085,7 @@
           "odds": 1.14,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KjZ2DYb3/",
           "kickoff": "20:00 UK"
@@ -3734,6 +4097,7 @@
           "odds": 1.16,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zPbbi6S1/",
           "kickoff": "20:00 UK"
@@ -3745,6 +4109,7 @@
           "odds": 1.22,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Op39VqtP/",
           "kickoff": "19:00 UK"
@@ -3756,6 +4121,7 @@
           "odds": 1.14,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/KGUbPqH6/",
           "kickoff": "17:45 UK"
@@ -3767,6 +4133,7 @@
           "odds": 1.12,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ADHdWrB7/",
           "kickoff": "20:00 UK"
@@ -3778,6 +4145,7 @@
           "odds": 1.12,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/zkKTRiee/",
           "kickoff": "20:00 UK"
@@ -3789,6 +4157,7 @@
           "odds": 1.13,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/r3cy1fGb/",
           "kickoff": "20:00 UK"
@@ -3800,6 +4169,7 @@
           "odds": 1.15,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dpzlSWEc/",
           "kickoff": "20:00 UK"
@@ -3823,7 +4193,7 @@
       "unverified": 0,
       "strikeRate": 42.9,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Kashiwa Reysol v Okayama",
@@ -3832,6 +4202,7 @@
           "odds": 1.68,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/f5ksuwwg/",
           "kickoff": "10:00 UK"
@@ -3843,6 +4214,7 @@
           "odds": 1.75,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/IypDomcn/",
           "kickoff": "16:00 UK"
@@ -3854,6 +4226,7 @@
           "odds": 1.51,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/GY42tC5L/",
           "kickoff": "19:45 UK"
@@ -3865,6 +4238,7 @@
           "odds": 1.52,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/AHB0MjEk/",
           "kickoff": "19:45 UK"
@@ -3876,6 +4250,7 @@
           "odds": 1.49,
           "score": "3-3",
           "scoreNote": "3-3 after 90 minutes (Flashscore final 3-4 includes penalties); Over 2.5 settles on 90 minutes",
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nVIGq2Nc/",
           "kickoff": "19:00 UK"
@@ -3887,6 +4262,7 @@
           "odds": 1.45,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hrpdDht2/",
           "kickoff": "20:00 UK"
@@ -3898,6 +4274,7 @@
           "odds": 1.45,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/GIbYfjPs/",
           "kickoff": "20:00 UK"
@@ -3921,7 +4298,7 @@
       "unverified": 0,
       "strikeRate": 72,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Vissel Kobe v Shimizu S-Pulse",
@@ -3930,6 +4307,7 @@
           "odds": 1.24,
           "score": "1-1",
           "scoreNote": "1-1 after 90 minutes (Flashscore final 1-2 after extra time); Under 3.5 settles on 90 minutes",
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/r9f5ZY6U/",
           "kickoff": "10:00 UK"
@@ -3941,6 +4319,7 @@
           "odds": 1.28,
           "score": "3-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/40bd5mQr/",
           "kickoff": "11:30 UK"
@@ -3952,6 +4331,7 @@
           "odds": 1.23,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/44Oe1Sqh/",
           "kickoff": "11:30 UK"
@@ -3963,6 +4343,7 @@
           "odds": 1.24,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Y9Jj6X9T/",
           "kickoff": "11:30 UK"
@@ -3974,6 +4355,7 @@
           "odds": 1.22,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/2VhkwH75/",
           "kickoff": "09:30 UK"
@@ -3985,6 +4367,7 @@
           "odds": 1.26,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/rJNL7h1L/",
           "kickoff": "11:50 UK"
@@ -3996,6 +4379,7 @@
           "odds": 1.25,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/E1Ei2WOr/",
           "kickoff": "11:50 UK"
@@ -4007,6 +4391,7 @@
           "odds": 1.29,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nFCa0Age/",
           "kickoff": "11:55 UK"
@@ -4018,6 +4403,7 @@
           "odds": 1.33,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/6gY87aEj/",
           "kickoff": "13:00 UK"
@@ -4029,6 +4415,7 @@
           "odds": 1.22,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Ugtyc53n/",
           "kickoff": "13:30 UK"
@@ -4040,6 +4427,7 @@
           "odds": 1.2,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Mma9idKr/",
           "kickoff": "13:30 UK"
@@ -4051,6 +4439,7 @@
           "odds": 1.32,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xEd43Rfe/",
           "kickoff": "14:00 UK"
@@ -4062,6 +4451,7 @@
           "odds": 1.23,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/xjxaucIM/",
           "kickoff": "16:00 UK"
@@ -4073,6 +4463,7 @@
           "odds": 1.24,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/S0M4xz1k/",
           "kickoff": "16:00 UK"
@@ -4084,6 +4475,7 @@
           "odds": 1.21,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/WEjUnazi/",
           "kickoff": "17:00 UK"
@@ -4095,6 +4487,7 @@
           "odds": 1.3,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4zsdjOP7/",
           "kickoff": "17:00 UK"
@@ -4106,6 +4499,7 @@
           "odds": 1.23,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/pzrpNmo3/",
           "kickoff": "18:00 UK"
@@ -4117,6 +4511,7 @@
           "odds": 1.23,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ljTOXZMh/",
           "kickoff": "19:00 UK"
@@ -4128,6 +4523,7 @@
           "odds": 1.29,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tQqbZnbc/",
           "kickoff": "19:00 UK"
@@ -4139,6 +4535,7 @@
           "odds": 1.25,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jJypQrLq/",
           "kickoff": "19:00 UK"
@@ -4150,6 +4547,7 @@
           "odds": 1.29,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jFVADdq4/",
           "kickoff": "19:45 UK"
@@ -4161,6 +4559,7 @@
           "odds": 1.25,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/buZIBzEG/",
           "kickoff": "19:45 UK"
@@ -4172,6 +4571,7 @@
           "odds": 1.24,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2B0jgSck/",
           "kickoff": "19:45 UK"
@@ -4183,6 +4583,7 @@
           "odds": 1.21,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Gftl4ULk/",
           "kickoff": "20:00 UK"
@@ -4194,6 +4595,7 @@
           "odds": 1.28,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/0AdAv2Mq/",
           "kickoff": "16:30 UK"
@@ -4217,7 +4619,7 @@
       "unverified": 0,
       "strikeRate": 20,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Mudhar v Al Taraji",
@@ -4226,6 +4628,7 @@
           "odds": 6.4,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/rJNL7h1L/",
           "kickoff": "11:50"
@@ -4237,6 +4640,7 @@
           "odds": 6.3,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/nFCa0Age/",
           "kickoff": "11:55"
@@ -4248,6 +4652,7 @@
           "odds": 5.7,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/6gY87aEj/",
           "kickoff": "13:00"
@@ -4259,6 +4664,7 @@
           "odds": 5.9,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/ljTOXZMh/",
           "kickoff": "19:00"
@@ -4270,6 +4676,7 @@
           "odds": 6,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/2B0jgSck/",
           "kickoff": "19:45"
@@ -4302,6 +4709,7 @@
           "odds": 5.6,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/S0M4xz1k/",
           "kickoff": "16:00"
@@ -4313,6 +4721,7 @@
           "odds": 6.1,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4zsdjOP7/",
           "kickoff": "17:00"
@@ -4324,6 +4733,7 @@
           "odds": 5.9,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/ljTOXZMh/",
           "kickoff": "19:00"
@@ -4335,6 +4745,7 @@
           "odds": 5.6,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/jJypQrLq/",
           "kickoff": "19:00"
@@ -4346,6 +4757,7 @@
           "odds": 6,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/2B0jgSck/",
           "kickoff": "19:45"
@@ -4378,6 +4790,7 @@
           "odds": 1.16,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KjZ2DYb3/",
           "kickoff": "20:00 UK"
@@ -4389,6 +4802,7 @@
           "odds": 1.23,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Op39VqtP/",
           "kickoff": "19:00 UK"
@@ -4400,6 +4814,7 @@
           "odds": 1.13,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ADHdWrB7/",
           "kickoff": "20:00 UK"
@@ -4411,6 +4826,7 @@
           "odds": 1.27,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2B0jgSck/",
           "kickoff": "19:45 UK"
@@ -4434,7 +4850,7 @@
       "unverified": 0,
       "strikeRate": 90.9,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Lion City v Persib Bandung",
@@ -4443,6 +4859,7 @@
           "odds": 1.17,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xIM3a6E4/",
           "kickoff": "11:30 UK"
@@ -4454,6 +4871,7 @@
           "odds": 1.28,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/WUxH7g8m/",
           "kickoff": "12:00 UK"
@@ -4465,6 +4883,7 @@
           "odds": 1.14,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/bPEECoYg/",
           "kickoff": "12:00 UK"
@@ -4476,6 +4895,7 @@
           "odds": 1.38,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/AkoZYUaK/",
           "kickoff": "12:05 UK"
@@ -4487,6 +4907,7 @@
           "odds": 1.42,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hvYh2TXh/",
           "kickoff": "17:45 UK"
@@ -4498,6 +4919,7 @@
           "odds": 1.19,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vLZwBTup/",
           "kickoff": "17:45 UK"
@@ -4509,6 +4931,7 @@
           "odds": 1.12,
           "score": "6-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0YKY1IYP/",
           "kickoff": "20:00 UK"
@@ -4520,6 +4943,7 @@
           "odds": 1.13,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/z7wFXHS1/",
           "kickoff": "20:00 UK"
@@ -4531,6 +4955,7 @@
           "odds": 1.15,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2cXhKXIc/",
           "kickoff": "20:00 UK"
@@ -4542,6 +4967,7 @@
           "odds": 1.14,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dpdw13XF/",
           "kickoff": "20:00 UK"
@@ -4553,6 +4979,7 @@
           "odds": 1.12,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EJXNCfSG/",
           "kickoff": "21:00 UK"
@@ -4576,7 +5003,7 @@
       "unverified": 0,
       "strikeRate": 71.4,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Omonia v Celtic",
@@ -4585,6 +5012,7 @@
           "odds": 1.49,
           "score": "2-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xQdsgRqI/",
           "kickoff": "17:45 UK"
@@ -4596,6 +5024,7 @@
           "odds": 1.64,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Y15CxWue/",
           "kickoff": "17:45 UK"
@@ -4607,6 +5036,7 @@
           "odds": 1.6,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Im6yd5OP/",
           "kickoff": "17:45 UK"
@@ -4618,6 +5048,7 @@
           "odds": 1.39,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/fJGALOnD/",
           "kickoff": "20:00 UK"
@@ -4629,6 +5060,7 @@
           "odds": 1.75,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xGDoSRFr/",
           "kickoff": "20:00 UK"
@@ -4640,6 +5072,7 @@
           "odds": 1.34,
           "score": "0-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/WIAgLJ2b/",
           "kickoff": "20:00 UK"
@@ -4651,6 +5084,7 @@
           "odds": 1.67,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YuW7GxTi/",
           "kickoff": "21:00 UK"
@@ -4674,7 +5108,7 @@
       "unverified": 0,
       "strikeRate": 66.7,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Mosul v Ghaz Al Shamal",
@@ -4683,6 +5117,7 @@
           "odds": 1.44,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/6L65zKt9/",
           "kickoff": "12:00 UK"
@@ -4694,6 +5129,7 @@
           "odds": 1.25,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/EozDRnhf/",
           "kickoff": "12:10 UK"
@@ -4705,6 +5141,7 @@
           "odds": 1.23,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2LcKK5Hd/",
           "kickoff": "12:30 UK"
@@ -4716,6 +5153,7 @@
           "odds": 1.23,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/fwiSN4iJ/",
           "kickoff": "12:35 UK"
@@ -4727,6 +5165,7 @@
           "odds": 1.29,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ryRmKxbd/",
           "kickoff": "13:00 UK"
@@ -4738,6 +5177,7 @@
           "odds": 1.38,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/CphbP8HE/",
           "kickoff": "14:00 UK"
@@ -4749,6 +5189,7 @@
           "odds": 1.35,
           "score": "2-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dhpomcQE/",
           "kickoff": "14:30 UK"
@@ -4760,6 +5201,7 @@
           "odds": 1.54,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0Ql0J5pS/",
           "kickoff": "15:00 UK"
@@ -4771,6 +5213,7 @@
           "odds": 1.25,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Q1N8QgNt/",
           "kickoff": "15:30 UK"
@@ -4782,6 +5225,7 @@
           "odds": 1.39,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vmhKHNFj/",
           "kickoff": "17:00 UK"
@@ -4793,6 +5237,7 @@
           "odds": 1.46,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/089oAZHG/",
           "kickoff": "17:30 UK"
@@ -4804,6 +5249,7 @@
           "odds": 1.29,
           "score": "1-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/hQboYtFL/",
           "kickoff": "17:45 UK"
@@ -4815,6 +5261,7 @@
           "odds": 1.28,
           "score": "0-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YHsyk4un/",
           "kickoff": "17:45 UK"
@@ -4826,6 +5273,7 @@
           "odds": 1.35,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/UNmwCNx2/",
           "kickoff": "18:00 UK"
@@ -4837,6 +5285,7 @@
           "odds": 1.33,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/f3pgIzZ9/",
           "kickoff": "19:45 UK"
@@ -4848,6 +5297,7 @@
           "odds": 1.35,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jJeM4Z6c/",
           "kickoff": "20:00 UK"
@@ -4859,6 +5309,7 @@
           "odds": 1.33,
           "score": "2-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/YizZIg2l/",
           "kickoff": "20:00 UK"
@@ -4870,6 +5321,7 @@
           "odds": 1.35,
           "score": "3-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/CttBWcEc/",
           "kickoff": "20:00 UK"
@@ -4881,6 +5333,7 @@
           "odds": 1.23,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/80gNn1oC/",
           "kickoff": "20:00 UK"
@@ -4892,6 +5345,7 @@
           "odds": 1.31,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GGqO47y1/",
           "kickoff": "20:00 UK"
@@ -4903,6 +5357,7 @@
           "odds": 1.21,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/rqgmBR7D/",
           "kickoff": "11:55 UK"
@@ -4914,6 +5369,7 @@
           "odds": 1.34,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/48zCQe5F/",
           "kickoff": "12:30 UK"
@@ -4925,6 +5381,7 @@
           "odds": 1.54,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/riyC95LP/",
           "kickoff": "17:00 UK"
@@ -4936,6 +5393,7 @@
           "odds": 1.54,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/lYHJN6Pk/",
           "kickoff": "20:00 UK"
@@ -4959,7 +5417,7 @@
       "unverified": 0,
       "strikeRate": 0,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Leicester v Sheffield Wed",
@@ -4968,6 +5426,7 @@
           "odds": 8.5,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dpdw13XF/",
           "kickoff": "20:00 UK"
@@ -4979,6 +5438,7 @@
           "odds": 8.3,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/xGDoSRFr/",
           "kickoff": "20:00 UK"
@@ -4990,6 +5450,7 @@
           "odds": 6.1,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/GGqO47y1/",
           "kickoff": "20:00 UK"
@@ -5001,6 +5462,7 @@
           "odds": 9.9,
           "score": "0-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/WIAgLJ2b/",
           "kickoff": "20:00 UK"
@@ -5012,6 +5474,7 @@
           "odds": 6,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/f3pgIzZ9/",
           "kickoff": "19:45 UK"
@@ -5035,7 +5498,7 @@
       "unverified": 0,
       "strikeRate": 75,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Benfica v OFI Crete",
@@ -5044,6 +5507,7 @@
           "odds": 1.14,
           "score": "6-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0YKY1IYP/",
           "kickoff": "20:00 UK"
@@ -5055,6 +5519,7 @@
           "odds": 1.15,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/z7wFXHS1/",
           "kickoff": "20:00 UK"
@@ -5066,6 +5531,7 @@
           "odds": 1.17,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EJXNCfSG/",
           "kickoff": "21:00 UK"
@@ -5077,6 +5543,7 @@
           "odds": 1.36,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GGqO47y1/",
           "kickoff": "20:00 UK"
@@ -5100,7 +5567,7 @@
       "unverified": 0,
       "strikeRate": 55.6,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Ula v Al Jeel",
@@ -5109,6 +5576,7 @@
           "odds": 1.17,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QFrkMyZF/",
           "kickoff": "12:35 UK"
@@ -5120,6 +5588,7 @@
           "odds": 1.28,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tlzRLhRO/",
           "kickoff": "19:00 UK"
@@ -5131,6 +5600,7 @@
           "odds": 1.26,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/MLCag9vm/",
           "kickoff": "22:30 UK"
@@ -5142,6 +5612,7 @@
           "odds": 1.18,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Usryk6BG/",
           "kickoff": "19:45 UK"
@@ -5153,6 +5624,7 @@
           "odds": 1.16,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/fTaPUQQq/",
           "kickoff": "08:40 UK"
@@ -5164,6 +5636,7 @@
           "odds": 1.18,
           "score": "0-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/KEk5mTDE/",
           "kickoff": "18:30 UK"
@@ -5175,6 +5648,7 @@
           "odds": 1.22,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/dlWRa4Lh/",
           "kickoff": "19:00 UK"
@@ -5186,6 +5660,7 @@
           "odds": 1.27,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/ppROV2yc/",
           "kickoff": "10:00 UK"
@@ -5197,6 +5672,7 @@
           "odds": 1.19,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/OnnWHqQj/",
           "kickoff": "19:00 UK"
@@ -5220,7 +5696,7 @@
       "unverified": 0,
       "strikeRate": 71.4,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Nancy v Clermont",
@@ -5229,6 +5705,7 @@
           "odds": 1.54,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/phyjf0kU/",
           "kickoff": "19:00 UK"
@@ -5240,6 +5717,7 @@
           "odds": 1.55,
           "score": "4-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vFMMIZGl/",
           "kickoff": "13:00 UK"
@@ -5251,6 +5729,7 @@
           "odds": 1.76,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/0Y6SGB03/",
           "kickoff": "19:15 UK"
@@ -5262,6 +5741,7 @@
           "odds": 1.58,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/A13zmZyA/",
           "kickoff": "18:00 UK"
@@ -5273,6 +5753,7 @@
           "odds": 1.37,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/65hdHjPq/",
           "kickoff": "14:50 UK"
@@ -5284,6 +5765,7 @@
           "odds": 1.74,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/EXx1cbCU/",
           "kickoff": "19:30 UK"
@@ -5295,6 +5777,7 @@
           "odds": 1.58,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GtZHumIc/",
           "kickoff": "19:00 UK"
@@ -5318,7 +5801,7 @@
       "unverified": 0,
       "strikeRate": 58.3,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Duhok v Naft Missan",
@@ -5327,6 +5810,7 @@
           "odds": 1.9,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/4bcaPgY7/",
           "kickoff": "14:15 UK"
@@ -5338,6 +5822,7 @@
           "odds": 1.61,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/K0CrlQc2/",
           "kickoff": "12:30 UK"
@@ -5349,6 +5834,7 @@
           "odds": 1.7,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/j1GEcZre/",
           "kickoff": "14:00 UK"
@@ -5360,6 +5846,7 @@
           "odds": 1.8,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8YhqlRc5/",
           "kickoff": "18:00 UK"
@@ -5371,6 +5858,7 @@
           "odds": 1.47,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/MZa6qWgd/",
           "kickoff": "17:30 UK"
@@ -5382,6 +5870,7 @@
           "odds": 1.64,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/YVMfd5bl/",
           "kickoff": "17:00 UK"
@@ -5393,6 +5882,7 @@
           "odds": 1.56,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/dfwOd9ln/",
           "kickoff": "19:30 UK"
@@ -5404,6 +5894,7 @@
           "odds": 1.73,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/2g3XS4ed/",
           "kickoff": "10:45 UK"
@@ -5415,6 +5906,7 @@
           "odds": 1.65,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QoyaTPIb/",
           "kickoff": "12:40 UK"
@@ -5426,6 +5918,7 @@
           "odds": 1.81,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/db53RZE8/",
           "kickoff": "20:00 UK"
@@ -5437,6 +5930,7 @@
           "odds": 1.58,
           "score": "2-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4EZZcrj5/",
           "kickoff": "19:00 UK"
@@ -5448,6 +5942,7 @@
           "odds": 1.52,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/GzdDnsbC/",
           "kickoff": "17:00 UK"
@@ -5471,7 +5966,7 @@
       "unverified": 0,
       "strikeRate": 69.6,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Preston Lions v South Melbourne",
@@ -5480,6 +5975,7 @@
           "odds": 1.32,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/xWPngEh2/",
           "kickoff": "08:30 UK"
@@ -5491,6 +5987,7 @@
           "odds": 1.38,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/tWxcHiS1/",
           "kickoff": "12:30 UK"
@@ -5502,6 +5999,7 @@
           "odds": 1.39,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/nkeOKQYg/",
           "kickoff": "12:30 UK"
@@ -5513,6 +6011,7 @@
           "odds": 1.25,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/8xVrueK8/",
           "kickoff": "12:30 UK"
@@ -5524,6 +6023,7 @@
           "odds": 1.22,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/AHeqTyZr/",
           "kickoff": "12:00 UK"
@@ -5535,6 +6035,7 @@
           "odds": 1.39,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/AHcYGdHs/",
           "kickoff": "12:30 UK"
@@ -5546,6 +6047,7 @@
           "odds": 1.29,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4KEN9uAE/",
           "kickoff": "13:00 UK"
@@ -5557,6 +6059,7 @@
           "odds": 1.46,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/ShjxNkam/",
           "kickoff": "13:30 UK"
@@ -5568,6 +6071,7 @@
           "odds": 1.23,
           "score": "6-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/hzG6s04l/",
           "kickoff": "13:55 UK"
@@ -5579,6 +6083,7 @@
           "odds": 1.48,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/S00nCYcl/",
           "kickoff": "14:00 UK"
@@ -5590,6 +6095,7 @@
           "odds": 1.16,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vuOS6wM8/",
           "kickoff": "14:00 UK"
@@ -5601,6 +6107,7 @@
           "odds": 1.28,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/rFaNdG3M/",
           "kickoff": "15:00 UK"
@@ -5612,6 +6119,7 @@
           "odds": 1.23,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/IwZx8aqj/",
           "kickoff": "12:30 UK"
@@ -5623,6 +6131,7 @@
           "odds": 1.69,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Aih3H6BC/",
           "kickoff": "16:00 UK"
@@ -5634,6 +6143,7 @@
           "odds": 1.43,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jFgz8uKi/",
           "kickoff": "16:00 UK"
@@ -5645,6 +6155,7 @@
           "odds": 1.43,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jk07nUiD/",
           "kickoff": "17:00 UK"
@@ -5656,6 +6167,7 @@
           "odds": 1.44,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Msh5d0f3/",
           "kickoff": "17:30 UK"
@@ -5667,6 +6179,7 @@
           "odds": 1.59,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/lzFyh1BD/",
           "kickoff": "18:00 UK"
@@ -5678,6 +6191,7 @@
           "odds": 1.51,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/2BQe3KJc/",
           "kickoff": "18:00 UK"
@@ -5689,6 +6203,7 @@
           "odds": 1.32,
           "score": "3-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/zasKJlb5/",
           "kickoff": "12:00 UK"
@@ -5700,6 +6215,7 @@
           "odds": 1.48,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/Uk44Jhpn/",
           "kickoff": "19:45 UK"
@@ -5711,6 +6227,7 @@
           "odds": 1.4,
           "score": "3-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/AyU31blA/",
           "kickoff": "20:00 UK"
@@ -5722,6 +6239,7 @@
           "odds": 1.37,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/hnbWI436/",
           "kickoff": "12:30 UK"
@@ -5745,7 +6263,7 @@
       "unverified": 0,
       "strikeRate": 20,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "La Viena v El Mansoura",
@@ -5754,6 +6272,7 @@
           "odds": 5.5,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/nkeOKQYg/",
           "kickoff": "12:30 UK"
@@ -5765,6 +6284,7 @@
           "odds": 4.4,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/jk07nUiD/",
           "kickoff": "17:00 UK"
@@ -5776,6 +6296,7 @@
           "odds": 5.75,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Aih3H6BC/",
           "kickoff": "16:00 UK"
@@ -5787,6 +6308,7 @@
           "odds": 6.1,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/jFgz8uKi/",
           "kickoff": "16:00 UK"
@@ -5798,6 +6320,7 @@
           "odds": 5,
           "score": "3-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/AyU31blA/",
           "kickoff": "20:00 UK"
@@ -5821,7 +6344,7 @@
       "unverified": 0,
       "strikeRate": 75,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Al Ula v Al Jeel",
@@ -5830,6 +6353,7 @@
           "odds": 1.17,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/QFrkMyZF/",
           "kickoff": "12:35 UK"
@@ -5841,6 +6365,7 @@
           "odds": 1.28,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/tlzRLhRO/",
           "kickoff": "19:00 UK"
@@ -5852,6 +6377,7 @@
           "odds": 1.18,
           "score": "0-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.flashscore.com/match/Usryk6BG/",
           "kickoff": "19:45 UK"
@@ -5863,6 +6389,7 @@
           "odds": 1.16,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/vuOS6wM8/",
           "kickoff": "14:00 UK"
@@ -5886,7 +6413,7 @@
       "unverified": 0,
       "strikeRate": 50,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Hertha Berlin v Darmstadt 98",
@@ -5895,6 +6422,7 @@
           "odds": 1.36,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401885029",
           "kickoff": "12:00 GMT"
@@ -5906,6 +6434,7 @@
           "odds": 1.39,
           "score": "5-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.bbc.co.uk/sport/football/live/cmn0lw74wpx2t",
           "kickoff": "19:30 GMT"
@@ -5917,6 +6446,7 @@
           "odds": 1.49,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880089",
           "kickoff": "15:00 GMT"
@@ -5928,6 +6458,7 @@
           "odds": 1.15,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.bbc.co.uk/sport/football/live/cmn0d8j68rw9t",
           "kickoff": "15:00 GMT"
@@ -5939,6 +6470,7 @@
           "odds": 1.23,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878508",
           "kickoff": "15:00 GMT"
@@ -5950,6 +6482,7 @@
           "odds": 1.22,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401876374",
           "kickoff": "19:45 GMT"
@@ -5961,6 +6494,7 @@
           "odds": 1.35,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401885373",
           "kickoff": "15:30 GMT"
@@ -5972,6 +6506,7 @@
           "odds": 1.47,
           "score": "6-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878509",
           "kickoff": "15:00 GMT"
@@ -5995,7 +6530,7 @@
       "unverified": 0,
       "strikeRate": 50,
       "countsInTotal": false,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Hertha Berlin v Darmstadt 98",
@@ -6004,6 +6539,7 @@
           "odds": 1.36,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401885029",
           "kickoff": "12:00 GMT"
@@ -6015,6 +6551,7 @@
           "odds": 1.39,
           "score": "5-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.bbc.co.uk/sport/football/live/cmn0lw74wpx2t",
           "kickoff": "19:30 GMT"
@@ -6026,6 +6563,7 @@
           "odds": 1.15,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.bbc.co.uk/sport/football/live/cmn0d8j68rw9t",
           "kickoff": "15:00 GMT"
@@ -6037,6 +6575,7 @@
           "odds": 1.22,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401876374",
           "kickoff": "19:45 GMT"
@@ -6060,7 +6599,7 @@
       "unverified": 0,
       "strikeRate": 71.4,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Oxford United v Blackpool",
@@ -6069,6 +6608,7 @@
           "odds": 1.57,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880064",
           "kickoff": "15:00 GMT"
@@ -6080,6 +6620,7 @@
           "odds": 1.67,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401875513",
           "kickoff": "17:45 GMT"
@@ -6091,6 +6632,7 @@
           "odds": 1.5,
           "score": "Postponed",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "void",
           "source": "https://www.bbc.co.uk/sport/football/live/cqy4j1z3117wt",
           "kickoff": "15:00 GMT"
@@ -6102,6 +6644,7 @@
           "odds": 1.53,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.bbc.co.uk/sport/football/live/crpdw50g53ggt",
           "kickoff": "15:00 GMT"
@@ -6113,6 +6656,7 @@
           "odds": 1.4,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401884705",
           "kickoff": "17:30 GMT"
@@ -6124,6 +6668,7 @@
           "odds": 1.52,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401882431",
           "kickoff": "14:30 GMT"
@@ -6135,6 +6680,7 @@
           "odds": 1.52,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.bbc.co.uk/sport/football/live/cq8j4kdzkmw9t",
           "kickoff": "18:00 GMT"
@@ -6146,6 +6692,7 @@
           "odds": 1.25,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401900855",
           "kickoff": "12:40 GMT"
@@ -6169,7 +6716,7 @@
       "unverified": 0,
       "strikeRate": 76.9,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Kilmarnock v Dundee",
@@ -6178,6 +6725,7 @@
           "odds": 1.63,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878310",
           "kickoff": "15:00 GMT"
@@ -6189,6 +6737,7 @@
           "odds": 1.73,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878920",
           "kickoff": "19:45 GMT"
@@ -6200,6 +6749,7 @@
           "odds": 1.49,
           "score": "1-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401884701",
           "kickoff": "14:30 GMT"
@@ -6211,6 +6761,7 @@
           "odds": 1.59,
           "score": "3-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401881217",
           "kickoff": "12:30 GMT"
@@ -6222,6 +6773,7 @@
           "odds": 1.64,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401899498",
           "kickoff": "16:15 GMT"
@@ -6233,6 +6785,7 @@
           "odds": 1.68,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880066",
           "kickoff": "15:00 GMT"
@@ -6244,6 +6797,7 @@
           "odds": 1.55,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401881225",
           "kickoff": "12:30 GMT"
@@ -6255,6 +6809,7 @@
           "odds": 1.5,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401900858",
           "kickoff": "16:00 GMT"
@@ -6266,6 +6821,7 @@
           "odds": 1.48,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401884708",
           "kickoff": "14:30 GMT"
@@ -6277,6 +6833,7 @@
           "odds": 1.52,
           "score": "5-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401902848",
           "kickoff": "12:45 GMT"
@@ -6288,6 +6845,7 @@
           "odds": 1.66,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880090",
           "kickoff": "15:00 GMT"
@@ -6299,6 +6857,7 @@
           "odds": 1.65,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880706",
           "kickoff": "15:00 GMT"
@@ -6310,6 +6869,7 @@
           "odds": 1.53,
           "score": "0-1 (9 corners: 4+5)",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401880100",
           "kickoff": "15:00 GMT"
@@ -6333,7 +6893,7 @@
       "unverified": 0,
       "strikeRate": 90.9,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Viking FK v Hamarkameratene",
@@ -6342,6 +6902,7 @@
           "odds": 1.19,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401843510",
           "kickoff": "16:00 GMT"
@@ -6353,6 +6914,7 @@
           "odds": 1.1,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401843507",
           "kickoff": "16:00 GMT"
@@ -6364,6 +6926,7 @@
           "odds": 1.21,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878918",
           "kickoff": "15:00 GMT"
@@ -6375,6 +6938,7 @@
           "odds": 1.14,
           "score": "5-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401882769",
           "kickoff": "20:00 GMT"
@@ -6386,6 +6950,7 @@
           "odds": 1.16,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401885369",
           "kickoff": "20:30 GMT"
@@ -6397,6 +6962,7 @@
           "odds": 1.14,
           "score": "4-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401896713",
           "kickoff": "17:00 GMT"
@@ -6408,6 +6974,7 @@
           "odds": 1.33,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401881731",
           "kickoff": "13:30 GMT"
@@ -6419,6 +6986,7 @@
           "odds": 1.33,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/C6wd3AGc/",
           "kickoff": "15:30 GMT"
@@ -6430,6 +6998,7 @@
           "odds": 1.54,
           "score": "3-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878311",
           "kickoff": "15:00 GMT"
@@ -6441,6 +7010,7 @@
           "odds": 1.22,
           "score": "1-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401899494",
           "kickoff": "18:30 GMT"
@@ -6452,6 +7022,7 @@
           "odds": 1.12,
           "score": "4-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401881730",
           "kickoff": "16:00 GMT"
@@ -6475,7 +7046,7 @@
       "unverified": 0,
       "strikeRate": 90,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Atromitos v Olympiacos",
@@ -6484,6 +7055,7 @@
           "odds": 1.28,
           "score": "1-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401896712",
           "kickoff": "15:00 GMT"
@@ -6495,6 +7067,7 @@
           "odds": 1.69,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401920022",
           "kickoff": "15:00 GMT"
@@ -6506,6 +7079,7 @@
           "odds": 1.45,
           "score": "6-5",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401875518",
           "kickoff": "13:30 GMT"
@@ -6517,6 +7091,7 @@
           "odds": 1.36,
           "score": "2-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878917",
           "kickoff": "18:15 GMT"
@@ -6528,6 +7103,7 @@
           "odds": 1.56,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401882430",
           "kickoff": "11:00 GMT"
@@ -6539,6 +7115,7 @@
           "odds": 1.17,
           "score": "4-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401899499",
           "kickoff": "16:15 GMT"
@@ -6550,6 +7127,7 @@
           "odds": 1.22,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401878745",
           "kickoff": "14:00 GMT"
@@ -6561,6 +7139,7 @@
           "odds": 1.33,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401877504",
           "kickoff": "06:00 GMT"
@@ -6572,6 +7151,7 @@
           "odds": 1.14,
           "score": "3-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/xSgBaSFM/",
           "kickoff": "15:30 GMT"
@@ -6583,6 +7163,7 @@
           "odds": 1.53,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401876369",
           "kickoff": "16:15 GMT"
@@ -6606,7 +7187,7 @@
       "unverified": 0,
       "strikeRate": 69.2,
       "countsInTotal": true,
-      "status": "Missed",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "Mainz v SC Freiburg",
@@ -6615,6 +7196,7 @@
           "odds": 1.72,
           "score": "1-4",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401884706",
           "kickoff": "14:30 GMT"
@@ -6626,6 +7208,7 @@
           "odds": 1.47,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401888225",
           "kickoff": "13:00 GMT"
@@ -6637,6 +7220,7 @@
           "odds": 1.52,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401885028",
           "kickoff": "12:30 GMT"
@@ -6648,6 +7232,7 @@
           "odds": 1.51,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401877508",
           "kickoff": "06:00 GMT"
@@ -6659,6 +7244,7 @@
           "odds": 1.66,
           "score": "1-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401881728",
           "kickoff": "13:30 GMT"
@@ -6670,6 +7256,7 @@
           "odds": 1.49,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401879207",
           "kickoff": "19:00 GMT"
@@ -6681,6 +7268,7 @@
           "odds": 1.46,
           "score": "4-2",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.flashscore.com/match/4Ee31loA/",
           "kickoff": "13:00 GMT"
@@ -6692,6 +7280,7 @@
           "odds": 1.55,
           "score": "0-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401875512",
           "kickoff": "13:30 GMT"
@@ -6703,6 +7292,7 @@
           "odds": 1.58,
           "score": "2-0",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401882768",
           "kickoff": "17:30 GMT"
@@ -6714,6 +7304,7 @@
           "odds": 1.68,
           "score": "0-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401875519",
           "kickoff": "15:45 GMT"
@@ -6725,6 +7316,7 @@
           "odds": 1.5,
           "score": "0-3",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "lost",
           "source": "https://www.espn.com/soccer/match/_/gameId/401843514",
           "kickoff": "16:00 GMT"
@@ -6736,6 +7328,7 @@
           "odds": 1.45,
           "score": "1-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401875028",
           "kickoff": "19:45 GMT"
@@ -6747,6 +7340,7 @@
           "odds": 1.86,
           "score": "2-1",
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "won",
           "source": "https://www.espn.com/soccer/match/_/gameId/401883087",
           "kickoff": "20:00 GMT"
@@ -6763,24 +7357,25 @@
       "totalOdds": 8.71,
       "target": "8.00-10.00",
       "note": null,
-      "won": 0,
+      "won": 8,
       "lost": 0,
       "void": 0,
-      "pending": 8,
+      "pending": 0,
       "unverified": 0,
-      "strikeRate": null,
+      "strikeRate": 100,
       "countsInTotal": true,
-      "status": "Unsettled",
+      "status": "Landed",
       "legs": [
         {
           "fixture": "Gaziantep FK v Beşiktaş",
           "competition": "Turkish Süper Lig",
           "market": "Over 1.5",
           "odds": 1.17,
-          "score": null,
+          "score": "1-3",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401888228",
           "kickoff": "17:00 GMT"
         },
         {
@@ -6788,10 +7383,11 @@
           "competition": "Portuguese Primeira Liga",
           "market": "Double Chance 1X",
           "odds": 1.13,
-          "score": null,
+          "score": "3-2",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885368",
           "kickoff": "20:15 GMT"
         },
         {
@@ -6799,10 +7395,11 @@
           "competition": "Dutch Eerste Divisie",
           "market": "Over 2.5",
           "odds": 1.44,
-          "score": null,
+          "score": "2-3",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401875828",
           "kickoff": "19:00 GMT"
         },
         {
@@ -6810,10 +7407,11 @@
           "competition": "French Ligue 2",
           "market": "Under 3.5",
           "odds": 1.29,
-          "score": null,
+          "score": "0-0",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401876665",
           "kickoff": "19:45 GMT"
         },
         {
@@ -6821,10 +7419,11 @@
           "competition": "Italian Serie A",
           "market": "Over 1.5",
           "odds": 1.23,
-          "score": null,
+          "score": "1-2",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401874783",
           "kickoff": "19:45 GMT"
         },
         {
@@ -6832,10 +7431,11 @@
           "competition": "Italian Serie A",
           "market": "Over 2.5",
           "odds": 1.68,
-          "score": null,
+          "score": "3-0",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401875032",
           "kickoff": "17:30 GMT"
         },
         {
@@ -6843,10 +7443,11 @@
           "competition": "Premier League",
           "market": "Over 1.5",
           "odds": 1.3,
-          "score": null,
+          "score": "2-0",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401879205",
           "kickoff": "20:00 GMT"
         },
         {
@@ -6854,10 +7455,11 @@
           "competition": "Spanish LaLiga 2",
           "market": "Over 1.5",
           "odds": 1.32,
-          "score": null,
+          "score": "1-2",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401882289",
           "kickoff": "19:30 GMT"
         }
       ]
@@ -6872,24 +7474,25 @@
       "totalOdds": 4.84,
       "target": "20-50",
       "note": null,
-      "won": 0,
-      "lost": 0,
+      "won": 3,
+      "lost": 1,
       "void": 0,
-      "pending": 4,
+      "pending": 0,
       "unverified": 0,
-      "strikeRate": null,
+      "strikeRate": 75,
       "countsInTotal": true,
-      "status": "Unsettled",
+      "status": "Lost",
       "legs": [
         {
           "fixture": "FC Volendam v FC Eindhoven",
           "competition": "Dutch Eerste Divisie",
           "market": "Home Team Over 1.5",
           "odds": 1.42,
-          "score": null,
+          "score": "4-0",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401876062",
           "kickoff": "19:00 GMT"
         },
         {
@@ -6897,10 +7500,11 @@
           "competition": "Spanish La Liga",
           "market": "Under 3.5",
           "odds": 1.3,
-          "score": null,
+          "score": "1-1",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401882772",
           "kickoff": "20:00 GMT"
         },
         {
@@ -6908,10 +7512,11 @@
           "competition": "Greek Super League",
           "market": "Over 2.5",
           "odds": 2.05,
-          "score": null,
+          "score": "2-2",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401896711",
           "kickoff": "17:00 GMT"
         },
         {
@@ -6919,10 +7524,11 @@
           "competition": "Indian Super League",
           "market": "Over 1.5",
           "odds": 1.28,
-          "score": null,
+          "score": "0-0",
           "scoreNote": null,
-          "outcome": "pending",
-          "source": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401925388",
           "kickoff": "14:00 GMT"
         }
       ]
@@ -6953,6 +7559,7 @@
           "odds": 1.42,
           "score": null,
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "pending",
           "source": null,
           "kickoff": "19:00 GMT"
@@ -6964,6 +7571,7 @@
           "odds": 1.3,
           "score": null,
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "pending",
           "source": null,
           "kickoff": "20:00 GMT"
@@ -6975,6 +7583,7 @@
           "odds": 2.05,
           "score": null,
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "pending",
           "source": null,
           "kickoff": "17:00 GMT"
@@ -6986,9 +7595,160 @@
           "odds": 1.66,
           "score": null,
           "scoreNote": null,
+          "scoreKind": "ft",
           "outcome": "pending",
           "source": null,
           "kickoff": "14:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15:slate:T0NBBC",
+      "date": "2026-12-15",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "T0NBBC",
+      "totalOdds": 2.4,
+      "target": null,
+      "note": null,
+      "won": 4,
+      "lost": 0,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 100,
+      "countsInTotal": true,
+      "status": "Landed",
+      "legs": [
+        {
+          "fixture": "Al Hazem v Al Qadsiah",
+          "competition": "Saudi Pro League",
+          "market": "Over 1.5",
+          "odds": 1.12,
+          "score": "1-6",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401900851",
+          "kickoff": "14:50 GMT"
+        },
+        {
+          "fixture": "Al Ahli v Al Ettifaq",
+          "competition": "Saudi Pro League",
+          "market": "Over 2.5",
+          "odds": 1.4,
+          "score": "3-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401900854",
+          "kickoff": "17:00 GMT"
+        },
+        {
+          "fixture": "Barnsley v MK Dons",
+          "competition": "English League One",
+          "market": "Over 1.5",
+          "odds": 1.15,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401880825",
+          "kickoff": "19:45 GMT"
+        },
+        {
+          "fixture": "Colchester United v Port Vale",
+          "competition": "English League Two",
+          "market": "Over 1.5",
+          "odds": 1.33,
+          "score": "2-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401881345",
+          "kickoff": "19:45 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16:slate:MG6U0M",
+      "date": "2026-12-16",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "MG6U0M",
+      "totalOdds": 3.93,
+      "target": null,
+      "note": null,
+      "won": 4,
+      "lost": 1,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 80,
+      "countsInTotal": true,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "Richards Bay v Orlando Pirates",
+          "competition": "South African Premiership",
+          "market": "Over 1.5",
+          "odds": 1.32,
+          "score": "0-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401901986",
+          "kickoff": "13:30 GMT"
+        },
+        {
+          "fixture": "Al Fateh v Al Kholood",
+          "competition": "Saudi Pro League",
+          "market": "Over 1.5",
+          "odds": 1.17,
+          "score": "1-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401900853",
+          "kickoff": "14:30 GMT"
+        },
+        {
+          "fixture": "Al Fayha v Al Nassr",
+          "competition": "Saudi Pro League",
+          "market": "Over 2.5",
+          "odds": 1.45,
+          "score": "2-4",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401900852",
+          "kickoff": "16:00 GMT"
+        },
+        {
+          "fixture": "Polokwane City v Golden Arrows",
+          "competition": "South African Premiership",
+          "market": "Under 2.5",
+          "odds": 1.44,
+          "score": "0-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401901985",
+          "kickoff": "16:00 GMT"
+        },
+        {
+          "fixture": "Atromitos v AEK Athens",
+          "competition": "Greek Super League",
+          "market": "Over 1.5",
+          "odds": 1.22,
+          "score": "0-3",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401896749",
+          "kickoff": "17:00 GMT"
         }
       ]
     }
@@ -7167,6 +7927,48 @@
       "date": "2026-12-13",
       "desk": "D",
       "text": "GG went 5/7, but both misses were 0-0 draws in games that only looked leaky on paper (Real Sociedad W v Atletico W 0-0, Willem II v ADO Den Haag 0-0), and the other three Mega misses were AZ 0-1, Rizespor 2-0 and Lillestrom 0-3, so the Mega finished 9/13 (69.2%). Keep GG to fixtures where both teams have scored in 70%+ of recent away or home games, not bottom-table matchups, and treat women's and bottom-two games as a 0-0 risk."
+    },
+    {
+      "id": "2026-12-14:D:0",
+      "date": "2026-12-14",
+      "desk": "D",
+      "text": "The only loss, Kerala Blasters 0-0 Punjab Over 1.5 at 1.28, was a late swap: Seat 4 objected to the GG leg because no fixture passed their GG screen and Kerala were missing Yumnam and Yansane, so the same fixture was rebooked at Over 1.5, where it carried the lowest Seat 5 score on either slip (47.15 against 50.45 or more for every other leg). Changing the market on a fixture that failed the goals screen does not fix it: drop the fixture and take a leg that passed, or let the Medium run short."
+    },
+    {
+      "id": "2026-12-14:D:1",
+      "date": "2026-12-14",
+      "desk": "D",
+      "text": "The Medium finished 3/4 (4.84 against a 20-50 target) because only 12 fixtures had complete seat data, so one weak leg decided the whole ticket while the Slate went 8/8 (8.71). When the Medium has to run short, set a Seat 5 floor of about 50 rather than padding to a leg count: the three legs scoring 50.45 to 75.3 landed (Volendam Home Team O1.5 4-0, Espanyol U3.5 1-1, Kifisia O2.5 2-2) and the 47.15 leg was the one that missed."
+    },
+    {
+      "id": "2026-12-14:D:2",
+      "date": "2026-12-14",
+      "desk": "D",
+      "text": "Goal lines on the Slate went clean: Over 1.5 4/4 (Gaziantep v Besiktas 1-3, Juventus v Monza 1-2, Eldense v Andorra 1-2, Hull v Tottenham 2-0), Over 2.5 2/2 (Atalanta 3-0, Emmen 2-3) and Under 3.5 2/2, but both Unders came from games with documented weak attacks (Sochaux, worst attack in Ligue 2, 0-0; Espanyol v Celta, 2.03 goals per game, 1-1), not from favourites. Keep Under 3.5 for lowest-scoring ties like these. Zero straight home wins on an 8-leg Slate (within the 2-3 cap) also removed the home-win risk that cost earlier days."
+    },
+    {
+      "id": "2026-12-15:D:0",
+      "date": "2026-12-15",
+      "desk": "D",
+      "text": "The short Slate went 4/4 and landed, with every leg a goals line on a tie whose scoring record backed it: Over 1.5 3/3 (Al Hazem 1-6 Al Qadsiah, Barnsley 1-1 MK Dons, Colchester 2-1 Port Vale) and Over 2.5 1/1 (Al Ahli 3-1 Al Ettifaq). Keeping only the four legs that passed every screen, instead of padding to reach 8.00, cost nothing on results. A landed short Slate still does not lower the 8.00-10.00 target, and at 2.40 it returned little."
+    },
+    {
+      "id": "2026-12-15:D:1",
+      "date": "2026-12-15",
+      "desk": "D",
+      "text": "Barnsley 1-1 MK Dons Over 1.5 at 1.15 landed with no goals to spare, even though Barnsley came in winless in 14. Poor results do not mean few goals, so judge a short Over 1.5 on both sides' scoring and conceding record, not on league form. One game is thin evidence, so keep watching short Over 1.5 legs on struggling sides."
+    },
+    {
+      "id": "2026-12-16:D:0",
+      "date": "2026-12-16",
+      "desk": "D",
+      "text": "The short Slate went 4/5 and missed on one leg, Richards Bay 0-0 Orlando Pirates Over 1.5 at 1.32. The desk had flagged it as a supporting leg, not the anchor, because only 2 of the last 5 meetings went Over 1.5 (1.8 goals a game), yet it was still ranked #1 at 87.75 on blended data (95%). When the head-to-head goals record clearly contradicts the blended rate, the blended figure is not enough to carry an Over 1.5 onto the Slate, and missing centre-backs are not a reason to expect goals."
+    },
+    {
+      "id": "2026-12-16:D:1",
+      "date": "2026-12-16",
+      "desk": "D",
+      "text": "The legs backed by matching head-to-head goals records landed: Polokwane 0-1 Golden Arrows Under 2.5 (H2H average 1.0 goals against a league average of 2.25, last meeting 0-0), Al Fayha 2-4 Al Nassr Over 2.5 (5 of the last 5 meetings Over 2.5) and Atromitos 0-3 AEK Athens Over 1.5 (4 of 5 meetings Over 2.5). Al Fateh 1-2 Al Kholood Over 1.5 also landed. Checking the head-to-head goals against the league average before an Under worked again."
     }
   ]
 }

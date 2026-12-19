@@ -7,14 +7,14 @@ import type { Day, Slip, SlipStatus } from '../lib/types';
 
 function statusView(status: SlipStatus): { className: string; label: string } {
   if (status === 'Landed') return { className: 'landed', label: 'Landed' };
-  if (status === 'Missed') return { className: 'missed', label: 'Missed' };
+  if (status === 'Lost') return { className: 'lost', label: 'Lost' };
   if (status === 'Unsettled') return { className: 'pending', label: 'Pending' };
   if (status === 'Superseded') return { className: 'superseded', label: 'Superseded' };
   return { className: 'replaced', label: 'Replaced' };
 }
 
 function typeName(slip: Slip): string {
-  if (slip.type === 'first7' || slip.type === 'correct-score') return slip.label;
+  if (slip.type === 'first7' || slip.type === 'correct-score' || slip.type === 'ht_x_7') return slip.label;
   if (slip.type === 'safest4') return 'Safest 4';
   if (slip.type === 'medium') return 'Medium';
   if (slip.type === 'mega') return 'Mega';
@@ -23,7 +23,7 @@ function typeName(slip: Slip): string {
 
 function cardLabel(slip: Slip): string {
   const name = typeName(slip);
-  if (slip.type === 'safest4') return `${name} · Excluded`;
+  if (slip.type === 'safest4' || slip.type === 'ht_x_7') return `${name} · Excluded`;
   if (slip.status === 'Superseded') return `${name} · Superseded`;
   if (slip.status === 'Replaced') return `${name} · Replaced`;
   if (!slip.countsInTotal) return `${name} · Outside counted rate`;

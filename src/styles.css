@@ -21,6 +21,7 @@
   --medium: #7ed9b0;
   --mega: #f2b640;
   --first7: #a9c2f5;
+  --htx: #6ec8d9;
   --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
   --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --font-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -323,6 +324,7 @@ button {
 .code-card.type-safest4 { --c: var(--safest); }
 .code-card.type-medium { --c: var(--medium); }
 .code-card.type-mega { --c: var(--mega); }
+.code-card.type-ht_x_7 { --c: var(--htx); }
 .code-card.type-first7 { --c: var(--first7); }
 .code-card.type-correct-score { --c: var(--muted); }
 .code-card.is-retired { --c: var(--muted); }
@@ -427,8 +429,7 @@ button {
   background: var(--win-soft);
 }
 
-.pill.lost,
-.pill.missed {
+.pill.lost {
   color: var(--loss);
   background: var(--loss-soft);
 }

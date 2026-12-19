@@ -19,7 +19,11 @@ export function Legs({ legs }: { legs: Leg[] }) {
             {leg.outcome === 'pending' ? (
               <span className="score">Result pending</span>
             ) : (
-              <span className="score">{leg.score ? `FT ${leg.score}` : 'FT not recorded'}</span>
+              <span className="score">
+                {leg.score
+                  ? `${leg.scoreKind === 'ht' ? 'HT' : 'FT'} ${leg.score}`
+                  : `${leg.scoreKind === 'ht' ? 'HT' : 'FT'} not recorded`}
+              </span>
             )}
             {leg.outcome === 'pending' ? null : leg.source ? (
               <a href={leg.source} target="_blank" rel="noreferrer">
