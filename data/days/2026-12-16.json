@@ -115,7 +115,15 @@
      "seat5_scored": true,
      "rationale": "Seat 5 #3 (82.65). Away pivot (no 2/X2), no GG (Atromitos weak attack). 1.22 = 82% implied vs 90% blended; 4/5 H2H O2.5 (3.6 g/g). AEK near full strength: Koita expected to start, Varga and Kairinen available; only Zubkov and Arriaga out (Onsports, 15 Dec)."
     }
-   ]
+   ],
+   "results": [
+    "lost",
+    "won",
+    "won",
+    "won",
+    "won"
+   ],
+   "landed": false
   }
  },
  "slate": {
@@ -159,8 +167,14 @@
     "odds": 1.22
    }
   ],
-  "results": null,
-  "landed": null
+  "results": [
+   "lost",
+   "won",
+   "won",
+   "won",
+   "won"
+  ],
+  "landed": false
  },
  "mid": null,
  "mega": null,
@@ -230,10 +244,109 @@
   "Nassr line-up tests (Simakan, Awad Aman) were unresolved at pull time."
  ],
  "prior_audit": "Tue 15 Dec audited in 2026-12-15.json (Slate T0NBBC 4/4, landed); Page updated 16 Dec 00:30 GMT.",
- "audit": null,
- "status": "pending_audit",
+ "audit": {
+  "audited_at_uk": "2026-12-19 ~03:05 GMT",
+  "overall_counted": {
+   "won": 4,
+   "lost": 1,
+   "void": 0,
+   "unverified": 0,
+   "strike_rate": 80.0
+  },
+  "slips": {
+   "slate": {
+    "won": 4,
+    "lost": 1,
+    "void": 0,
+    "strike_rate": 80.0,
+    "landed": false
+   }
+  },
+  "legs": {
+   "slate": [
+    {
+     "fx": "Richards Bay v Orlando Pirates",
+     "comp": "South African Premiership",
+     "mk": "Over 1.5",
+     "odds": 1.32,
+     "score": "0-0",
+     "outcome": "lost",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401901986",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-16"
+    },
+    {
+     "fx": "Al Fateh v Al Kholood",
+     "comp": "Saudi Pro League",
+     "mk": "Over 1.5",
+     "odds": 1.17,
+     "score": "1-2",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401900853",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-16"
+    },
+    {
+     "fx": "Al Fayha v Al Nassr",
+     "comp": "Saudi Pro League",
+     "mk": "Over 2.5",
+     "odds": 1.45,
+     "score": "2-4",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401900852",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-16"
+    },
+    {
+     "fx": "Polokwane City v Golden Arrows",
+     "comp": "South African Premiership",
+     "mk": "Under 2.5",
+     "odds": 1.44,
+     "score": "0-1",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401901985",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-16"
+    },
+    {
+     "fx": "Atromitos v AEK Athens",
+     "comp": "Greek Super League",
+     "mk": "Over 1.5",
+     "odds": 1.22,
+     "score": "0-3",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401896749",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-16"
+    }
+   ]
+  },
+  "running_desk_total": {
+   "day1": "19W-9L-1V",
+   "day2": "28W-6L-0V",
+   "day3": "11W-1L-0V",
+   "day4": "4W-0L-0V",
+   "day5": "4W-1L-0V",
+   "won": 66,
+   "lost": 17,
+   "void": 1,
+   "unverified": 0,
+   "counted_legs": 83,
+   "strike_rate": 79.5
+  },
+  "safest4": null,
+  "safest4_note": "Not built: Safest 4-leg ticket retired 13 Dec 2026 (RULEBOOK section 5). No Medium or Mega built on 16 Dec (Medium skipped for lack of eligible legs; Mega optional on weekdays).",
+  "superseded_note": "No superseded slips on 16 Dec.",
+  "sources": "ESPN match page linked per leg (all 5 page titles show the final score, dated Dec 16, 2026). All 5 legs also appear on the BBC Sport scores page for 16 Dec (Full time) and match ESPN exactly: Richards Bay 0-0 Orlando Pirates, Al Fateh 1-2 Al Kholood, Al Fayha 2-4 Al Nassr, Polokwane City 0-1 Golden Arrows, Atromitos 0-3 AEK Athens. None postponed, abandoned or unverified.",
+  "lessons": [
+   "The short Slate went 4/5 and missed on one leg, Richards Bay 0-0 Orlando Pirates Over 1.5 at 1.32. The desk had flagged it as a supporting leg, not the anchor, because only 2 of the last 5 meetings went Over 1.5 (1.8 goals a game), yet it was still ranked #1 at 87.75 on blended data (95%). When the head-to-head goals record clearly contradicts the blended rate, the blended figure is not enough to carry an Over 1.5 onto the Slate, and missing centre-backs are not a reason to expect goals.",
+   "The legs backed by matching head-to-head goals records landed: Polokwane 0-1 Golden Arrows Under 2.5 (H2H average 1.0 goals against a league average of 2.25, last meeting 0-0), Al Fayha 2-4 Al Nassr Over 2.5 (5 of the last 5 meetings Over 2.5) and Atromitos 0-3 AEK Athens Over 1.5 (4 of 5 meetings Over 2.5). Al Fateh 1-2 Al Kholood Over 1.5 also landed. Checking the head-to-head goals against the league average before an Under worked again."
+  ]
+ },
+ "status": "audited",
  "desk_code": "D",
- "page": null,
+ "page": {
+  "canvas_id": "d1c03651-16de-4a58-af06-635da9b3d794",
+  "url": "https://cursor.com/canvas/store-67ba6812-d3cf-4a70-9bf8-a87061fc1361/d1c03651-16de-4a58-af06-635da9b3d794",
+  "updated": true,
+  "updated_at_uk": "2026-12-19 ~03:05 GMT",
+  "note": "Edited in place (EditCanvas, no new Page) on 19 Dec 2026: added 1 SLIPS row for 2026-12-16 (D Slate MG6U0M 4-1 Missed, counted) and 2 LESSONS dated 2026-12-16. Metrics, charts and Desk vs baseline recompute from the arrays. Desk totals now 66W-17L-1V (79.5%) across 83 counted legs."
+ },
  "working_folder": "/workspace/fd-step10-1216",
  "superseded_slips": []
 }
