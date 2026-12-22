@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-21",
+ "desk": "D",
+ "desk_code": "D",
+ "seat": "Final Verifier (Seat 6)",
+ "generated_at_uk": "13:34 GMT",
+ "status": "audited",
+ "odds_source": "football.com/ng logged-out factsCenter/event productId=3, refreshed 13:33 GMT",
+ "section18_gate_active": true,
+ "section19_ht_x_active": true,
+ "section20_bettingclosed_active": true,
+ "booking": {
+  "method": "football.com/ng logged-out /api/ng/orders/share POST + GET readback (never logged in, never staked)",
+  "codes": {
+   "slate": "PZ8E7M",
+   "mid": null,
+   "mega": null,
+   "ht_x_7": null
+  },
+  "verification": {
+   "slate": "PZ8E7M read back 1/1 active leg: FC Famalicao v Porto, Over/Under total=1.5 Over 1.5 @1.28, Not start"
+  }
+ },
+ "slate": {
+  "code": "PZ8E7M",
+  "odds": 1.28,
+  "booked": true,
+  "target": "8.00-10.00",
+  "below_target_reason": "Only one fixture cleared the Section 18 gate. The Slate is 1.28 because there were not enough qualifying games. Target not lowered by padding.",
+  "legs": [
+   {
+    "fx": "Famalicão v Porto",
+    "comp": "Portuguese Primeira Liga",
+    "ko": "20:45 GMT",
+    "mk": "Over 1.5",
+    "odds": 1.28,
+    "seat5_score": 82.3,
+    "eventId": "sr:match:72531080",
+    "marketId": "18",
+    "specifier": "total=1.5",
+    "outcomeId": "12",
+    "entry_odds": 1.28,
+    "entry_implied_prob": 0.781,
+    "entry_fair_prob": 0.753,
+    "desk_prob": 0.844,
+    "edge": 0.091,
+    "sample_n": 20,
+    "team_rate": 0.9,
+    "base_rate": 0.733,
+    "bettingclosed_pred_score": "1-2",
+    "section20_alignment": "aligns",
+    "closing_odds": null,
+    "closing_implied_prob": null,
+    "closing_fair_prob": null,
+    "clv": null,
+    "late_news": "Unchanged at Step 10: Famalicão without Finn van Breemen and Leny Meyer, Mathias de Amorim available; Porto without Santiago Giménez and Vasco Sousa. Sources: WhoScored preview 21 Dec, PressNET 21 Dec.",
+    "note": "Only cleared leg on a quiet Monday. Booked as a one-leg Slate, total odds 1.28, below the 8.00-10.00 target because there were not enough qualifying games. No rejected leg was added.",
+    "score": "3-4",
+    "outcome": "won"
+   }
+  ],
+  "results": [
+   "won"
+  ],
+  "landed": true
+ },
+ "mid": null,
+ "mega": null,
+ "ht_x_7": null,
+ "safest4": null,
+ "not_built": {
+  "mid": "Medium skipped: only Famalicão v Porto cleared. Its Over 2.5 @1.83 is the same fixture on a different market, and 1.83 is nowhere near the 20-50 Medium range. No rejected leg was forced in.",
+  "mega": "Mega skipped: optional on a weekday, and only one cleared fixture is available, short of 12-15 legs.",
+  "ht_x_7": "HT X skipped: Seat 4's pool has only 2 eligible fixtures. Mumbai City v Inter Kashi HT Draw edge +0.014 fails the gate; Al Riyadh v Al Hilal HT Draw edge +0.083 but Al Hilal is a heavy favourite. Fewer than 7 genuine qualifiers.",
+  "safest4": "Retired 13 Dec 2026."
+ },
+ "same_fixture_alternative_not_used": {
+  "fixture": "Famalicão v Porto",
+  "market": "Over 2.5",
+  "odds": 1.83,
+  "desk_prob": 0.711,
+  "entry_fair_prob": 0.522,
+  "edge": 0.189,
+  "bettingclosed_pred_score": "1-2",
+  "why_not_used": "Clears the gate and aligns with BettingClosed, but it is the less safe market and there is no second slip that can use a different market on this fixture without padding."
+ },
+ "rejected_at_step10": [
+  {
+   "fixture": "Rio Ave v Benfica",
+   "score": 90.0,
+   "why": "Over 2.5 edge -0.093 and Over 1.5 edge -0.121. GG edge +0.059, but Rio Ave scored in only 5 of 10, and GG is not a fallback Slate market."
+  },
+  {
+   "fixture": "Al Riyadh v Al Hilal",
+   "score": 88.65,
+   "why": "Over 1.5 edge -0.099 and 0-0 risk: Al Riyadh scored in 4 of 10. GG edge +0.109 but BTTS blended 0.35 and BettingClosed 0-2. Under 2.5 edge +0.134 but team Under rate only 55%."
+  },
+  {
+   "fixture": "Trabzonspor v Kocaelispor",
+   "score": 79.7,
+   "why": "Section 20 conflict, desk Over 1.5 vs BettingClosed 1-0. Over 1.5 edge +0.023 fails the gate. Under 3.5 not backed: both sides score regularly and H2H Over 2.5 in 3 of 4."
+  },
+  {
+   "fixture": "Chelsea v Aston Villa",
+   "score": 77.25,
+   "why": "Over 1.5 edge +0.024 and Over 2.5 edge +0.008, both below +0.03."
+  },
+  {
+   "fixture": "Athletic Club v Real Betis",
+   "score": 64.45,
+   "why": "Over 1.5 edge +0.007 fails. Under 2.5 edge +0.112 but H2H averaged 3.2 goals, Over 2.5 in 4 of 5, and BettingClosed 2-1."
+  },
+  {
+   "fixture": "Al Ittihad v Al Shabab",
+   "score": 61.1,
+   "why": "No market reaches edge +0.03."
+  },
+  {
+   "fixture": "Mumbai City v Inter Kashi",
+   "why": "Incomplete: no home/away or H2H score."
+  },
+  {
+   "fixture": "Ranchers Bees v Kun Khalifat",
+   "why": "Incomplete: no H2H score and no Section 18 base rate."
+  },
+  {
+   "fixture": "Celta Fortuna v Eldense",
+   "why": "Incomplete: no H2H score."
+  },
+  {
+   "fixture": "Bristol City Women v Nottingham Forest Women",
+   "why": "Insufficient data."
+  },
+  {
+   "fixture": "VfL Wolfsburg Women v 1. FC Union Berlin Women",
+   "why": "Insufficient data."
+  },
+  {
+   "fixture": "HamKam v Kongsvinger",
+   "why": "Insufficient data."
+  },
+  {
+   "fixture": "Macarthur FC v Central Coast Mariners",
+   "why": "Already kicked off at 08:00 GMT."
+  },
+  {
+   "fixture": "Bengaluru United v Chanmari",
+   "why": "Already kicked off at 10:00 GMT."
+  }
+ ],
+ "unused_cleared": [],
+ "market_switches_at_step10": [],
+ "rulebook_checks": {
+  "arsenal": "none",
+  "away_win_or_x2": "none",
+  "over_3_5_plus": "none",
+  "under_2_5_count": 0,
+  "one_market_per_pick": true,
+  "live_price_recheck": "Famalicão v Porto Over 1.5 still @1.28 and Over 2.5 still @1.83 at 13:33 GMT, match Not start.",
+  "bettingclosed_recheck": "BettingClosed page for 21/12/2026 still predicts Famalicão v Porto 1-2, which aligns with Over 1.5.",
+  "gut_check": "No veto. Porto is a heavy away favourite at 1.37, but the leg is match Over 1.5, not a home-to-score pick. Known absences are unchanged and do not contradict the goals lean."
+ },
+ "prior_audit": "Sun 20 Dec audited and posted around 00:30 GMT on 21 Dec in 2026-12-20.json. History Page already updated. Running desk total 88W-22L-2V, 80.0% across 110 counted legs.",
+ "audit": {
+  "audited_at_uk": "Tue 22 Dec 2026 00:30 GMT",
+  "slips": {
+   "slate": {
+    "code": "PZ8E7M",
+    "won": 1,
+    "lost": 0,
+    "void": 0,
+    "strike_rate": 100.0,
+    "landed": true,
+    "avg_edge_over_price": 0.247,
+    "desk_brier": 0.0243,
+    "market_brier": 0.061,
+    "brier_skill_score": 0.601,
+    "avg_clv": null,
+    "edge_legs": 1,
+    "clv_legs": 0
+   }
+  },
+  "legs": {
+   "slate": [
+    {
+     "fx": "Famalicão v Porto",
+     "comp": "Portuguese Primeira Liga",
+     "ko": "20:45 GMT",
+     "mk": "Over 1.5",
+     "odds": 1.28,
+     "score": "3-4",
+     "outcome": "won",
+     "source": "https://www.espn.com/soccer/match/_/gameId/401885362",
+     "cross_check": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21 (Famalicão 3, Porto 4 at Full time)",
+     "entry_odds": 1.28,
+     "entry_implied_prob": 0.781,
+     "entry_fair_prob": 0.753,
+     "desk_prob": 0.844,
+     "edge": 0.091,
+     "bettingclosed_pred_score": "1-2",
+     "section20_alignment": "aligns",
+     "closing_odds": null,
+     "closing_implied_prob": null,
+     "closing_fair_prob": null,
+     "clv": null
+    }
+   ]
+  },
+  "ht_x_7": null,
+  "not_built": {
+   "mid": "Medium skipped: only Famalicão v Porto cleared. Its Over 2.5 @1.83 is the same fixture on a different market, and 1.83 is nowhere near the 20-50 Medium range. No rejected leg was forced in.",
+   "mega": "Mega skipped: optional on a weekday, and only one cleared fixture is available, short of 12-15 legs.",
+   "ht_x_7": "HT X skipped: Seat 4's pool has only 2 eligible fixtures. Mumbai City v Inter Kashi HT Draw edge +0.014 fails the gate; Al Riyadh v Al Hilal HT Draw edge +0.083 but Al Hilal is a heavy favourite. Fewer than 7 genuine qualifiers.",
+   "safest4": "Retired 13 Dec 2026."
+  },
+  "overall_counted": {
+   "won": 1,
+   "lost": 0,
+   "void": 0,
+   "unverified": 0,
+   "strike_rate": 100.0,
+   "avg_edge_over_price": 0.247,
+   "desk_brier": 0.0243,
+   "market_brier": 0.061,
+   "brier_skill_score": 0.601,
+   "avg_clv": null,
+   "edge_legs": 1,
+   "clv_legs": 0
+  },
+  "running_desk_total": {
+   "previous": "88W-22L-2V",
+   "won": 89,
+   "lost": 22,
+   "void": 2,
+   "unverified": 0,
+   "counted_legs": 111,
+   "strike_rate": 80.2,
+   "avg_edge_over_price": 0.14,
+   "desk_brier": 0.1378,
+   "market_brier": 0.154,
+   "brier_skill_score": 0.105,
+   "avg_clv": null,
+   "edge_legs": 28,
+   "clv_legs": 0,
+   "edge_metrics_note": "Running edge metrics cover the 16 counted legs of 19 Dec, the 11 settled counted legs of 20 Dec, and the 1 settled Slate leg of 21 Dec. HT X was not built on 21 Dec."
+  },
+  "lessons": [
+   "Slate PZ8E7M was a one-leg ticket and landed: Famalicão 3-4 Porto, Over 1.5 @1.28, won. It was published below the 8.00-10.00 target because only one fixture cleared the Section 18 gate, and no rejected leg was added. On a thin weekday, keep publishing the cleared legs rather than padding."
+  ]
+ },
+ "page": {
+  "canvas_id": "d1c03651-16de-4a58-af06-635da9b3d794",
+  "url": "https://cursor.com/canvas/store-67ba6812-d3cf-4a70-9bf8-a87061fc1361/d1c03651-16de-4a58-af06-635da9b3d794",
+  "updated": true,
+  "note": "History & Performance Page updated in place with 21 Dec Slate PZ8E7M and the audit lesson."
+ },
+ "working_folder": "/workspace/fd-step10-1221"
+}
