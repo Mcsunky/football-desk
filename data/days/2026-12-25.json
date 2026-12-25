@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-25",
+ "desk": "D",
+ "desk_code": "D",
+ "seat": "Final Verifier (Seat 6)",
+ "generated_at_uk": "00:24 GMT",
+ "status": "no_slips",
+ "day_note": "Christmas Day: 0 verified in-scope fixtures across BBC Sport, Sky Sports, and ESPN (confirmed by Seats 1-4; Seat 5 had 0 fixtures to screen before room wrap-up). No slips built; count not padded.",
+ "fixtures_verified": 0,
+ "section18_gate_active": true,
+ "section19_ht_x_active": true,
+ "section20_bettingclosed_active": true,
+ "booking": {
+  "method": "none (0 verified in-scope fixtures)",
+  "codes": {
+   "slate": null,
+   "mid": null,
+   "mega": null,
+   "ht_x_7": null
+  }
+ },
+ "slate": null,
+ "mid": null,
+ "mega": null,
+ "ht_x_7": null,
+ "safest4": null,
+ "not_built": {
+  "slate": "Slate skipped: 0 verified in-scope fixtures on Christmas Day (BBC Sport, Sky Sports, and ESPN all blank). Count not padded.",
+  "mid": "Medium skipped: 0 verified in-scope fixtures on Christmas Day.",
+  "mega": "Mega skipped: 0 verified in-scope fixtures on Christmas Day (also optional on a weekday).",
+  "ht_x_7": "HT X skipped: 0 verified in-scope fixtures on Christmas Day (needs 7 genuine qualifiers).",
+  "safest4": "Retired 13 Dec 2026."
+ },
+ "rejected_at_step10": [],
+ "prior_audit": "No unaudited completed day records. Mon 21 Dec (2026-12-21.json) is already audited (1W-0L, Slate PZ8E7M landed). Tue 22 Dec, Wed 23 Dec, and Thu 24 Dec did not finish past Seats 3-4, so no completed day JSON or slips exist for those dates. Running desk total unchanged at 89W-22L-2V (80.2% across 111 counted legs); running Section 18 edge metrics unchanged (+0.140 avg edge over price, +0.105 Brier skill across 28 settled counted legs).",
+ "page": {
+  "canvas_id": "d1c03651-16de-4a58-af06-635da9b3d794",
+  "url": "https://cursor.com/canvas/store-67ba6812-d3cf-4a70-9bf8-a87061fc1361/d1c03651-16de-4a58-af06-635da9b3d794",
+  "updated": false,
+  "note": "No new settled slips or audit rows to add; History & Performance Page remains current through Mon 21 Dec 2026."
+ }
+}
