@@ -358,6 +358,10 @@ button {
   min-width: 0;
 }
 
+.hockey-leg .leg-line .score {
+  margin-left: auto;
+}
+
 .code-row {
   display: flex;
   align-items: center;

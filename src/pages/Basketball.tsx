@@ -19,7 +19,7 @@ function AccaLegs({ legs }: { legs: HockeyLeg[] }) {
   return (
     <ol className="legs">
       {legs.map((leg, index) => (
-        <li key={`${leg.fixture}-${leg.selection}-${index}`} className="leg">
+        <li key={`${leg.fixture}-${leg.selection}-${index}`} className="leg hockey-leg">
           <div className="leg-top">
             <strong>{leg.fixture}</strong>
             {leg.odds != null ? <span className="score">{formatOdds(leg.odds)}</span> : null}
@@ -31,8 +31,9 @@ function AccaLegs({ legs }: { legs: HockeyLeg[] }) {
             <span className="mk">
               {[leg.market, leg.selection].filter(Boolean).join(' · ') || 'Pick not recorded'}
             </span>
-            {leg.tier ? <span className="score">{leg.tier}</span> : null}
-            {leg.confidence ? <span className="mk">{leg.confidence}</span> : null}
+            {leg.tier || leg.confidence ? (
+              <span className="score">{[leg.tier, leg.confidence].filter(Boolean).join(' · ')}</span>
+            ) : null}
           </p>
         </li>
       ))}
@@ -40,11 +41,18 @@ function AccaLegs({ legs }: { legs: HockeyLeg[] }) {
   );
 }
 
+function cardName(acca: HockeyAcca): string {
+  if (acca.key === 'basketball_acca') return 'Basketball Acca';
+  if (acca.key === 'ice_hockey_acca') return 'Ice Hockey Acca';
+  if (acca.key === 'combined_best_of_both') return 'Combined Acca';
+  return acca.name;
+}
+
 function AccaCard({ acca }: { acca: HockeyAcca }) {
   return (
     <article className={`code-card type-${acca.key}`}>
       <div className="code-head">
-        <p className="code-label">{acca.name}</p>
+        <p className="code-label">{cardName(acca)}</p>
         <span className="pill pending">Pending</span>
       </div>
       <div className="code-row">
