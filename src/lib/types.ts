@@ -1,6 +1,6 @@
 export type DeskId = 'D' | 'B';
 
-export type SlipType = 'slate' | 'safest4' | 'medium' | 'mega' | 'ht_x_7' | 'first7' | 'correct-score';
+export type SlipType = 'slate' | 'safest4' | 'medium' | 'mega' | 'joint_mid_mega' | 'ht_x_7' | 'first7' | 'correct-score';
 
 export type SlipStatus = 'Landed' | 'Lost' | 'Superseded' | 'Replaced' | 'Unsettled';
 
@@ -83,9 +83,42 @@ export type DeskTotals = {
   slips: number;
 };
 
+export type HockeyLeg = {
+  sport: string | null;
+  competition: string | null;
+  fixture: string;
+  startUk: string | null;
+  market: string | null;
+  selection: string | null;
+  odds: number | null;
+  tier: string | null;
+  confidence: string | null;
+};
+
+export type HockeyAcca = {
+  id: string;
+  key: string;
+  name: string;
+  code: string;
+  totalOdds: number | null;
+  legs: HockeyLeg[];
+  excluded: string[];
+};
+
+export type HockeyDay = {
+  date: string;
+  dayLabel: string;
+  generatedAt: string | null;
+  sourceBot: string;
+  bookingSite: string | null;
+  notes: string | null;
+  accas: HockeyAcca[];
+};
+
 export type Ledger = {
   desks: Record<DeskId, DeskTotals>;
   days: Day[];
   slips: Slip[];
   lessons: Lesson[];
+  basketballHockey: HockeyDay[];
 };

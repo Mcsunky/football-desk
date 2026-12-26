@@ -14,6 +14,7 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         history: resolve(root, 'history.html'),
+        basketball: resolve(root, 'basketball.html'),
         lessons: resolve(root, 'lessons.html'),
         method: resolve(root, 'method.html'),
         notfound: resolve(root, '404.html'),

@@ -4,7 +4,7 @@ export function NotFoundIntro() {
   return (
     <>
       <h1>This page is not on the ledger.</h1>
-      <p className="kick">The address does not match the ledger, the slips, the lessons or the method.</p>
+      <p className="kick">The address does not match the ledger, the slips, Basketball & Ice Hockey, the lessons or the method.</p>
     </>
   );
 }

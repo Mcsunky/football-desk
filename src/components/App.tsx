@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { pageHref, updatedLine } from '../lib/format';
 import { ledger } from '../lib/ledger';
 import { initialTab, readRoute, type Tab } from '../lib/route';
+import { BasketballBody, BasketballIntro, useBasketball } from '../pages/Basketball';
 import { LessonsIntro, LessonsPage } from '../pages/Lessons';
 import { MatchdayBody, MatchdayIntro, useMatchday } from '../pages/Matchdays';
 import { MethodIntro, MethodPage } from '../pages/Method';
@@ -9,6 +10,7 @@ import { NotFoundIntro, NotFoundPage } from '../pages/NotFound';
 
 const TABS: { id: Tab; label: string; href: string }[] = [
   { id: 'matchdays', label: 'Matchdays', href: 'index.html' },
+  { id: 'basketball', label: 'Basketball & Ice Hockey', href: 'basketball.html' },
   { id: 'lessons', label: 'Lessons', href: 'lessons.html' },
   { id: 'method', label: 'Method', href: 'method.html' },
 ];
@@ -31,19 +33,23 @@ export function App({ page }: { page: string }) {
     const url = new URL(window.location.href);
     for (const key of ['date', 'desk', 'type', 'market', 'q']) url.searchParams.delete(key);
     const nextDay = day === undefined ? null : day;
-    url.hash = tab === 'matchdays' ? (nextDay ? `d${nextDay}` : 'matchdays') : tab;
+    if (tab === 'matchdays') url.hash = nextDay ? `d${nextDay}` : 'matchdays';
+    else if (tab === 'basketball') url.hash = nextDay ? `b${nextDay}` : 'basketball';
+    else url.hash = tab;
     const nextUrl = `${url.pathname}${url.search}${url.hash}`;
     const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
     if (nextUrl !== currentUrl) window.history.pushState(null, '', nextUrl);
     setRoute((prev) => ({
       tab,
-      date: tab === 'matchdays' ? nextDay : prev.date,
+      date: tab === 'matchdays' || tab === 'basketball' ? nextDay : prev.date,
       slip: null,
     }));
   }, []);
 
   const selectDay = useCallback((iso: string) => go('matchdays', iso), [go]);
+  const selectHockeyDay = useCallback((iso: string) => go('basketball', iso), [go]);
   const matchday = useMatchday(route.date, route.tab === 'matchdays', selectDay);
+  const basketball = useBasketball(route.date, route.tab === 'basketball', selectHockeyDay);
 
   useEffect(() => {
     const apply = () => {
@@ -62,6 +68,7 @@ export function App({ page }: { page: string }) {
   useEffect(() => {
     const titles = {
       matchdays: 'Matchdays — Football Desk',
+      basketball: 'Basketball & Ice Hockey — Football Desk',
       lessons: 'Lessons — Football Desk',
       method: '6-Seat Method — Football Desk',
       missing: 'Page not on the ledger — Football Desk',
@@ -70,7 +77,7 @@ export function App({ page }: { page: string }) {
   }, [route.tab]);
 
   useEffect(() => {
-    if (route.slip && route.tab === 'matchdays') {
+    if (route.slip && (route.tab === 'matchdays' || route.tab === 'basketball')) {
       document.getElementById(route.slip)?.scrollIntoView({ block: 'start' });
       return;
     }
@@ -90,7 +97,7 @@ export function App({ page }: { page: string }) {
             onClick={(event) => {
               if (!instant) return;
               event.preventDefault();
-              go('matchdays', route.date);
+              go('matchdays', route.tab === 'matchdays' ? route.date : null);
             }}
           >
             Football Desk
@@ -104,7 +111,7 @@ export function App({ page }: { page: string }) {
                 key={item.id}
                 type="button"
                 aria-current={route.tab === item.id ? 'page' : undefined}
-                onClick={() => go(item.id, item.id === 'matchdays' ? route.date : undefined)}
+                onClick={() => go(item.id, item.id === 'matchdays' || item.id === 'basketball' ? route.date : undefined)}
               >
                 {item.label}
               </button>
@@ -116,12 +123,14 @@ export function App({ page }: { page: string }) {
           )}
         </nav>
         {route.tab === 'matchdays' ? <MatchdayIntro days={matchday.days} selected={matchday.selected} onSelectDay={selectDay} /> : null}
+        {route.tab === 'basketball' ? <BasketballIntro selected={basketball.selected} onSelectDay={selectHockeyDay} /> : null}
         {route.tab === 'lessons' ? <LessonsIntro /> : null}
         {route.tab === 'method' ? <MethodIntro /> : null}
         {route.tab === 'missing' ? <NotFoundIntro /> : null}
       </header>
       <main id="content" tabIndex={-1} className="sheet">
         {route.tab === 'matchdays' ? <MatchdayBody selected={matchday.selected} slips={matchday.slips} /> : null}
+        {route.tab === 'basketball' ? <BasketballBody selected={basketball.selected} /> : null}
         {route.tab === 'lessons' ? <LessonsPage /> : null}
         {route.tab === 'method' ? <MethodPage /> : null}
         {route.tab === 'missing' ? <NotFoundPage /> : null}
@@ -129,6 +138,7 @@ export function App({ page }: { page: string }) {
       <footer>
         <span>Statistical tracking of published slips. Not betting advice. Nothing on this site places a stake.</span>
         <span>The counted strike rate is won divided by won plus lost. Voids and unverified legs are left out.</span>
+        <span>Basketball and Ice Hockey accas are listed separately and stay out of the Football Desk counted strike rate.</span>
       </footer>
     </div>
   );

@@ -4,6 +4,7 @@ import { Legs } from '../components/Legs';
 import { compareSlips, deskStrip, formatOdds, formatPct, headingDate, pillDate, slipBits } from '../lib/format';
 import { ledger } from '../lib/ledger';
 import type { Day, Slip, SlipStatus } from '../lib/types';
+import { MatchdayHockey } from './Basketball';
 
 function statusView(status: SlipStatus): { className: string; label: string } {
   if (status === 'Landed') return { className: 'landed', label: 'Landed' };
@@ -18,6 +19,7 @@ function typeName(slip: Slip): string {
   if (slip.type === 'safest4') return 'Safest 4';
   if (slip.type === 'medium') return 'Medium';
   if (slip.type === 'mega') return 'Mega';
+  if (slip.type === 'joint_mid_mega') return 'Joint Medium/Mega';
   return 'Slate';
 }
 
@@ -219,6 +221,8 @@ export function MatchdayBody({ selected, slips }: { selected: Day | null; slips:
           <Legs legs={slip.legs} />
         </section>
       ))}
+
+      {selected.desk === 'D' ? <MatchdayHockey date={selected.date} /> : null}
 
       {selected.notes.length > 0 ? (
         <section className="block" aria-labelledby="notes-title">

@@ -118,9 +118,10 @@ const SLIP_RANK: Record<SlipType, number> = {
   safest4: 1,
   medium: 2,
   mega: 3,
-  ht_x_7: 4,
-  first7: 5,
-  'correct-score': 6,
+  joint_mid_mega: 4,
+  ht_x_7: 5,
+  first7: 6,
+  'correct-score': 7,
 };
 
 export function compareSlips(a: Slip, b: Slip): number {

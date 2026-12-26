@@ -10,11 +10,17 @@
  * A later audit is the same file with `audit` filled in. Null slips
  * (Safest 4 after 12 Dec, a Mega that was not built) are not shown.
  * superseded_slips stay on the day and out of the strike rate.
+ * A joint Medium/Mega slip (`joint_mid_mega`) is published when Medium
+ * and Mega were combined onto one ticket, and it counts in the strike rate.
+ *
+ * Basketball & Ice Hockey day files live in data/basketball-hockey/ and
+ * are copied into the ledger beside the football days. They stay out of
+ * the Football Desk counted strike rate.
  *
  * Strike rate is won / (won + lost). Voids and unverified legs stay out.
- * Slate, Medium, Mega and First 7 (including First 7 Under 2.5) count.
- * Safest 4, the optional 7-game HT Draw (ht_x_7), correct-score slips, and
- * superseded or replaced slips do not.
+ * Slate, Medium, Mega, a joint Medium/Mega slip, and First 7 (including
+ * First 7 Under 2.5) count. Safest 4, the optional 7-game HT Draw (ht_x_7),
+ * correct-score slips, and superseded or replaced slips do not.
  * Safest 4 was retired after Day 1 (12 Dec 2026). Later Football Desk days
  * publish Slate, Medium and Mega, and may also carry an optional ht_x_7
  * Half-Time Draw acca. A day file may omit safest4 and ht_x_7.
@@ -33,9 +39,11 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const snapshotPath = join(root, 'data/source/football-desk-data.json');
 const daysDir = join(root, 'data/days');
+const hockeyDir = join(root, 'data/basketball-hockey');
 const outPath = join(root, 'src/data/ledger.json');
 
-const COUNTED = new Set(['slate', 'mid', 'mega', 'first7', 'first7_combined', 'first7_u25']);
+const COUNTED = new Set(['slate', 'mid', 'mega', 'joint_mid_mega', 'first7', 'first7_combined', 'first7_u25']);
+const HOCKEY_ACCAS = ['basketball_acca', 'ice_hockey_acca', 'combined_best_of_both'];
 const CHECK_LABELS = {
   arsenal: 'Arsenal fixtures',
   away_win_or_x2: 'Away win or X2',
@@ -132,7 +140,7 @@ function isObject(value) {
 
 function fixtureIndex(data) {
   const map = new Map();
-  const keys = ['slate', 'mid', 'mega', 'ht_x_7', 'first7', 'first7_combined', 'first7_u25', 'slate_superseded', 'correct_score_5', 'correct_score_5_v1'];
+  const keys = ['slate', 'mid', 'mega', 'joint_mid_mega', 'ht_x_7', 'first7', 'first7_combined', 'first7_u25', 'slate_superseded', 'correct_score_5', 'correct_score_5_v1'];
   if (data.slips && isObject(data.slips.ht_x_7) && Array.isArray(data.slips.ht_x_7.legs)) {
     for (const leg of data.slips.ht_x_7.legs) {
       const fixture = String(leg.fx || leg.fixture || '').trim();
@@ -240,6 +248,7 @@ function slipType(key) {
   if (base === 'slate') return 'slate';
   if (base === 'mid') return 'medium';
   if (base === 'mega') return 'mega';
+  if (base === 'joint_mid_mega') return 'joint_mid_mega';
   if (base === 'ht_x_7') return 'ht_x_7';
   if (base === 'safest4') return 'safest4';
   if (base.startsWith('first7')) return 'first7';
@@ -252,6 +261,7 @@ function slipLabel(key) {
   if (base === 'slate') return 'Slate';
   if (base === 'mid') return 'Medium';
   if (base === 'mega') return 'Mega';
+  if (base === 'joint_mid_mega') return 'Joint Medium/Mega';
   if (base === 'ht_x_7') return 'HT X · 7-Game Draw';
   if (base === 'safest4') return 'Safest 4';
   if (base === 'first7_u25') return 'First 7 Under 2.5';
@@ -303,6 +313,7 @@ function deskNotes(data) {
   if (Array.isArray(data.notes)) {
     for (const item of data.notes) push(item);
   }
+  push(data.day_note);
   push(data.prior_audit);
   push(data.not_built);
   if (data.mega && data.mega.built === false) {
@@ -322,19 +333,26 @@ function deskNotes(data) {
 
 function rejectionsFrom(data) {
   if (!Array.isArray(data.rejected_at_step10)) return [];
-  return data.rejected_at_step10.map((item) => ({
-    fixture: String(item.fixture),
-    competition: item.competition ? String(item.competition) : null,
-    kickoff: item.kickoff_uk ? String(item.kickoff_uk) : null,
-    seatScore: typeof item.seat5_score === 'number' ? item.seat5_score : null,
-    reason: String(item.reason),
-  }));
+  return data.rejected_at_step10.map((item) => {
+    const fixture = item.fixture || item.fx;
+    const competition = item.competition || item.comp;
+    const kickoff = item.kickoff_uk || item.ko || item.kickoff;
+    const score = typeof item.seat5_score === 'number' ? item.seat5_score : typeof item.score === 'number' ? item.score : null;
+    const reason = item.reason || item.why;
+    return {
+      fixture: String(fixture),
+      competition: competition ? String(competition) : null,
+      kickoff: kickoff ? String(kickoff) : null,
+      seatScore: score,
+      reason: String(reason),
+    };
+  });
 }
 
 function auditedAt(data) {
   if (data.audit && typeof data.audit.audited_at_uk === 'string') return data.audit.audited_at_uk;
   if (data.audit && typeof data.audit.audited_at === 'string') return data.audit.audited_at;
-  for (const key of ['slate', 'mid', 'mega', 'ht_x_7', 'first7']) {
+  for (const key of ['slate', 'mid', 'mega', 'joint_mid_mega', 'ht_x_7', 'first7']) {
     const summary = data[key] && data[key].summary;
     if (summary && typeof summary.audited === 'string') return summary.audited;
   }
@@ -492,6 +510,7 @@ function verifySlipSummary(date, slips, key, summary) {
   if (!isObject(summary)) return;
   const match = slips.find((item) => {
     if (key === 'ht_x_7') return item.type === 'ht_x_7';
+    if (key === 'joint_mid_mega') return item.type === 'joint_mid_mega';
     if (!item.countsInTotal && key !== 'safest4') return false;
     if (key === 'mid') return item.type === 'medium';
     if (key === 'safest4') return item.type === 'safest4';
@@ -545,7 +564,7 @@ function slipsFromDesk(date, data) {
   // safest4 and ht_x_7 are optional. Day 1 keeps Safest 4; later days are
   // slate, mid and mega, plus ht_x_7 when that Half-Time Draw acca is built.
   // A null slip is retired or not built and is left off the board.
-  for (const key of ['slate', 'safest4', 'mid', 'mega', 'ht_x_7']) {
+  for (const key of ['slate', 'safest4', 'mid', 'mega', 'joint_mid_mega', 'ht_x_7']) {
     const slip = deskSlip(data, key);
     if (!slip || slip.built === false) continue;
     const scoreKind = key === 'ht_x_7' ? 'ht' : 'ft';
@@ -715,6 +734,64 @@ function loadDays() {
   return { baseline, desk: [...desk.values()] };
 }
 
+function hockeyLeg(record) {
+  if (!record || typeof record !== 'object') return null;
+  const fixture = String(record.fixture || record.fx || '').trim();
+  if (!fixture) return null;
+  return {
+    sport: record.sport ? String(record.sport) : null,
+    competition: record.competition || record.comp ? String(record.competition || record.comp) : null,
+    fixture,
+    startUk: record.start_uk || record.ko || record.kickoff_uk ? String(record.start_uk || record.ko || record.kickoff_uk) : null,
+    market: record.market || record.mk ? String(record.market || record.mk) : null,
+    selection: record.selection ? String(record.selection) : null,
+    odds: num(record.odds),
+    tier: record.tier ? String(record.tier) : null,
+    confidence: record.confidence ? String(record.confidence) : null,
+  };
+}
+
+function loadBasketballHockey() {
+  if (!existsSync(hockeyDir)) return [];
+  const days = [];
+  for (const name of readdirSync(hockeyDir).filter((file) => /^\d{4}-\d{2}-\d{2}\.json$/.test(file)).sort()) {
+    const data = readJson(join(hockeyDir, name));
+    const date = dateFrom(name, data);
+    const bag = isObject(data.accas) ? data.accas : {};
+    const accas = [];
+    for (const key of HOCKEY_ACCAS) {
+      const acca = bag[key];
+      if (!isObject(acca)) continue;
+      const legs = Array.isArray(acca.legs) ? acca.legs.map(hockeyLeg).filter(Boolean) : [];
+      if (legs.length === 0) throw new Error(`${name} ${key} has no legs`);
+      const code = typeof acca.code === 'string' && acca.code.trim() ? acca.code.trim() : null;
+      if (!code) throw new Error(`${name} ${key} is missing a booking code`);
+      accas.push({
+        id: `${date}:${key}:${code}`,
+        key,
+        name: typeof acca.name === 'string' && acca.name.trim() ? acca.name.trim() : key,
+        code,
+        totalOdds: num(acca.total_odds, acca.odds),
+        legs,
+        excluded: Array.isArray(acca.tier2_singles_excluded)
+          ? acca.tier2_singles_excluded.filter((item) => typeof item === 'string' && item.trim()).map((item) => item.trim())
+          : [],
+      });
+    }
+    if (accas.length === 0) throw new Error(`${name} has no Basketball or Ice Hockey accas`);
+    days.push({
+      date,
+      dayLabel: typeof data.day_label === 'string' && data.day_label.trim() ? data.day_label.trim() : date,
+      generatedAt: typeof data.generated_at_uk === 'string' ? data.generated_at_uk : null,
+      sourceBot: typeof data.source_bot === 'string' ? data.source_bot : 'Basketball & Ice Hockey Tips',
+      bookingSite: typeof data.booking_site === 'string' ? data.booking_site : null,
+      notes: typeof data.notes === 'string' && data.notes.trim() ? data.notes.trim() : null,
+      accas,
+    });
+  }
+  return days;
+}
+
 function assertLedger(ledger) {
   const base = ledger.desks.B;
   if (base.won !== 246 || base.lost !== 115 || base.settled !== 361 || base.void !== 1 || base.strikeRate !== 68.1) {
@@ -754,6 +831,7 @@ function assertLedger(ledger) {
 
 function build() {
   const { baseline, desk } = loadDays();
+  const basketballHockey = loadBasketballHockey();
   const groups = [...baseline, ...desk].sort((a, b) => a.date.localeCompare(b.date) || a.day.desk.localeCompare(b.day.desk));
   const slips = groups.flatMap((group) => group.slips);
   const days = groups.map((group) => group.day);
@@ -768,6 +846,7 @@ function build() {
     days,
     slips,
     lessons,
+    basketballHockey,
   };
   assertLedger(ledger);
   mkdirSync(dirname(outPath), { recursive: true });
@@ -786,6 +865,7 @@ function build() {
       `Football Desk ${ledger.desks.D.won}W ${ledger.desks.D.lost}L ${ledger.desks.D.void}V ${ledger.desks.D.strikeRate}% (${ledger.desks.D.days} ${ledger.desks.D.days === 1 ? 'day' : 'days'})\n` +
       `Football Tips ${ledger.desks.B.won}W ${ledger.desks.B.lost}L ${ledger.desks.B.void}V ${ledger.desks.B.strikeRate}% (${ledger.desks.B.settled} settled)\n` +
       `${slips.length} slips, ${lessons.length} lessons, ${missing.legs} legs\n` +
+      `Basketball & Ice Hockey ${basketballHockey.length} ${basketballHockey.length === 1 ? 'day' : 'days'}\n` +
       `Legs missing competition ${missing.competition}, source ${missing.source}, odds ${missing.odds}`,
   );
 }

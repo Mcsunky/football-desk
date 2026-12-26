@@ -195,12 +195,19 @@ button {
   gap: 22px;
   border-bottom: 1px solid var(--line);
   min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .tabs button,
 .tabs a {
   display: inline-flex;
   align-items: center;
+  flex: none;
   margin-bottom: -1px;
   padding: 8px 0 10px;
   border-bottom: 2px solid transparent;
@@ -208,6 +215,7 @@ button {
   font: 600 15px var(--font-body);
   text-decoration: none;
   background: none;
+  white-space: nowrap;
 }
 
 .tabs button:hover,
@@ -324,7 +332,11 @@ button {
 .code-card.type-safest4 { --c: var(--safest); }
 .code-card.type-medium { --c: var(--medium); }
 .code-card.type-mega { --c: var(--mega); }
+.code-card.type-joint_mid_mega { --c: var(--medium); }
 .code-card.type-ht_x_7 { --c: var(--htx); }
+.code-card.type-basketball_acca { --c: var(--main); }
+.code-card.type-ice_hockey_acca { --c: var(--htx); }
+.code-card.type-combined_best_of_both { --c: var(--gold); }
 .code-card.type-first7 { --c: var(--first7); }
 .code-card.type-correct-score { --c: var(--muted); }
 .code-card.is-retired { --c: var(--muted); }

@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-26",
+  "day_label": "Saturday, 26 December 2026 (Boxing Day)",
+  "generated_at_uk": "2026-12-26T03:20:00Z",
+  "source_bot": "Basketball & Ice Hockey Tips",
+  "booking_site": "football.com/ng (logged out, no stakes)",
+  "notes": "Early-morning GMT run: re-check official NBA injury reports (especially Markkanen/Nurkic for IND@UTAH and Naji Marshall for PHX@DAL) and confirmed NHL starting goaltenders (Kochetkov, Wallstedt) before tip-off/puck-drop.",
+  "accas": {
+    "basketball_acca": {
+      "name": "Basketball Acca",
+      "code": "LD5UJ8",
+      "total_odds": 3.43,
+      "legs": [
+        {
+          "sport": "Basketball",
+          "competition": "NBA",
+          "fixture": "LA Clippers vs Memphis Grizzlies",
+          "start_uk": "03:30 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT)",
+          "selection": "Memphis Grizzlies ML",
+          "odds": 1.30,
+          "tier": "Tier 1",
+          "confidence": "8.5/10"
+        },
+        {
+          "sport": "Basketball",
+          "competition": "NBA",
+          "fixture": "Dallas Mavericks vs Phoenix Suns",
+          "start_uk": "01:00 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT)",
+          "selection": "Dallas Mavericks ML",
+          "odds": 1.58,
+          "tier": "Tier 2",
+          "confidence": "7.2/10"
+        },
+        {
+          "sport": "Basketball",
+          "competition": "NBA",
+          "fixture": "Utah Jazz vs Indiana Pacers",
+          "start_uk": "22:00 GMT (Sat 26 Dec)",
+          "market": "Winner (incl. OT)",
+          "selection": "Indiana Pacers ML",
+          "odds": 1.67,
+          "tier": "Tier 2",
+          "confidence": "7.0/10"
+        }
+      ]
+    },
+    "ice_hockey_acca": {
+      "name": "Ice Hockey Acca (Tier 1 Core)",
+      "code": "YV0KKJ",
+      "total_odds": 2.47,
+      "legs": [
+        {
+          "sport": "Ice Hockey",
+          "competition": "NHL",
+          "fixture": "Carolina Hurricanes vs Pittsburgh Penguins",
+          "start_uk": "00:00 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Carolina Hurricanes ML",
+          "odds": 1.30,
+          "tier": "Tier 1",
+          "confidence": "8.8/10"
+        },
+        {
+          "sport": "Ice Hockey",
+          "competition": "SHL",
+          "fixture": "Färjestad BK vs IF Björklöven",
+          "start_uk": "17:00 GMT (Sat 26 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Färjestad BK ML",
+          "odds": 1.24,
+          "tier": "Tier 1",
+          "confidence": "8.2/10"
+        },
+        {
+          "sport": "Ice Hockey",
+          "competition": "NHL",
+          "fixture": "Minnesota Wild vs Winnipeg Jets",
+          "start_uk": "00:00 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Minnesota Wild ML",
+          "odds": 1.53,
+          "tier": "Tier 1",
+          "confidence": "8.0/10"
+        }
+      ],
+      "tier2_singles_excluded": [
+        "Skellefteå AIK ML (SHL)",
+        "New Jersey Devils ML (NHL)"
+      ]
+    },
+    "combined_best_of_both": {
+      "name": "Combined Best-of-Both Acca (All Tier 1)",
+      "code": "MKYV3D",
+      "total_odds": 3.21,
+      "legs": [
+        {
+          "sport": "Ice Hockey",
+          "competition": "NHL",
+          "fixture": "Carolina Hurricanes vs Pittsburgh Penguins",
+          "start_uk": "00:00 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Carolina Hurricanes ML",
+          "odds": 1.30,
+          "tier": "Tier 1",
+          "confidence": "8.8/10"
+        },
+        {
+          "sport": "Ice Hockey",
+          "competition": "NHL",
+          "fixture": "Minnesota Wild vs Winnipeg Jets",
+          "start_uk": "00:00 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Minnesota Wild ML",
+          "odds": 1.53,
+          "tier": "Tier 1",
+          "confidence": "8.0/10"
+        },
+        {
+          "sport": "Ice Hockey",
+          "competition": "SHL",
+          "fixture": "Färjestad BK vs IF Björklöven",
+          "start_uk": "17:00 GMT (Sat 26 Dec)",
+          "market": "Winner (incl. OT & penalties)",
+          "selection": "Färjestad BK ML",
+          "odds": 1.24,
+          "tier": "Tier 1",
+          "confidence": "8.2/10"
+        },
+        {
+          "sport": "Basketball",
+          "competition": "NBA",
+          "fixture": "LA Clippers vs Memphis Grizzlies",
+          "start_uk": "03:30 GMT (Sun 27 Dec)",
+          "market": "Winner (incl. OT)",
+          "selection": "Memphis Grizzlies ML",
+          "odds": 1.30,
+          "tier": "Tier 1",
+          "confidence": "8.5/10"
+        }
+      ]
+    }
+  }
+}

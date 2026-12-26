@@ -4,15 +4,15 @@
       "id": "D",
       "name": "Football Desk",
       "role": "Six-seat",
-      "won": 66,
-      "lost": 17,
-      "void": 1,
-      "settled": 83,
-      "strikeRate": 79.5,
-      "days": 5,
+      "won": 89,
+      "lost": 22,
+      "void": 2,
+      "settled": 111,
+      "strikeRate": 80.2,
+      "days": 10,
       "from": "2026-12-12",
-      "to": "2026-12-16",
-      "slips": 12
+      "to": "2026-12-26",
+      "slips": 23
     },
     "B": {
       "id": "B",
@@ -523,6 +523,343 @@
           "kickoff": "10:00 GMT",
           "seatScore": 65.55,
           "reason": "Over 1.5 1.35 = 74% implied vs 75% estimate (no value). Machida have conceded 13 in 18 (club preview) and 0.3 a game with 7 clean sheets in their last 10 (Sportsgambler); Kashima 1.7 scored a game. Low-scoring side, so no short O1.5. Dropped, market not swapped. Also 10:00 GMT, 3.5 hours before the rest of the slip."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "desk": "D",
+      "won": 12,
+      "lost": 4,
+      "void": 0,
+      "settled": 16,
+      "strikeRate": 75,
+      "auditedAt": "2026-12-20 ~00:45 GMT",
+      "notes": [
+        "First day with Section 18 (Edge Metrics hard gate >= +0.03) and Section 19 (7-Game HT Draw / HT X Acca) active.",
+        "Section 19d audit reminder for next-day settlement: keep ht_x_7 out of audit.slips, audit.overall_counted, and audit.running_desk_total; settle each HT X leg on verified Half-Time score.",
+        "Wed 16 Dec audited in 2026-12-16.json and History Page already updated.",
+        "Mega skipped despite weekend mandate (Section 13) under Section 18a(5) hard gate: only 21 Main Pool fixtures cleared Seat 5 scoring (>=66) + Section 18 edge (>=+0.03). After Slate (9 legs) and Medium (7 legs) with zero fixture overlap, only 5 Main Pool fixtures remained — short of the 12-15 legs required for a 200-500+ Mega without breaking zero-overlap or forcing rejected (<0.03 edge) legs. Safest 4 retired 13 Dec 2026.",
+        "Arsenal fixtures: 0",
+        "Away win or X2: 0",
+        "Over 3.5 or higher: 0",
+        "Under 2.5 legs: 1",
+        "All kickoffs from 12:00 GMT"
+      ],
+      "rejections": [
+        {
+          "fixture": "Utrecht v Heerenveen",
+          "competition": "Dutch Eredivisie",
+          "kickoff": "20:00 GMT",
+          "seatScore": null,
+          "reason": "Seat 2 H2H caution: Over 2.5 landed in only 2 of the last 5 H2H meetings (3-2, 1-1, 2-2, 2-0, 1-1), while live Over 1.5 and GG on football.com/ng did not clear the Section 18 +0.03 edge floor."
+        },
+        {
+          "fixture": "Bournemouth v Coventry City",
+          "competition": "Premier League",
+          "kickoff": "15:00 GMT",
+          "seatScore": null,
+          "reason": "Step 10 gut check & Seat 2 H2H caution: Bournemouth played a 4-2 EFL Cup QF away at Liverpool on Wednesday (turnaround/rotation risk), Coventry lost 6-0 to Aston Villa and miss injured strikers Awoniyi & Haji Wright plus Eccles, and all 5 H2H meetings are stale (2013-2022)."
+        },
+        {
+          "fixture": "Sevilla v Racing de Santander",
+          "competition": "Spanish La Liga",
+          "kickoff": "13:00 GMT",
+          "seatScore": null,
+          "reason": "Seat 2 H2H caution: entire H2H sample is stale (2011-2013, BTTS 2/5); also keeps La Liga cleanly under the domestic cap (2 fixtures across the day)."
+        },
+        {
+          "fixture": "Karlsruher SC v Dynamo Dresden",
+          "competition": "German 2. Bundesliga",
+          "kickoff": "12:00 GMT",
+          "seatScore": null,
+          "reason": "Held back from Medium to keep total odds cleanly inside the 20-50 target (32.75 vs 51.09); lowest edge on the Medium shortlist and carried Seat 5 o15_one_side_weak_scoring flag."
+        },
+        {
+          "fixture": "Osasuna v Villarreal",
+          "competition": "Spanish La Liga",
+          "kickoff": "17:30 GMT",
+          "seatScore": null,
+          "reason": "Borderline edge (+0.031, right on the 0.03 floor); not needed once cleaner higher-edge legs filled the Slate at 8.34."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "desk": "D",
+      "won": 10,
+      "lost": 1,
+      "void": 1,
+      "settled": 11,
+      "strikeRate": 90.9,
+      "auditedAt": "2026-12-21 ~00:30 GMT",
+      "notes": [
+        "Sat 19 Dec audited in 2026-12-19.json and History Page already updated (running total 78W-21L-1V, 78.8%)."
+      ],
+      "rejections": [
+        {
+          "fixture": "Deportivo de A Coruña v Real Madrid",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 88.2,
+          "reason": "Corrected 02:53 GMT: the head-to-head BTTS count is 3 of 5 (0-1 no, 1-7 yes, 0-3 no, 2-6 yes, 2-3 yes), not 2 of 5. GG still rejected. Real Madrid kept a clean sheet in 5 of their last 10 and both teams scored in only 5 of those 10. Deportivo failed to score in 2 of their last 10. The latest meeting, August 2026, finished 0-1, and 4 of the 5 meetings are from 2016-2018. Live GG is @1.82, edge +0.105, and BettingClosed 1-3 aligns, but the clean-sheet risk keeps it off. Over 1.5 @1.10 edge -0.018 and Over 2.5 @1.35 edge -0.087 still fail the gate. GG is also barred from the fallback Slate."
+        },
+        {
+          "fixture": "Stellenbosch v Mamelodi Sundowns",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 79,
+          "reason": "Gut check: Sundowns' last 10 average 3.8 goals and went Over 2.5 in 70%, and the blended rate is 2.85. The Under rests on H2H (U2.5 4/5) and the low league base rate, while the teams' own Under rate is 55%. Edge only +0.036. Left off the Over 1.5-weighted Slate."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "desk": "D",
+      "won": 1,
+      "lost": 0,
+      "void": 0,
+      "settled": 1,
+      "strikeRate": 100,
+      "auditedAt": "Tue 22 Dec 2026 00:30 GMT",
+      "notes": [
+        "Sun 20 Dec audited and posted around 00:30 GMT on 21 Dec in 2026-12-20.json. History Page already updated. Running desk total 88W-22L-2V, 80.0% across 110 counted legs.",
+        "Under 2.5 legs: 0"
+      ],
+      "rejections": [
+        {
+          "fixture": "Rio Ave v Benfica",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 90,
+          "reason": "Over 2.5 edge -0.093 and Over 1.5 edge -0.121. GG edge +0.059, but Rio Ave scored in only 5 of 10, and GG is not a fallback Slate market."
+        },
+        {
+          "fixture": "Al Riyadh v Al Hilal",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 88.65,
+          "reason": "Over 1.5 edge -0.099 and 0-0 risk: Al Riyadh scored in 4 of 10. GG edge +0.109 but BTTS blended 0.35 and BettingClosed 0-2. Under 2.5 edge +0.134 but team Under rate only 55%."
+        },
+        {
+          "fixture": "Trabzonspor v Kocaelispor",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 79.7,
+          "reason": "Section 20 conflict, desk Over 1.5 vs BettingClosed 1-0. Over 1.5 edge +0.023 fails the gate. Under 3.5 not backed: both sides score regularly and H2H Over 2.5 in 3 of 4."
+        },
+        {
+          "fixture": "Chelsea v Aston Villa",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 77.25,
+          "reason": "Over 1.5 edge +0.024 and Over 2.5 edge +0.008, both below +0.03."
+        },
+        {
+          "fixture": "Athletic Club v Real Betis",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 64.45,
+          "reason": "Over 1.5 edge +0.007 fails. Under 2.5 edge +0.112 but H2H averaged 3.2 goals, Over 2.5 in 4 of 5, and BettingClosed 2-1."
+        },
+        {
+          "fixture": "Al Ittihad v Al Shabab",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 61.1,
+          "reason": "No market reaches edge +0.03."
+        },
+        {
+          "fixture": "Mumbai City v Inter Kashi",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Incomplete: no home/away or H2H score."
+        },
+        {
+          "fixture": "Ranchers Bees v Kun Khalifat",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Incomplete: no H2H score and no Section 18 base rate."
+        },
+        {
+          "fixture": "Celta Fortuna v Eldense",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Incomplete: no H2H score."
+        },
+        {
+          "fixture": "Bristol City Women v Nottingham Forest Women",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Insufficient data."
+        },
+        {
+          "fixture": "VfL Wolfsburg Women v 1. FC Union Berlin Women",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Insufficient data."
+        },
+        {
+          "fixture": "HamKam v Kongsvinger",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Insufficient data."
+        },
+        {
+          "fixture": "Macarthur FC v Central Coast Mariners",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Already kicked off at 08:00 GMT."
+        },
+        {
+          "fixture": "Bengaluru United v Chanmari",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": null,
+          "reason": "Already kicked off at 10:00 GMT."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "desk": "D",
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "settled": 0,
+      "strikeRate": null,
+      "auditedAt": null,
+      "notes": [
+        "Christmas Day: 0 verified in-scope fixtures across BBC Sport, Sky Sports, and ESPN (confirmed by Seats 1-4; Seat 5 had 0 fixtures to screen before room wrap-up). No slips built; count not padded.",
+        "No unaudited completed day records. Mon 21 Dec (2026-12-21.json) is already audited (1W-0L, Slate PZ8E7M landed). Tue 22 Dec, Wed 23 Dec, and Thu 24 Dec did not finish past Seats 3-4, so no completed day JSON or slips exist for those dates. Running desk total unchanged at 89W-22L-2V (80.2% across 111 counted legs); running Section 18 edge metrics unchanged (+0.140 avg edge over price, +0.105 Brier skill across 28 settled counted legs)."
+      ],
+      "rejections": []
+    },
+    {
+      "date": "2026-12-26",
+      "desk": "D",
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "settled": 0,
+      "strikeRate": null,
+      "auditedAt": null,
+      "notes": [
+        "Nothing new to audit: Fri 25 Dec (2026-12-25.json) was a 0-fixture no_slips day, and Mon 21 Dec (2026-12-21.json) is already audited. Running desk total unchanged at 89W-22L-2V (80.2% across 111 counted legs); History & Performance Page up to date.",
+        "Under 2.5 legs: 1"
+      ],
+      "rejections": [
+        {
+          "fixture": "Huddersfield Town v Blackpool",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 89.6,
+          "reason": "Section 20 conflict (BC 1-0 vs desk O1.5), blowout blocks Unders, O1.5 fails Section 18 edge gate."
+        },
+        {
+          "fixture": "Partick Thistle v Queen's Park",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 87.2,
+          "reason": "Blowout blocks Unders, weak H2H BTTS (2/5), O1.5 fails Section 18 edge gate."
+        },
+        {
+          "fixture": "Celtic v Motherwell",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 84.3,
+          "reason": "Blowout blocks Unders (BC 4-1), O1.5/O2.5/GG all fail Section 18 edge gate."
+        },
+        {
+          "fixture": "Gateshead v Carlisle United",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 84.15,
+          "reason": "H2H contradicts O1.5 (2m avg 1.5g, 0/2 BTTS) and O2.5 edge thin (+0.034) against low H2H."
+        },
+        {
+          "fixture": "Boreham Wood v Wealdstone",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 81.7,
+          "reason": "Blowout blocks Unders, weak H2H BTTS (2/5), O1.5/O2.5 fail Section 18 edge gate."
+        },
+        {
+          "fixture": "Standard Liège v Union Saint-Gilloise",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 81.45,
+          "reason": "Section 20 conflict (BC 0-1) and Standard missing key forwards Ayensa & Zeqiri."
+        },
+        {
+          "fixture": "East Kilbride v Queen of the South",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 81.4,
+          "reason": "Blowout blocks Unders; O1.5/O2.5/GG fail Section 18 edge gate."
+        },
+        {
+          "fixture": "Oxford United v Plymouth Argyle",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 77.55,
+          "reason": "Blowout blocks Unders (BC 3-1); O1.5 fails Section 18 edge gate."
+        },
+        {
+          "fixture": "Glentoran v Linfield",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 74.8,
+          "reason": "Gut-check veto: Boxing Day Big Two Belfast derby with 0-0/FTS risk flag."
+        },
+        {
+          "fixture": "Western Sydney Wanderers v Newcastle Jets",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 73.7,
+          "reason": "Blowout blocks Unders (BC 3-2); O1.5/O2.5/GG fail Section 18 edge gate."
+        },
+        {
+          "fixture": "Llandudno v Colwyn Bay",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 73.2,
+          "reason": "No market clears Section 18 edge >= +0.03; 0-0 risk."
+        },
+        {
+          "fixture": "Holywell Town v Flint Town United",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 71.7,
+          "reason": "Only U2.5 clears edge (+0.053), weaker than sole U2.5 pick Dunfermline v Raith (+0.092)."
+        },
+        {
+          "fixture": "Chesterfield v Northampton Town",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 70.5,
+          "reason": "Blowout blocks Unders; no compliant market clears Section 18 edge gate."
+        },
+        {
+          "fixture": "West Ham United v Norwich City",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 69.65,
+          "reason": "Gut-check veto: Norwich missing suspended McLean and top scorer Kvistgaarden, stale H2H."
+        },
+        {
+          "fixture": "Bolton Wanderers v Burnley",
+          "competition": null,
+          "kickoff": null,
+          "seatScore": 67.7,
+          "reason": "Gut-check veto: Lancashire derby, stale 2016 H2H, thin +0.044 edge."
         }
       ]
     }
@@ -7751,6 +8088,1173 @@
           "kickoff": "17:00 GMT"
         }
       ]
+    },
+    {
+      "id": "2026-12-19:slate:T1ADXG",
+      "date": "2026-12-19",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "T1ADXG",
+      "totalOdds": 8.34,
+      "target": "8.00-10.00 (fallback Slate)",
+      "note": null,
+      "won": 8,
+      "lost": 1,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 88.9,
+      "countsInTotal": true,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "Boston United v Yeovil Town",
+          "competition": "English National League",
+          "market": "Over 1.5",
+          "odds": 1.18,
+          "score": "1-3",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401889145",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Altrincham v Boreham Wood",
+          "competition": "English National League",
+          "market": "Over 2.5",
+          "odds": 1.37,
+          "score": "1-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401889142",
+          "kickoff": "17:30 GMT"
+        },
+        {
+          "fixture": "Sheffield Wednesday v Luton Town",
+          "competition": "English League One",
+          "market": "Over 1.5",
+          "odds": 1.19,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401880053",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Swansea City v Preston North End",
+          "competition": "English Championship",
+          "market": "Over 1.5",
+          "odds": 1.21,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401880080",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Sekhukhune United v Golden Arrows",
+          "competition": "South African Premiership",
+          "market": "Under 2.5",
+          "odds": 1.47,
+          "score": "0-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401901982",
+          "kickoff": "13:30 GMT"
+        },
+        {
+          "fixture": "Port Vale v Rotherham United",
+          "competition": "English League Two",
+          "market": "Over 1.5",
+          "odds": 1.28,
+          "score": "3-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401881209",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "St. Mirren v Falkirk",
+          "competition": "Scottish Premiership",
+          "market": "Over 1.5",
+          "odds": 1.23,
+          "score": "2-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401878303",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Asteras Tripolis v PAOK",
+          "competition": "Greek Super League",
+          "market": "Over 1.5",
+          "odds": 1.28,
+          "score": "1-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401896708",
+          "kickoff": "17:30 GMT"
+        },
+        {
+          "fixture": "Roma v Juventus",
+          "competition": "Italian Serie A",
+          "market": "Over 1.5",
+          "odds": 1.21,
+          "score": "0-3",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401874813",
+          "kickoff": "19:45 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19:medium:X1RWA4",
+      "date": "2026-12-19",
+      "desk": "D",
+      "type": "medium",
+      "label": "Medium",
+      "code": "X1RWA4",
+      "totalOdds": 32.75,
+      "target": "20-50 (Medium)",
+      "note": null,
+      "won": 4,
+      "lost": 3,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 57.1,
+      "countsInTotal": true,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "VfL Wolfsburg v Arminia Bielefeld",
+          "competition": "German 2. Bundesliga",
+          "market": "Over 2.5",
+          "odds": 1.71,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885020",
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Walsall v Shrewsbury Town",
+          "competition": "English League Two",
+          "market": "Over 2.5",
+          "odds": 1.67,
+          "score": "1-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401881206",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Gillingham v Cheltenham Town",
+          "competition": "English League Two",
+          "market": "GG",
+          "odds": 1.74,
+          "score": "1-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401881213",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Hibernian v St Johnstone",
+          "competition": "Scottish Premiership",
+          "market": "Over 2.5",
+          "odds": 1.67,
+          "score": "2-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401878306",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Forest Green Rovers v Scunthorpe United",
+          "competition": "English National League",
+          "market": "GG",
+          "odds": 1.46,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401889141",
+          "kickoff": "17:30 GMT"
+        },
+        {
+          "fixture": "Fortuna Sittard v Sparta Rotterdam",
+          "competition": "Dutch Eredivisie",
+          "market": "Over 2.5",
+          "odds": 1.7,
+          "score": "1-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401875508",
+          "kickoff": "17:45 GMT"
+        },
+        {
+          "fixture": "Barcelona v Real Sociedad",
+          "competition": "Spanish La Liga",
+          "market": "GG",
+          "odds": 1.59,
+          "score": "3-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401882762",
+          "kickoff": "20:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19:ht_x_7:XHNTW7",
+      "date": "2026-12-19",
+      "desk": "D",
+      "type": "ht_x_7",
+      "label": "HT X · 7-Game Draw",
+      "code": "XHNTW7",
+      "totalOdds": 264.06,
+      "target": "7 legs, all HT X",
+      "note": null,
+      "won": 4,
+      "lost": 3,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 57.1,
+      "countsInTotal": false,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "Millwall v Charlton Athletic",
+          "competition": "English Championship",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.35,
+          "score": "HT 1-1 (FT 1-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401880083",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "CD Sabadell v Las Palmas",
+          "competition": "Spanish LaLiga 2",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.15,
+          "score": "HT 0-0 (FT 2-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401883082",
+          "kickoff": "13:00 GMT"
+        },
+        {
+          "fixture": "Benevento v Pisa",
+          "competition": "Italian Serie B",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.2,
+          "score": "HT 2-1 (FT 4-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401899488",
+          "kickoff": "14:00 GMT"
+        },
+        {
+          "fixture": "Reading v Leicester City",
+          "competition": "English League One",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.45,
+          "score": "HT 1-1 (FT 2-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401880054",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Volos NFC v Levadiakos",
+          "competition": "Greek Super League",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.05,
+          "score": "HT 2-2 (FT 2-2)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401896706",
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Valencia v Espanyol",
+          "competition": "Spanish La Liga",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.15,
+          "score": "HT 0-2 (FT 0-2)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401882757",
+          "kickoff": "15:15 GMT"
+        },
+        {
+          "fixture": "Ceuta v Eibar",
+          "competition": "Spanish LaLiga 2",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.2,
+          "score": "HT 0-1 (FT 0-2)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401883083",
+          "kickoff": "15:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20:slate:QX3XKQ",
+      "date": "2026-12-20",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "QX3XKQ",
+      "totalOdds": 9.11,
+      "target": "8.00-10.00 (fallback Slate)",
+      "note": null,
+      "won": 7,
+      "lost": 1,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 87.5,
+      "countsInTotal": true,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "Fiorentina v Bologna",
+          "competition": "Italian Serie A",
+          "market": "Over 1.5",
+          "odds": 1.28,
+          "score": "1-3",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401874836",
+          "kickoff": "11:30 GMT"
+        },
+        {
+          "fixture": "FC Halifax Town v Solihull Moors",
+          "competition": "English National League",
+          "market": "Over 1.5",
+          "odds": 1.17,
+          "score": "2-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401889138",
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Aberdeen v Celtic",
+          "competition": "Scottish Premiership",
+          "market": "Over 2.5",
+          "odds": 1.45,
+          "score": "0-3",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401878308",
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Rangers v Heart of Midlothian",
+          "competition": "Scottish Premiership",
+          "market": "Over 2.5",
+          "odds": 1.54,
+          "score": "4-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401878304",
+          "kickoff": "14:30 GMT"
+        },
+        {
+          "fixture": "Beşiktaş v Rizespor",
+          "competition": "Turkish Süper Lig",
+          "market": "Over 1.5",
+          "odds": 1.12,
+          "score": "3-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401888215",
+          "kickoff": "16:00 GMT"
+        },
+        {
+          "fixture": "Genoa v Udinese",
+          "competition": "Italian Serie A",
+          "market": "Over 1.5",
+          "odds": 1.44,
+          "score": "0-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401875045",
+          "kickoff": "17:00 GMT"
+        },
+        {
+          "fixture": "Aris v AEK Athens",
+          "competition": "Greek Super League",
+          "market": "Over 1.5",
+          "odds": 1.28,
+          "score": "0-0",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401896707",
+          "kickoff": "17:30 GMT"
+        },
+        {
+          "fixture": "Estrela v Marítimo",
+          "competition": "Portuguese Primeira Liga",
+          "market": "Over 1.5",
+          "odds": 1.32,
+          "score": "1-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885365",
+          "kickoff": "18:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20:joint_mid_mega:M0BDD2",
+      "date": "2026-12-20",
+      "desk": "D",
+      "type": "joint_mid_mega",
+      "label": "Joint Medium/Mega",
+      "code": "M0BDD2",
+      "totalOdds": 6.85,
+      "target": "Joint Medium/Mega slip, built at Sunny's request (20 Dec 02:46 GMT)",
+      "note": "Medium had no legs of its own, so this is the 4 cleared fixtures left after the Slate. Includes Stellenbosch Under 2.5, which Step 10 had set aside on a gut check; kept because Sunny asked for the 4 cleared games.",
+      "won": 3,
+      "lost": 0,
+      "void": 1,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 100,
+      "countsInTotal": true,
+      "status": "Landed",
+      "legs": [
+        {
+          "fixture": "Manchester City Women v Everton Women",
+          "competition": "English Women's Super League",
+          "market": "GG",
+          "odds": 1.76,
+          "score": "5-1",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401902839",
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Stellenbosch v Mamelodi Sundowns",
+          "competition": "South African Premiership",
+          "market": "Under 2.5",
+          "odds": 1.6,
+          "score": "Postponed",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "void",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401901984",
+          "kickoff": "13:30 GMT"
+        },
+        {
+          "fixture": "Cambuur v Groningen",
+          "competition": "Dutch Eredivisie",
+          "market": "Over 2.5",
+          "odds": 1.44,
+          "score": "1-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401875504",
+          "kickoff": "13:30 GMT"
+        },
+        {
+          "fixture": "Westerlo v Gent",
+          "competition": "Belgian Pro League",
+          "market": "Over 2.5",
+          "odds": 1.69,
+          "score": "3-2",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401878907",
+          "kickoff": "18:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20:ht_x_7:PY2GJY",
+      "date": "2026-12-20",
+      "desk": "D",
+      "type": "ht_x_7",
+      "label": "HT X · 7-Game Draw",
+      "code": "PY2GJY",
+      "totalOdds": 139.44,
+      "target": "6 legs, all HT X (Sunny, 20 Dec: 6 cleared legs is okay to publish)",
+      "note": null,
+      "won": 1,
+      "lost": 5,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 16.7,
+      "countsInTotal": false,
+      "status": "Lost",
+      "legs": [
+        {
+          "fixture": "Darmstadt 98 v Greuther Fürth",
+          "competition": "German 2. Bundesliga",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.25,
+          "score": "HT 2-0 (FT 2-0)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885016",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Hannover 96 v Kaiserslautern",
+          "competition": "German 2. Bundesliga",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.45,
+          "score": "HT 2-1 (FT 3-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885017",
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "TS Galaxy v Milford FC",
+          "competition": "South African Premiership",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 1.88,
+          "score": "HT 0-1 (FT 0-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401901978",
+          "kickoff": "13:30 GMT"
+        },
+        {
+          "fixture": "Wealdstone v Barrow",
+          "competition": "English National League",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.25,
+          "score": "HT 1-0 (FT 1-1)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401889137",
+          "kickoff": "14:00 GMT"
+        },
+        {
+          "fixture": "Union Berlin v Hoffenheim",
+          "competition": "German Bundesliga",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.6,
+          "score": "HT 0-3 (FT 1-5)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "lost",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401884694",
+          "kickoff": "16:30 GMT"
+        },
+        {
+          "fixture": "Alavés v Elche",
+          "competition": "Spanish La Liga",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.3,
+          "score": "HT 0-0 (FT 2-0)",
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401882766",
+          "kickoff": "17:30 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21:slate:PZ8E7M",
+      "date": "2026-12-21",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "PZ8E7M",
+      "totalOdds": 1.28,
+      "target": "8.00-10.00",
+      "note": null,
+      "won": 1,
+      "lost": 0,
+      "void": 0,
+      "pending": 0,
+      "unverified": 0,
+      "strikeRate": 100,
+      "countsInTotal": true,
+      "status": "Landed",
+      "legs": [
+        {
+          "fixture": "Famalicão v Porto",
+          "competition": "Portuguese Primeira Liga",
+          "market": "Over 1.5",
+          "odds": 1.28,
+          "score": "3-4",
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "won",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401885362",
+          "kickoff": "20:45 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26:slate:SMWWTZ",
+      "date": "2026-12-26",
+      "desk": "D",
+      "type": "slate",
+      "label": "Slate",
+      "code": "SMWWTZ",
+      "totalOdds": 8.61,
+      "target": "8.00-10.00",
+      "note": null,
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "pending": 10,
+      "unverified": 0,
+      "strikeRate": null,
+      "countsInTotal": true,
+      "status": "Unsettled",
+      "legs": [
+        {
+          "fixture": "Kilmarnock v Rangers",
+          "competition": "Scottish Premiership",
+          "market": "Over 2.5",
+          "odds": 1.43,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "17:45 GMT"
+        },
+        {
+          "fixture": "Ipswich Town v Brentford",
+          "competition": "Premier League",
+          "market": "Over 1.5",
+          "odds": 1.17,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Dumbarton v Clyde",
+          "competition": "Scottish League Two",
+          "market": "Over 1.5",
+          "odds": 1.18,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Larne v Carrick Rangers",
+          "competition": "Northern Ireland Premiership",
+          "market": "Over 1.5",
+          "odds": 1.21,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Barry Town United v Penybont",
+          "competition": "Cymru Premier",
+          "market": "Over 1.5",
+          "odds": 1.23,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Spartans v Edinburgh City",
+          "competition": "Scottish League Two",
+          "market": "Over 1.5",
+          "odds": 1.21,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Eastleigh v Worthing",
+          "competition": "English National League",
+          "market": "Over 1.5",
+          "odds": 1.16,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Harrogate Town v FC Halifax Town",
+          "competition": "English National League",
+          "market": "Over 1.5",
+          "odds": 1.2,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Cheltenham Town v Port Vale",
+          "competition": "English League Two",
+          "market": "Over 1.5",
+          "odds": 1.26,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Club Brugge v Sporting Charleroi",
+          "competition": "Belgian Pro League",
+          "market": "Over 2.5",
+          "odds": 1.38,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:30 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26:medium:PCJGB2",
+      "date": "2026-12-26",
+      "desk": "D",
+      "type": "medium",
+      "label": "Medium",
+      "code": "PCJGB2",
+      "totalOdds": 27.17,
+      "target": "20.00-50.00",
+      "note": null,
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "pending": 7,
+      "unverified": 0,
+      "strikeRate": null,
+      "countsInTotal": true,
+      "status": "Unsettled",
+      "legs": [
+        {
+          "fixture": "Peterborough United v Wycombe Wanderers",
+          "competition": "English League One",
+          "market": "Under 3.5",
+          "odds": 1.56,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Club Brugge v Sporting Charleroi",
+          "competition": "Belgian Pro League",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.61,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Harrogate Town v FC Halifax Town",
+          "competition": "English National League",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.55,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Cheltenham Town v Port Vale",
+          "competition": "English League Two",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.7,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Crusaders v Cliftonville",
+          "competition": "Northern Ireland Premiership",
+          "market": "Over 2.5",
+          "odds": 1.56,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Barry Town United v Penybont",
+          "competition": "Cymru Premier",
+          "market": "Over 2.5",
+          "odds": 1.72,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:00 GMT"
+        },
+        {
+          "fixture": "Solihull Moors v Tamworth",
+          "competition": "English National League",
+          "market": "Over 2.5",
+          "odds": 1.53,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26:mega:V19XYD",
+      "date": "2026-12-26",
+      "desk": "D",
+      "type": "mega",
+      "label": "Mega",
+      "code": "V19XYD",
+      "totalOdds": 372.91,
+      "target": "200.00-500.00+ (12-15 legs, 1.45-2.25 each)",
+      "note": null,
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "pending": 12,
+      "unverified": 0,
+      "strikeRate": null,
+      "countsInTotal": true,
+      "status": "Unsettled",
+      "legs": [
+        {
+          "fixture": "Kilmarnock v Rangers",
+          "competition": "Scottish Premiership",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.77,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "17:45 GMT"
+        },
+        {
+          "fixture": "Dunfermline Athletic v Raith Rovers",
+          "competition": "Scottish Championship",
+          "market": "Under 2.5",
+          "odds": 1.73,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Dumbarton v Clyde",
+          "competition": "Scottish League Two",
+          "market": "Over 2.5",
+          "odds": 1.59,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Spartans v Edinburgh City",
+          "competition": "Scottish League Two",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.59,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Coleraine v Ballymena United",
+          "competition": "Northern Ireland Premiership",
+          "market": "Over 2.5",
+          "odds": 1.6,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Crusaders v Cliftonville",
+          "competition": "Northern Ireland Premiership",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.55,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Cambrian United v Cardiff Met",
+          "competition": "Cymru Premier",
+          "market": "Over 2.5",
+          "odds": 1.66,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "14:30 GMT"
+        },
+        {
+          "fixture": "Solihull Moors v Tamworth",
+          "competition": "English National League",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.48,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Eastleigh v Worthing",
+          "competition": "English National League",
+          "market": "Over 2.5",
+          "odds": 1.54,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "12:30 GMT"
+        },
+        {
+          "fixture": "Harrogate Town v FC Halifax Town",
+          "competition": "English National League",
+          "market": "Over 2.5",
+          "odds": 1.64,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Wolverhampton Wanderers v Swansea City",
+          "competition": "English Championship",
+          "market": "GG (BTTS Yes)",
+          "odds": 1.72,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Cheltenham Town v Port Vale",
+          "competition": "English League Two",
+          "market": "Over 2.5",
+          "odds": 1.82,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ft",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26:ht_x_7:SP4HK8",
+      "date": "2026-12-26",
+      "desk": "D",
+      "type": "ht_x_7",
+      "label": "HT X · 7-Game Draw",
+      "code": "SP4HK8",
+      "totalOdds": 369.55,
+      "target": "7 legs, all HT X (1st Half Result: Draw)",
+      "note": null,
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "pending": 7,
+      "unverified": 0,
+      "strikeRate": null,
+      "countsInTotal": false,
+      "status": "Unsettled",
+      "legs": [
+        {
+          "fixture": "Oldham Athletic v York City",
+          "competition": "English League Two",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.35,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Stevenage v Reading",
+          "competition": "English League One",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.25,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Blackburn Rovers v Birmingham City",
+          "competition": "English Championship",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.25,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Avellino v Juve Stabia",
+          "competition": "Italian Serie B",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.3,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "16:15 GMT"
+        },
+        {
+          "fixture": "Bradford City v Stockport County",
+          "competition": "English League One",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.25,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Charlton Athletic v Southampton",
+          "competition": "English Championship",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.45,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        },
+        {
+          "fixture": "Queens Park Rangers v Bristol City",
+          "competition": "English Championship",
+          "market": "HT X (1st Half Result: Draw)",
+          "odds": 2.45,
+          "score": null,
+          "scoreNote": null,
+          "scoreKind": "ht",
+          "outcome": "pending",
+          "source": null,
+          "kickoff": "15:00 GMT"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -7969,6 +9473,203 @@
       "date": "2026-12-16",
       "desk": "D",
       "text": "The legs backed by matching head-to-head goals records landed: Polokwane 0-1 Golden Arrows Under 2.5 (H2H average 1.0 goals against a league average of 2.25, last meeting 0-0), Al Fayha 2-4 Al Nassr Over 2.5 (5 of the last 5 meetings Over 2.5) and Atromitos 0-3 AEK Athens Over 1.5 (4 of 5 meetings Over 2.5). Al Fateh 1-2 Al Kholood Over 1.5 also landed. Checking the head-to-head goals against the league average before an Under worked again."
+    },
+    {
+      "id": "2026-12-19:D:0",
+      "date": "2026-12-19",
+      "desk": "D",
+      "text": "Slate T1ADXG went 8/9 and missed on one leg, Altrincham 1-0 Boreham Wood Over 2.5 at 1.37 (edge +0.074). Every Over 1.5 leg on the Slate landed (7/7: Boston 1-3 Yeovil, Sheffield Wednesday 1-1 Luton, Swansea 1-1 Preston, Port Vale 3-1 Rotherham, St Mirren 2-2 Falkirk, Asteras 1-2 PAOK and Roma 0-3 Juventus), and so did the Under 2.5 (Sekhukhune 0-2 Golden Arrows). Keep the Slate weighted to Over 1.5 and treat Over 2.5 as the riskier line."
+    },
+    {
+      "id": "2026-12-19:D:1",
+      "date": "2026-12-19",
+      "desk": "D",
+      "text": "Medium X1RWA4 went 4/7 and missed on three legs: Wolfsburg 1-1 Arminia Bielefeld Over 2.5 at 1.71, Gillingham 1-0 Cheltenham GG at 1.74 and Barcelona 3-0 Real Sociedad GG at 1.59. GG went 1/3 on the Medium (only Forest Green 1-1 Scunthorpe landed). Gillingham lost even though Seat 2 listed its 5/5 BTTS head-to-head as strong backing and it carried the highest Medium edge (+0.136), while Barcelona lost after Seat 2 noted BTTS in only 2 of the last 5 meetings. Neither a strong head-to-head nor a high Section 18 edge guaranteed GG; keep GG to fixtures where both sides are scoring now, and heed a weak recent head-to-head."
+    },
+    {
+      "id": "2026-12-19:D:2",
+      "date": "2026-12-19",
+      "desk": "D",
+      "text": "The first 7-Game HT Draw acca (XHNTW7) went 4/7 on verified half-time scores and missed: Millwall HT 1-1, Sabadell HT 0-0, Reading HT 1-1 and Volos HT 2-2 won, while Benevento HT 2-1, Valencia HT 0-2 and Ceuta HT 0-1 lost because one side led at the break. Full-time draws are not the guide: Sabadell finished 2-1 yet was 0-0 at HT. Screen HT X on first-half goal timing and early-goal rates, not on full-time results."
+    },
+    {
+      "id": "2026-12-20:D:0",
+      "date": "2026-12-20",
+      "desk": "D",
+      "text": "Slate QX3XKQ went 7/8 and missed only on Aris 0-0 AEK Athens Over 1.5 at 1.28 (edge +0.116). The other five Over 1.5 legs landed (Fiorentina 1-3 Bologna, Halifax 2-1 Solihull, Beşiktaş 3-0 Rizespor, Genoa 0-2 Udinese, Estrela 1-1 Marítimo), and both Over 2.5 legs landed (Aberdeen 0-3 Celtic, Rangers 4-1 Hearts). A high Section 18 edge did not protect Over 1.5 from a 0-0, so keep checking low-scoring risk before using Over 1.5 as an anchor."
+    },
+    {
+      "id": "2026-12-20:D:1",
+      "date": "2026-12-20",
+      "desk": "D",
+      "text": "Joint Medium/Mega M0BDD2 went 3 won, 0 lost and 1 void. Manchester City Women 5-1 Everton Women GG, Cambuur 1-2 Groningen Over 2.5 and Westerlo 3-2 Gent Over 2.5 all landed. Stellenbosch v Mamelodi Sundowns Under 2.5 is void because ESPN and BBC both list the match as postponed. With the void leg removed and every played leg won, the joint slip landed."
+    },
+    {
+      "id": "2026-12-20:D:2",
+      "date": "2026-12-20",
+      "desk": "D",
+      "text": "HT Draw PY2GJY went 1/6 on verified half-time scores and missed. Only Alavés HT 0-0 Elche won. Darmstadt HT 2-0 Fürth, Hannover HT 2-1 Kaiserslautern, TS Galaxy HT 0-1 Milford, Wealdstone HT 1-0 Barrow and Union Berlin HT 0-3 Hoffenheim all lost because one side led at the break. Alavés finished 2-0, so a full-time result is still not the half-time guide. Five of six HT X legs failed on an early lead; screen first-half goal timing more strictly."
+    },
+    {
+      "id": "2026-12-21:D:0",
+      "date": "2026-12-21",
+      "desk": "D",
+      "text": "Slate PZ8E7M was a one-leg ticket and landed: Famalicão 3-4 Porto, Over 1.5 @1.28, won. It was published below the 8.00-10.00 target because only one fixture cleared the Section 18 gate, and no rejected leg was added. On a thin weekday, keep publishing the cleared legs rather than padding."
+    }
+  ],
+  "basketballHockey": [
+    {
+      "date": "2026-12-26",
+      "dayLabel": "Saturday, 26 December 2026 (Boxing Day)",
+      "generatedAt": "2026-12-26T03:20:00Z",
+      "sourceBot": "Basketball & Ice Hockey Tips",
+      "bookingSite": "football.com/ng (logged out, no stakes)",
+      "notes": "Early-morning GMT run: re-check official NBA injury reports (especially Markkanen/Nurkic for IND@UTAH and Naji Marshall for PHX@DAL) and confirmed NHL starting goaltenders (Kochetkov, Wallstedt) before tip-off/puck-drop.",
+      "accas": [
+        {
+          "id": "2026-12-26:basketball_acca:LD5UJ8",
+          "key": "basketball_acca",
+          "name": "Basketball Acca",
+          "code": "LD5UJ8",
+          "totalOdds": 3.43,
+          "legs": [
+            {
+              "sport": "Basketball",
+              "competition": "NBA",
+              "fixture": "LA Clippers vs Memphis Grizzlies",
+              "startUk": "03:30 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT)",
+              "selection": "Memphis Grizzlies ML",
+              "odds": 1.3,
+              "tier": "Tier 1",
+              "confidence": "8.5/10"
+            },
+            {
+              "sport": "Basketball",
+              "competition": "NBA",
+              "fixture": "Dallas Mavericks vs Phoenix Suns",
+              "startUk": "01:00 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT)",
+              "selection": "Dallas Mavericks ML",
+              "odds": 1.58,
+              "tier": "Tier 2",
+              "confidence": "7.2/10"
+            },
+            {
+              "sport": "Basketball",
+              "competition": "NBA",
+              "fixture": "Utah Jazz vs Indiana Pacers",
+              "startUk": "22:00 GMT (Sat 26 Dec)",
+              "market": "Winner (incl. OT)",
+              "selection": "Indiana Pacers ML",
+              "odds": 1.67,
+              "tier": "Tier 2",
+              "confidence": "7.0/10"
+            }
+          ],
+          "excluded": []
+        },
+        {
+          "id": "2026-12-26:ice_hockey_acca:YV0KKJ",
+          "key": "ice_hockey_acca",
+          "name": "Ice Hockey Acca (Tier 1 Core)",
+          "code": "YV0KKJ",
+          "totalOdds": 2.47,
+          "legs": [
+            {
+              "sport": "Ice Hockey",
+              "competition": "NHL",
+              "fixture": "Carolina Hurricanes vs Pittsburgh Penguins",
+              "startUk": "00:00 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Carolina Hurricanes ML",
+              "odds": 1.3,
+              "tier": "Tier 1",
+              "confidence": "8.8/10"
+            },
+            {
+              "sport": "Ice Hockey",
+              "competition": "SHL",
+              "fixture": "Färjestad BK vs IF Björklöven",
+              "startUk": "17:00 GMT (Sat 26 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Färjestad BK ML",
+              "odds": 1.24,
+              "tier": "Tier 1",
+              "confidence": "8.2/10"
+            },
+            {
+              "sport": "Ice Hockey",
+              "competition": "NHL",
+              "fixture": "Minnesota Wild vs Winnipeg Jets",
+              "startUk": "00:00 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Minnesota Wild ML",
+              "odds": 1.53,
+              "tier": "Tier 1",
+              "confidence": "8.0/10"
+            }
+          ],
+          "excluded": [
+            "Skellefteå AIK ML (SHL)",
+            "New Jersey Devils ML (NHL)"
+          ]
+        },
+        {
+          "id": "2026-12-26:combined_best_of_both:MKYV3D",
+          "key": "combined_best_of_both",
+          "name": "Combined Best-of-Both Acca (All Tier 1)",
+          "code": "MKYV3D",
+          "totalOdds": 3.21,
+          "legs": [
+            {
+              "sport": "Ice Hockey",
+              "competition": "NHL",
+              "fixture": "Carolina Hurricanes vs Pittsburgh Penguins",
+              "startUk": "00:00 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Carolina Hurricanes ML",
+              "odds": 1.3,
+              "tier": "Tier 1",
+              "confidence": "8.8/10"
+            },
+            {
+              "sport": "Ice Hockey",
+              "competition": "NHL",
+              "fixture": "Minnesota Wild vs Winnipeg Jets",
+              "startUk": "00:00 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Minnesota Wild ML",
+              "odds": 1.53,
+              "tier": "Tier 1",
+              "confidence": "8.0/10"
+            },
+            {
+              "sport": "Ice Hockey",
+              "competition": "SHL",
+              "fixture": "Färjestad BK vs IF Björklöven",
+              "startUk": "17:00 GMT (Sat 26 Dec)",
+              "market": "Winner (incl. OT & penalties)",
+              "selection": "Färjestad BK ML",
+              "odds": 1.24,
+              "tier": "Tier 1",
+              "confidence": "8.2/10"
+            },
+            {
+              "sport": "Basketball",
+              "competition": "NBA",
+              "fixture": "LA Clippers vs Memphis Grizzlies",
+              "startUk": "03:30 GMT (Sun 27 Dec)",
+              "market": "Winner (incl. OT)",
+              "selection": "Memphis Grizzlies ML",
+              "odds": 1.3,
+              "tier": "Tier 1",
+              "confidence": "8.5/10"
+            }
+          ],
+          "excluded": []
+        }
+      ]
     }
   ]
 }

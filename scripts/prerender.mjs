@@ -39,11 +39,17 @@ if (!latestCode) throw new Error(`Latest desk day ${latest.date} has no counted 
 
 // Needles follow the ledger, so a new day file does not require an edit here.
 // 68.1% is the locked Football Tips baseline, shown on every matchday page.
-const matchdayNeedles = [headingDate(latest.date), latestCode.code, '68.1%', ...deskDays.map(dayPill)];
+const hockeyDays = [...(ledger.basketballHockey || [])].sort((a, b) => b.date.localeCompare(a.date));
+const latestHockey = hockeyDays[0] || null;
+const hockeyNeedles = latestHockey
+  ? [headingDate(latestHockey.date), ...latestHockey.accas.map((acca) => acca.code), latestHockey.notes].filter(Boolean)
+  : [];
+const matchdayNeedles = [headingDate(latest.date), latestCode.code, '68.1%', ...deskDays.map(dayPill), ...((ledger.basketballHockey || []).some((day) => day.date === latest.date) ? latestHockey.accas.map((acca) => acca.code) : [])];
 
 const pages = [
   ['index.html', 'ledger', ...matchdayNeedles],
   ['history.html', 'history', ...matchdayNeedles],
+  ['basketball.html', 'basketball', 'Basketball & Ice Hockey', 'Football Desk counted strike rate', ...hockeyNeedles],
   ['lessons.html', 'lessons', 'Home wins were the strong part', 'Goals markets carried Day 1', 'Correct scores'],
   ['method.html', 'method', '30%', 'Seat 6', 'No Arsenal'],
   ['404.html', 'missing', 'not on the ledger', 'performance ledger', 'Football Desk'],
